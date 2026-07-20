@@ -1,0 +1,36 @@
+# Cali-NPC V3 Player Wiki
+
+Cali-NPC V3 adds six distinct NPC factions to Space Engineers: hostile nomadic attackers, religious-zealot fleets, neutral AI-aligned merchants, paramilitary separatists, fighter-police, and private-military sentinels. Encounters range from passing cargo traffic and trade stations to distress calls, coordinated patrols, escalating reinforcements, and capital-ship bosses. This wiki describes what players can see and fight; exact server frequency still depends on world conditions and encounter settings.
+
+## Required subscriptions
+
+Both Workshop items are required:
+
+| Item | Workshop link | Purpose |
+|---|---|---|
+| Cali-NPC V3 | [3378893295](https://steamcommunity.com/sharedfiles/filedetails/?id=3378893295) | Main encounter mod |
+| Cali-NPC V3 Dependency Bundle | [3758821426](https://steamcommunity.com/sharedfiles/filedetails/?id=3758821426) | Required ships' blocks, weapons, and supporting content |
+
+## Factions and fleets
+
+| Faction | Player guide | Fleet reference | Character |
+|---|---|---|---|
+| VOID — Void Walkers | [VOID](VOID) | [VOID Fleet](VOID-Fleet) | Hostile nomadic attackers and capital predators |
+| PRTH — Poseidon's Wrath | [Poseidon's Wrath](PRTH) | [PRTH Fleet](PRTH-Fleet) | Hostile zealot military with a redemption path |
+| ECHO — Enclave for Control of the Human Order | [ECHO](ECHO) | [ECHO Fleet](ECHO-Fleet) | Neutral merchants, cargo traffic, and trade stations |
+| GIRR — Gerry's Independent Republican Regiment | [GIRR](GIRR) | [GIRR Fleet](GIRR-Fleet) | Hostile paramilitary separatists and trapped salvage bait |
+| GKNT — Golden Knights | [Golden Knights](GKNT) | [GKNT Fleet](GKNT-Fleet) | Neutral fighter-police and reputation allies |
+| BASS — Blackmoon Allied Security Services | [BASS](BASS) | [BASS Fleet](BASS-Fleet) | Hostile private military corporation deploying automated sentinels |
+
+## Player systems
+
+| Guide | What it answers |
+|---|---|
+| [Encounters](Encounters) | Cargo ships, patrols, stations, maydays, bosses, and reinforcement waves |
+| [Combat Behaviors](Combat-Behaviors) | How the major fighting styles move, aim, retreat, and coordinate |
+| [Danger Scale](Danger-Scale) | The S-to-D firepower tiers and what they mean for your ship |
+| [Weapons](Weapons) | Ranges, damage character, ammunition, and counterplay |
+| [Loot and Salvage](Loot-and-Salvage) | Reward objects, cargo, and practical salvage priorities |
+| [Spawning and Despawn](Spawning-and-Despawn) | Why encounters appear, change at arrival, replenish, persist, or leave |
+
+Credits: Modular Encounters Systems by MeridiusIX.

@@ -1,0 +1,24 @@
+[Home](Home)
+
+# GIRR — Gerry's Independent Republican Regiment
+
+Founded by Geraldine Shultz, Gerry's Independent Republican Regiment is a hostile paramilitary separatist movement violently annexing territory in the lawless reaches of the black-hole accretion disk locals call the "Roach Motel." Depending on whom you ask, GIRR are pirates, freedom fighters, separatists, or terrorists.
+
+GIRR is hostile by default. Its reputation arc is the straightforward pirate one: its traffic and traps are threats, while neutral merchants and police treat GIRR as an attacker. GIRR appears in cargo lanes, pirate patrols, mayday opposition, probe traps, reinforcement groups, and the MRC07 boss event. Assume a derelict-looking probe may be the first piece of a larger engagement.
+
+## Fleet roster
+
+| Hull | Tier | Role |
+|---|---:|---|
+| [MRC07](GIRR-Fleet#mrc07) | S | Capital boss |
+| [Captured Cruiser](GIRR-Fleet#captured-cruiser) | A | Heavy brawler |
+| [Modified Transport](GIRR-Fleet#modified-transport) | B | Armored mixed-battery ship |
+| [Repurposed Passenger Transport](GIRR-Fleet#repurposed-passenger-transport) | B | Mixed heavy gunship |
+| [Modified Merchant](GIRR-Fleet#modified-merchant) | B | Laser/artillery gunship |
+| [Modified Cargo Hauler](GIRR-Fleet#modified-cargo-hauler) | B | Armed hauler with capital MAC |
+| [Class B Probe](GIRR-Fleet#class-b-probe) | B | Heavy bait platform |
+| [Modified Miner](GIRR-Fleet#modified-miner) | C | Cannon/railgun raider |
+| [Modified Hauler](GIRR-Fleet#modified-hauler) | C | Close brawler |
+| [Class A Probe](GIRR-Fleet#class-a-probe) | C | Bait unit |
+
+See the [GIRR Fleet](GIRR-Fleet) for complete loadouts and encounter notes.

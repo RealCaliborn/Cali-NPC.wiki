@@ -1,0 +1,24 @@
+[Home](Home)
+
+# PRTH — Poseidon's Wrath
+
+Founded by Triton, Poseidon's Wrath is a hostile order of religious zealots seeking to cleanse the stars in the name of the true gods of old. Distrustful of every other interstellar faction, they wage an intense holy war with disciplined screens, gunships, long-range torpedoes, and heavy ships.
+
+Poseidon's Wrath begins hostile, but players can repair that relationship by defending the Wrath's station maydays. Combat and salvage against their assets push the relationship the other way. They appear as space cargo traffic, random deep-space patrol formations, stations, trade hubs, distress events, and heavy fleet encounters. A redeemed pilot can eventually approach their commercial sites without treating every signal as a firing solution.
+
+## Fleet roster
+
+| Hull | Tier | Role |
+|---|---:|---|
+| [Trident](PRTH-Fleet#trident) | A | Heavy command combatant |
+| [Hoplon](PRTH-Fleet#hoplon) | B | Long-range torpedo ship |
+| [Thunderbolt](PRTH-Fleet#thunderbolt) | B | Bolter gunship |
+| [Speartip](PRTH-Fleet#speartip) | B | Brawling escort |
+| [Cargo Hauler](PRTH-Fleet#cargo-hauler) | B | Heavily armed cargo ship |
+| [Bulk Freighter](PRTH-Fleet#bulk-freighter) | C | Railgun freighter |
+| [Speartip-FG](PRTH-Fleet#speartip-fg) | C | Ballistic/railgun escort |
+| [The Crown](PRTH-Fleet#the-crown) | C | Armed trade station |
+| [Nymph](PRTH-Fleet#nymph) | C | Long-range fighter |
+| [Zenith Trade Hub](PRTH-Fleet#zenith-trade-hub) | D | Trade station |
+
+See the [PRTH Fleet](PRTH-Fleet) for complete loadouts and encounter notes.

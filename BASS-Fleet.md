@@ -1,0 +1,43 @@
+[Home](Home)
+
+# BASS Fleet
+
+All BASS grids replenish their weapon systems during an encounter. Counts and DPS below are installed-loadout figures; guided ordnance effectiveness depends on hits. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
+
+## Sentinel-M
+
+*A cold weapons platform that turns open space into a defended lane.*
+
+**Specs:** Large-grid ship, ~350 blocks; no shield system.
+
+**Role / tier:** long-range sentinel, **B tier**, **212,800 DPS**. It tries to hold **7,750–8,000 m**, using torpedoes at range while its lasers cover closer threats. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
+
+| Weapon | Count | Maximum range | Ammunition | DPS contribution |
+|---|---:|---:|---|---:|
+| MA PDT | 8 | 2,500 m | Energy beam | 48,000 |
+| M1 Torpedo | 7 | 10,000 m | Guided torpedo | 112,000 |
+| MA PDX | 4 | 2,500 m | Energy beam | 24,000 |
+| MA Gimbal Laser | 2 | 2,500 m | Energy beam | 28,000 |
+
+The mixed battery gives broad coverage rather than a safe rear quarter. Salvage priorities are the torpedo and beam systems plus intact propulsion and power components.
+
+**Player intel:** No shield system. Container layout: several additional cargo containers. Where you may meet it: space sentinel formations, alone or with up to two more Sentinel-M ships and Sentinel-G support.
+
+## Sentinel-G
+
+*The smaller warden closes to bring its short-range battery to bear.*
+
+**Specs:** Large-grid ship, ~350 blocks; no shield system.
+
+**Role / tier:** close-range sentinel, **C tier**, **72,000 DPS**. It uses a close-brawler pattern while Sentinel-M units hold farther out. It closes to about **400 m** and breaks off beyond **700 m**.
+
+| Weapon | Count | Maximum range | Ammunition | DPS contribution |
+|---|---:|---:|---|---:|
+| MA PDT | 8 | 2,500 m | Energy beam | 48,000 |
+| Ion Turret | 4 | 750 m | Ion beam; negligible damage | 0 |
+| MA PDX | 4 | 2,500 m | Energy beam | 24,000 |
+| MA Gladius | 1 | Laser 2,500 m; ion 750 m | Dual energy beams | Unverified |
+
+The ion turrets are short-range discharge weapons with negligible damage. Strip intact beam, ion, power, and thrust components after the fight.
+
+**Player intel:** No shield system. Container layout: no cargo containers are listed. Where you may meet it: triggered space support and Sentinel-M formations.

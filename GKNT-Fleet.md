@@ -1,0 +1,41 @@
+[Home](Home)
+
+# Golden Knights Fleet
+
+Golden Knight fighters replenish their weapons during active encounters. They are normally neutral responders; their appearance does not by itself mean the player is the target. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
+
+## Saber Heavy Fighter
+
+*A police interceptor built to arrive fast and settle the argument nearby.*
+
+**Specs:** Small-grid ship, ~600 blocks; no shield system.
+
+**Role / tier:** heavy responder, **D tier**, **3,980 DPS**. It brawls at fighter distance, escorting merchants or arriving with a Swallow after a support call. Standard attack passes close to about **900 m** and break off beyond **1,000 m**; protection responses may engage at **500–600 m** and disengage beyond **2,000 m**.
+
+| Weapon | Count | Maximum range | Ammunition | DPS contribution |
+|---|---:|---:|---|---:|
+| Tank Plasma Cannon | 4 | Unverified | Plasma ammunition | Unverified |
+| Gatling Turret | 2 | 800 m | 25×184 mm NATO | Unverified |
+| Fixed Rotary Cannon | 1 | 2,200 m | Gatling ammunition | 2,500 |
+| Rocket Launcher | 2 | 1,000 m | 200 mm missiles | 400 |
+
+This small-grid fighter relies on speed and attack geometry rather than capital armor. Useful salvage is concentrated in compact weapons, thrusters, power, and control systems.
+
+**Player intel:** No shield system. Container layout: 2 smaller cargo containers. Where you may meet it: space patrols, mayday jumps, reputation-based helper encounters, and merchant protection responses.
+
+## Swallow Light Fighter
+
+*A light helper whose four blasters make it more dangerous than its missile figure suggests.*
+
+**Specs:** Small-grid ship, ~200 blocks; no shield system.
+
+**Role / tier:** light responder, **D tier**, **400 known DPS plus four EX Blasters with unverified DPS**. It uses close fighter passes and may jump into mayday fights or appear alone as an allied helper at sufficient reputation. Standard attack passes close to about **900 m** and break off beyond **1,000 m**; protection responses may engage at **500–600 m** and disengage beyond **2,000 m**.
+
+| Weapon | Count | Maximum range | Ammunition | DPS contribution |
+|---|---:|---:|---|---:|
+| EX Blaster | 4 | 1,200 m | Energy-bolt projectiles | Unverified |
+| Rocket Launcher | 1 | 1,000 m | 200 mm missile | Unverified |
+
+The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in its compact flight, weapon, and power hardware.
+
+**Player intel:** No shield system. Container layout: 1 smaller cargo container. Where you may meet it: mayday jumps, reputation-based helper encounters, and merchant protection responses.
