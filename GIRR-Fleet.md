@@ -44,7 +44,7 @@ Exact armor distribution is unverified. Salvage priorities are the heavy artille
 
 *A stolen warship pushed into a close fight before its old owners can recognize it.*
 
-**Specs:** Large-grid ship, ~3,800 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~3,800 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** heavy brawler, **A tier**, **1,111,532 DPS**. It closes with a large bolter/laser broadside and sixteen torpedoes; one variant can bring support. It closes to about **900 m** and breaks off beyond **1,000 m**.
 
@@ -67,13 +67,13 @@ Exact armor distribution is unverified. Salvage priorities are the heavy artille
 
 Heavy weapons, torpedoes, power, and jump/propulsion components dominate salvage value.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 1 additional cargo container. Where you may meet it: inner-space pirate formations, sometimes with Modified Miner and Modified Merchant escorts.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 additional cargo container. Where you may meet it: inner-space pirate formations, sometimes with Modified Miner and Modified Merchant escorts.
 
 ## Modified Transport
 
 *A transport hull rebuilt as a heavily armored gun ship.*
 
-**Specs:** Large-grid ship, ~1,900 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~1,900 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** standoff heavy combatant, **B tier**, **118,600 DPS**, normally fighting around **2,000–2,250 m**.
 
@@ -93,7 +93,7 @@ Heavy weapons, torpedoes, power, and jump/propulsion components dominate salvage
 
 The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks. Armor modules, gun systems, power, and thrust are notable salvage.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 5 locker or weapon-rack containers, 2 additional cargo containers. Where you may meet it: inner and outer random deep-space pirate formations and mayday opposition.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 5 locker or weapon-rack containers, 2 additional cargo containers. Where you may meet it: inner and outer random deep-space pirate formations and mayday opposition.
 
 ## Repurposed Passenger Transport
 
@@ -124,7 +124,7 @@ The railguns, MACs, bolters, and large-grid utility blocks make strong salvage t
 
 *A merchant conversion that answers hails with lasers and long-range shells.*
 
-**Specs:** Large-grid ship, ~1,250 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~1,250 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** standoff gunship, **B tier**, **279,400 DPS**, normally around **2,000–2,250 m**; mayday variants can attempt 7,750–8,000 m spacing.
 
@@ -138,7 +138,7 @@ The railguns, MACs, bolters, and large-grid utility blocks make strong salvage t
 
 The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: several additional cargo containers. Where you may meet it: inner and outer random deep-space pirate formations, capital escorts, and mayday opposition.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: several additional cargo containers. Where you may meet it: inner and outer random deep-space pirate formations, capital escorts, and mayday opposition.
 
 ## Modified Cargo Hauler
 
@@ -179,13 +179,13 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 This is a laser platform — AMS and fixed beam mounts — disguised as an object of interest. The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks. Laser and power components are the salvage highlights, but expect the encounter to expand before treating the field as secure.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 1 additional cargo container. Where you may meet it: inner and outer deep-space probe traps.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 additional cargo container. Where you may meet it: inner and outer deep-space probe traps.
 
 ## Modified Miner
 
 *Mining machinery wrapped around a compact laser-and-missile ambush.*
 
-**Specs:** Large-grid ship, ~1,450 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~1,450 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** standoff raider, **C tier**, **101,000 DPS**. Standard behavior holds around **2,000–2,250 m**; mayday opposition variants can use **4,500–4,750 m** spacing.
 
@@ -202,13 +202,13 @@ This is a laser platform — AMS and fixed beam mounts — disguised as an objec
 
 The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 1 additional cargo container. Where you may meet it: inner and outer random deep-space pirate formations, capital escorts, and mayday opposition.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 additional cargo container. Where you may meet it: inner and outer random deep-space pirate formations, capital escorts, and mayday opposition.
 
 ## Modified Hauler
 
 *A close-range raider that uses the bulk of a hauler as permission to ram the engagement.*
 
-**Specs:** Large-grid ship, ~1,750 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~1,750 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** close brawler, **C tier**, **82,800 DPS**. It closes to about **400 m** and breaks off beyond **700 m**.
 
@@ -223,7 +223,7 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 *Railgun note: per-unit rate under review — the round is far heavier than previously documented.*
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 1 locker or weapon-rack container, 1 additional cargo container. Where you may meet it: inner and outer random deep-space pirate formations and mayday opposition.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 locker or weapon-rack container, 1 additional cargo container. Where you may meet it: inner and outer random deep-space pirate formations and mayday opposition.
 
 ## Class A Probe
 
@@ -242,4 +242,4 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks. Beam weapons, railguns, and power are its limited salvage value.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: no cargo containers are listed. Where you may meet it: inner and outer deep-space probe traps.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: no cargo containers are listed. Where you may meet it: inner and outer deep-space probe traps.

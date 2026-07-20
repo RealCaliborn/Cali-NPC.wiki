@@ -30,7 +30,7 @@ Poseidon's Wrath grids replenish weapons during encounters. Their doctrine mixes
 
 High-value salvage includes torpedo systems, MACs, drone hardware, power, and control blocks.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 1 large cargo hold, 3 smaller cargo containers. Where you may meet it: inner-space heavy formations with Hoplon and sometimes Thunderbolt escorts.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 large cargo hold, 3 smaller cargo containers. Where you may meet it: inner-space heavy formations with Hoplon and sometimes Thunderbolt escorts.
 
 ## Hoplon
 
@@ -56,7 +56,7 @@ Treat unexploded nuclear ordnance and a dying weapons section with caution. Salv
 
 *A bolter ship that trades elegance for a brutal middle-distance broadside.*
 
-**Specs:** Large-grid ship, ~1,150 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~1,150 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** gunship, **B tier**, **349,050 DPS**. Standard variants brawl; formation variants may close even tighter. Standard variants close to about **900 m** and break off beyond **1,000 m**; reinforcement variants can close to **400 m** and break off beyond **700 m**.
 
@@ -69,13 +69,13 @@ Treat unexploded nuclear ordnance and a dying weapons section with caution. Salv
 
 The concentrated bolter bank makes intact weapon blocks and ammunition-handling components the obvious salvage prize.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 2 large cargo holds, 1 smaller cargo container. Where you may meet it: inner and outer space formations with Speartips, Hoplons, Nymphs, or a Trident.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 2 large cargo holds, 1 smaller cargo container. Where you may meet it: inner and outer space formations with Speartips, Hoplons, Nymphs, or a Trident.
 
 ## Speartip
 
 *A knife-shaped escort that wants the fight close enough for every mount to matter.*
 
-**Specs:** Large-grid ship, ~800 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~800 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** brawling escort, **B tier**, **268,092 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m**.
 
@@ -89,7 +89,7 @@ The concentrated bolter bank makes intact weapon blocks and ammunition-handling 
 
 Salvage priorities are bolters, autocannons, thrust, and power.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 1 smaller cargo container. Where you may meet it: inner and outer space formations with Nymph, Thunderbolt, or Hoplon escorts.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 smaller cargo container. Where you may meet it: inner and outer space formations with Nymph, Thunderbolt, or Hoplon escorts.
 
 ## Cargo Hauler
 
@@ -134,7 +134,7 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 *A ballistic-heavy escort that peppers the range before the formation closes.*
 
-**Specs:** Large-grid ship, ~800 blocks; no shield system.
+**Specs:** Large-grid ship, ~800 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** fire-support escort, **C tier**, **160,200 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m**.
 
@@ -148,7 +148,7 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 Ballistic cannons and railguns are the main salvage draw.
 
-**Player intel:** No shield system. Container layout: 1 smaller cargo container. Where you may meet it: reinforcement waves in Poseidon's Wrath fleet battles.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 1 smaller cargo container. Where you may meet it: reinforcement waves in Poseidon's Wrath fleet battles.
 
 ## Nymph
 

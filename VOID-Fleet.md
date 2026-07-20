@@ -34,7 +34,7 @@ VOID grids replenish weapons during active encounters. Their largest hulls layer
 
 Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lasers, reactors, propulsion, and control systems.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 16 armory containers, 9 locker or weapon-rack containers, 7 large cargo holds. Where you may meet it: inner-space boss events and later boss waves with Stingray and Mahi support.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 16 armory containers, 9 locker or weapon-rack containers, 7 large cargo holds. Where you may meet it: inner-space boss events and later boss waves with Stingray and Mahi support.
 
 ## Kraken and ThunderKraken
 
@@ -64,13 +64,13 @@ Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lase
 
 The enormous shared loadout has layered coverage. Salvage priorities are MACs, torpedoes, lasers, railguns, reactors, and propulsion, but the armed warheads and Shiva weapons make close work hazardous.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 16 armory containers, 9 locker or weapon-rack containers, 7 large cargo holds, 1 smaller cargo container, several additional cargo containers. Where you may meet it: inner-space boss events and heavy waves, commonly with Lamprey or Urchin escorts.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 16 armory containers, 9 locker or weapon-rack containers, 7 large cargo holds, 1 smaller cargo container, several additional cargo containers. Where you may meet it: inner-space boss events and heavy waves, commonly with Lamprey or Urchin escorts.
 
 ## Chordata
 
 *A long-bodied hunter that keeps the prey framed for torpedoes and MAC fire.*
 
-**Specs:** Large-grid ship, ~2,100 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~2,100 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** heavy long-range hunter, **A tier**, **613,010 DPS**, holding **4,500–4,750 m**. Standard and mayday variants hold about **4,500–4,750 m**; a boss-support variant closes to **2,000 m** and breaks off beyond **2,250 m**.
 
@@ -86,7 +86,7 @@ The enormous shared loadout has layered coverage. Salvage priorities are MACs, t
 
 Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 1 locker or weapon-rack container, 1 large cargo hold, 2 smaller cargo containers. Where you may meet it: inner-space boss support, deep-space formations, and ECHO or Poseidon's Wrath mayday waves.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 locker or weapon-rack container, 1 large cargo hold, 2 smaller cargo containers. Where you may meet it: inner-space boss support, deep-space formations, and ECHO or Poseidon's Wrath mayday waves.
 
 ## Lamprey
 
@@ -110,7 +110,7 @@ Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 
 Its bow-on fixed battery defines the threat. MACs, torpedoes, railguns, power, and forward propulsion are valuable salvage.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 1 armory container, 2 locker or weapon-rack containers, 5 smaller cargo containers, 2 additional cargo containers. Where you may meet it: inner and outer deep-space formations and heavy boss waves, often with Kraken, ThunderKraken, or Stingray.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 armory container, 2 locker or weapon-rack containers, 5 smaller cargo containers, 2 additional cargo containers. Where you may meet it: inner and outer deep-space formations and heavy boss waves, often with Kraken, ThunderKraken, or Stingray.
 
 ## Stingray
 
@@ -140,7 +140,7 @@ The autocannon bank, lasers, artillery, and large-grid systems are its salvage h
 
 *A leaner lamprey that trades some battery depth for nuclear area denial.*
 
-**Specs:** Large-grid ship, ~1,300 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~1,300 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** standoff combatant, **B tier**, **363,920 DPS**. It holds **3,500–3,750 m** and uses fixed MACs. Two Shiva nuclear torpedoes make its practical threat higher than the total.
 
@@ -156,13 +156,13 @@ The autocannon bank, lasers, artillery, and large-grid systems are its salvage h
 
 MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable salvage.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 1 locker or weapon-rack container, 5 smaller cargo containers. Where you may meet it: inner and outer deep-space formations and heavy waves, sometimes with Stingray or ThunderKraken.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 locker or weapon-rack container, 5 smaller cargo containers. Where you may meet it: inner and outer deep-space formations and heavy waves, sometimes with Stingray or ThunderKraken.
 
 ## StingBro
 
 *A beam rack with an organism wrapped around it.*
 
-**Specs:** Small-grid ship, ~1,350 blocks; no shield system.
+**Specs:** Small-grid ship, ~1,350 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** beam-saturation attacker, **C tier**, **206,404 DPS**. Its thirty-two beam mounts create saturation rather than single-shot artillery pressure. Most variants hold about **2,000–2,250 m**; one mayday-wave variant closes to **900 m** and breaks off beyond **1,000 m**.
 
@@ -175,13 +175,13 @@ MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable 
 
 Beam mounts, railguns, thrust, and power are the salvage priorities.
 
-**Player intel:** No shield system. Container layout: 4 smaller cargo containers. Where you may meet it: ECHO or Poseidon's Wrath mayday waves and small deep-space groups with Stingbaby escorts.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 4 smaller cargo containers. Where you may meet it: ECHO or Poseidon's Wrath mayday waves and small deep-space groups with Stingbaby escorts.
 
 ## Urchin S
 
 *A spined skirmisher built around heavy railgun fire and close ion discharges.*
 
-**Specs:** Large-grid ship, ~450 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** railgun/ion skirmisher, **C tier**, **51,900 DPS**. It closes to about **4,500 m** and breaks off beyond **4,750 m**.
 
@@ -195,13 +195,13 @@ Beam mounts, railguns, thrust, and power are the salvage priorities.
 
 The ion turrets are short-range discharge weapons with negligible damage. Railguns, beam weapons, ion blocks, power, and thrust are useful salvage.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 1 armory container, 1 smaller cargo container. Where you may meet it: inner and outer deep-space formations, Kraken escorts, and ECHO or Poseidon's Wrath mayday waves.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 armory container, 1 smaller cargo container. Where you may meet it: inner and outer deep-space formations, Kraken escorts, and ECHO or Poseidon's Wrath mayday waves.
 
 ## Urchin B
 
 *The lighter urchin closes with lasers and inexpensive guided missiles.*
 
-**Specs:** Large-grid ship, ~450 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** light attacker, **D tier**, **about 40,900 DPS**. It closes to about **3,500 m** and breaks off beyond **3,750 m**.
 
@@ -212,13 +212,13 @@ The ion turrets are short-range discharge weapons with negligible damage. Railgu
 
 Missile racks, lasers, compact power, and thrust are the main salvage.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 1 armory container, 1 smaller cargo container. Where you may meet it: inner and outer deep-space formations, Kraken escorts, and ECHO or Poseidon's Wrath mayday waves.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 armory container, 1 smaller cargo container. Where you may meet it: inner and outer deep-space formations, Kraken escorts, and ECHO or Poseidon's Wrath mayday waves.
 
 ## Stingbaby
 
 *Harmless-looking alone, lethal when the sky fills with siblings.*
 
-**Specs:** Small-grid ship, ~900 blocks; no shield system.
+**Specs:** Small-grid ship, ~900 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** swarm fighter, **D tier**, **26,700 DPS**. It brawls and can coordinate with Kraken fighter-bay activity. One is manageable; massed groups multiply the turret pressure. Most variants close to about **400 m** and break off beyond **700 m**; mayday and Kraken-launched variants use **900–1,000 m**.
 
@@ -230,13 +230,13 @@ Missile racks, lasers, compact power, and thrust are the main salvage.
 
 It relies on numbers and close coverage. Compact weapons, thrusters, and power are the limited salvage.
 
-**Player intel:** No shield system. Container layout: several additional cargo containers. Where you may meet it: deep-space swarms, ECHO or Poseidon's Wrath mayday waves, and Kraken-launched fighter groups.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several additional cargo containers. Where you may meet it: deep-space swarms, ECHO or Poseidon's Wrath mayday waves, and Kraken-launched fighter groups.
 
 ## Hunter
 
 *A compact gun-beast built to make the last few kilometers hurt.*
 
-**Specs:** Large-grid ship, ~450 blocks; usually shield-fitted at spawn.
+**Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** close-range gun platform, **D tier**, **19,650 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**.
 
@@ -250,7 +250,7 @@ It relies on numbers and close coverage. Compact weapons, thrusters, and power a
 
 Cannons, CIWS, thrust, and power are the useful salvage.
 
-**Player intel:** Most encounters fit this ship with an NPC-grade shield system at spawn; some variants — notably ships arriving as mid-fight reinforcements — can arrive without one. Container layout: 1 large cargo hold. Where you may meet it: inner and outer deep-space formations and ECHO or Poseidon's Wrath mayday waves, often with Urchin or Stingray escorts.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 large cargo hold. Where you may meet it: inner and outer deep-space formations and ECHO or Poseidon's Wrath mayday waves, often with Urchin or Stingray escorts.
 
 ## Mahi
 

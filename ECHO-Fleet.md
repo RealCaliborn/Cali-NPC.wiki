@@ -24,7 +24,7 @@ ECHO is neutral and tradeable by default. Its mobile grids replenish weapons dur
 
 Salvage priorities are beams, railguns, lasers, ion systems, and flight hardware.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 4 locker or weapon-rack containers, 1 smaller cargo container. Where you may meet it: inner and outer space cargo lanes as a merchant escort.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 4 locker or weapon-rack containers, 1 smaller cargo container. Where you may meet it: inner and outer space cargo lanes as a merchant escort.
 
 ## Cargo Freighter
 

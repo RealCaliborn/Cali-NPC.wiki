@@ -8,7 +8,7 @@ All BASS grids replenish their weapon systems during an encounter. Counts and DP
 
 *A cold weapons platform that turns open space into a defended lane.*
 
-**Specs:** Large-grid ship, ~350 blocks; no shield system.
+**Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** long-range sentinel, **B tier**, **212,800 DPS**. It tries to hold **7,750–8,000 m**, using torpedoes at range while its lasers cover closer threats. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
 
@@ -21,13 +21,13 @@ All BASS grids replenish their weapon systems during an encounter. Counts and DP
 
 The mixed battery gives broad coverage rather than a safe rear quarter. Salvage priorities are the torpedo and beam systems plus intact propulsion and power components.
 
-**Player intel:** No shield system. Container layout: several additional cargo containers. Where you may meet it: space sentinel formations, alone or with up to two more Sentinel-M ships and Sentinel-G support.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several additional cargo containers. Where you may meet it: space sentinel formations, alone or with up to two more Sentinel-M ships and Sentinel-G support.
 
 ## Sentinel-G
 
 *The smaller warden closes to bring its short-range battery to bear.*
 
-**Specs:** Large-grid ship, ~350 blocks; no shield system.
+**Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** close-range sentinel, **C tier**, **72,000 DPS**. It uses a close-brawler pattern while Sentinel-M units hold farther out. It closes to about **400 m** and breaks off beyond **700 m**.
 
@@ -40,4 +40,4 @@ The mixed battery gives broad coverage rather than a safe rear quarter. Salvage 
 
 The ion turrets are short-range discharge weapons with negligible damage. Strip intact beam, ion, power, and thrust components after the fight.
 
-**Player intel:** No shield system. Container layout: no cargo containers are listed. Where you may meet it: triggered space support and Sentinel-M formations.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: no cargo containers are listed. Where you may meet it: triggered space support and Sentinel-M formations.

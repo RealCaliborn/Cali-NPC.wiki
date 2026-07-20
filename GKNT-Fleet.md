@@ -8,7 +8,7 @@ Golden Knight fighters replenish their weapons during active encounters. They ar
 
 *A police interceptor built to arrive fast and settle the argument nearby.*
 
-**Specs:** Small-grid ship, ~600 blocks; no shield system.
+**Specs:** Small-grid ship, ~600 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** heavy responder, **D tier**, **3,980 DPS**. It brawls at fighter distance, escorting merchants or arriving with a Swallow after a support call. Standard attack passes close to about **900 m** and break off beyond **1,000 m**; protection responses may engage at **500–600 m** and disengage beyond **2,000 m**.
 
@@ -21,13 +21,13 @@ Golden Knight fighters replenish their weapons during active encounters. They ar
 
 This small-grid fighter relies on speed and attack geometry rather than capital armor. Useful salvage is concentrated in compact weapons, thrusters, power, and control systems.
 
-**Player intel:** No shield system. Container layout: 2 smaller cargo containers. Where you may meet it: space patrols, mayday jumps, reputation-based helper encounters, and merchant protection responses.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 2 smaller cargo containers. Where you may meet it: space patrols, mayday jumps, reputation-based helper encounters, and merchant protection responses.
 
 ## Swallow Light Fighter
 
 *A light helper whose four blasters make it more dangerous than its missile figure suggests.*
 
-**Specs:** Small-grid ship, ~200 blocks; no shield system.
+**Specs:** Small-grid ship, ~200 blocks; shield fitted at spawn (no built-in shields).
 
 **Role / tier:** light responder, **D tier**, **400 known DPS plus four EX Blasters with unverified DPS**. It uses close fighter passes and may jump into mayday fights or appear alone as an allied helper at sufficient reputation. Standard attack passes close to about **900 m** and break off beyond **1,000 m**; protection responses may engage at **500–600 m** and disengage beyond **2,000 m**.
 
@@ -38,4 +38,4 @@ This small-grid fighter relies on speed and attack geometry rather than capital 
 
 The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in its compact flight, weapon, and power hardware.
 
-**Player intel:** No shield system. Container layout: 1 smaller cargo container. Where you may meet it: mayday jumps, reputation-based helper encounters, and merchant protection responses.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 1 smaller cargo container. Where you may meet it: mayday jumps, reputation-based helper encounters, and merchant protection responses.
