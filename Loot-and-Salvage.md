@@ -22,6 +22,60 @@ Easy and medium ECHO and Poseidon's Wrath maydays have separate reward encounter
 | Stations | Store/cargo infrastructure, power, production, defenses—subject to reputation consequences |
 | Bosses | Capital artillery, drone hardware, reactors, propulsion, rare large-grid systems; withdraw before death explosions |
 
+## Tech components
+
+Beyond ordinary block salvage, a large share of this mod's ships are built from tiered block variants that carry **Tech components** in their construction cost — grinding them down returns Common Tech (Tech2x), Rare Tech (Tech4x), or Exotic Tech (Tech8x) 1:1 with what the block cost to build. A handful of ships also carry vanilla **Prototech** blocks (frames, panels, gyros, thrusters, etc.) — those don't reduce to a simple Tech component count (see note below), so they're listed separately as raw block counts.
+
+| Ship | Faction | Tech salvage | Prototech blocks |
+|---|---|---|---|
+| MRC07 | GIRR | 4,457 Tech8x | — |
+| Captured Cruiser | GIRR | 141 Tech2x; 4,030 Tech8x | — |
+| Modified Merchant | GIRR | 2,632 Tech8x | — |
+| Kraken | VOID | 2,400 Tech8x | LargeBlockPrototechThruster x4 |
+| Trident | PRTH | 2,360 Tech8x | LargeBlockPrototechThruster x1, LargePrototechAssembler x2 |
+| Leviathan | VOID | 1,980 Tech8x | — |
+| Modified Miner | GIRR | 1,649 Tech8x | — |
+| Modified Hauler | GIRR | 8 Tech2x; 1,596 Tech8x | — |
+| Bulk Freighter | PRTH | 1,338 Tech8x | LargePrototechJumpDrive x1 |
+| Modified Transport | GIRR | 1,214 Tech8x | — |
+| Repurposed Passenger Transport | GIRR | 1,124 Tech8x | — |
+| Hoplon | PRTH | 880 Tech8x | — |
+| Sentinel-M | BASS | 877 Tech2x | — |
+| Modified Cargo Hauler | GIRR | 850 Tech8x | — |
+| Lamprey | VOID | 838 Tech8x | — |
+| Lamprey B | VOID | 822 Tech8x | — |
+| Scarab | ECHO | 465 Tech2x; 248 Tech8x | — |
+| Thunderbolt | PRTH | 608 Tech8x | — |
+| The Sword of Justice | GKNT | 600 Tech8x | LargeBlockPrototechGyro x8 |
+| Stingray | VOID | 150 Tech2x; 390 Tech8x | — |
+| Chordata | VOID | 520 Tech8x | — |
+| Mahi | VOID | 80 Tech2x; 402 Tech8x | — |
+| Speartip | PRTH | 328 Tech8x | LargeBlockPrototechGyro x2 |
+| Class B Probe | GIRR | 183 Tech8x | — |
+| The Crown (Trade Station) | PRTH | 20 Tech2x; 130 Tech8x | — |
+| Nymph | PRTH | 132 Tech2x | — |
+| Urchin B | VOID | 132 Tech8x | — |
+| Urchin S | VOID | 132 Tech8x | — |
+| Hunter | VOID | 130 Tech8x | — |
+| Class A Probe | GIRR | 108 Tech8x | — |
+| Stingbaby | VOID | 100 Tech2x | — |
+| Speartip-FG | PRTH | 88 Tech8x | LargeBlockPrototechBattery x4 |
+| StingBro | VOID | 88 Tech2x | — |
+| Swallow Light Fighter | GKNT | 60 Tech4x; 14 Tech8x | — |
+| Saber Heavy Fighter | GKNT | 66 Tech8x | — |
+| Zenith Trade Hub | PRTH | 20 Tech2x; 44 Tech8x | — |
+| Zenith Trade Hub (Trade Station) | PRTH | 20 Tech2x; 44 Tech8x | — |
+| Cargo Hauler | PRTH | 44 Tech8x | — |
+| Sentinel-G | BASS | — | — |
+| Cargo Freighter | ECHO | — | — |
+| Mandir | ECHO | — | — |
+| Port Royal | ECHO | — | — |
+| Small Cargo Ship | ECHO | — | — |
+| Mandir (Trade Station) | ECHO | — | — |
+| Port Royal (Trade Station) | ECHO | — | — |
+
+**About Prototech:** these vanilla blocks (found on The Sword of Justice, Kraken, Trident, Bulk Freighter, Speartip, and Speartip-FG) don't grind back into their own component — most of their build components convert to a **Prototech Scrap** ingot instead, and the blocks have a reduced disassembly yield. Treat the counts above as "this ship has Prototech-tier hardware worth stripping," not as a precise salvage total.
+
 ## Risk and ownership
 
 Salvage is not reputation-neutral. Damaging or grinding neutral ECHO property reduces ECHO standing and can also harm Golden Knight relations; Poseidon's Wrath's relationship likewise responds to player conduct. A disabled grid may still have live turrets, armed warheads, nuclear torpedoes, drones, or arriving reinforcements. Kraken contains **8 armed warheads**; Hoplon, Lamprey B, Kraken, and MRC07 carry Shiva nuclear weapons. Boss cores can explode on death.
