@@ -41,3 +41,9 @@ The mixed battery gives broad coverage rather than a safe rear quarter. Salvage 
 The ion turrets are short-range discharge weapons with negligible damage. Strip intact beam, ion, power, and thrust components after the fight.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: no cargo containers are listed. Where you may meet it: triggered space support and Sentinel-M formations.
+
+## Formations and escalation
+
+Sentinel-M patrols now appear alone, in groups of up to five, or mixed with Sentinel-G — bigger fights than the original one-to-three-ship formations. Sentinel-M also has a "Watch Post" variant that keeps a Golden Knight fighter nearby as a liaison, even with no combat underway; this doesn't change the Sentinel-M itself, only the company it keeps.
+
+Attacking a Sentinel-M escalates the fight in stages: a first Sentinel-G reinforcement arrives, then — if you keep fighting — a second wave of two more Sentinel-G, and finally Golden Knights intervene against BASS. Backing off early avoids the later stages; a fight that runs long enough will draw all of it.

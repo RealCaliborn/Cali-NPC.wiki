@@ -42,6 +42,7 @@ B tier is warship-grade. It can tear apart light large grids, miners, freighters
 | [Modified Cargo Hauler](GIRR-Fleet#modified-cargo-hauler) | GIRR | 246,000 |
 | [Cargo Hauler](PRTH-Fleet#cargo-hauler) | PRTH | 213,600 |
 | [Sentinel-M](BASS-Fleet#sentinel-m) | BASS | 212,800 |
+| [The Sword of Justice](GKNT-Fleet#the-sword-of-justice) | GKNT | 202,132 known + unverified mounts |
 | [Modified Transport](GIRR-Fleet#modified-transport) | GIRR | 118,600* |
 | [Class B Probe](GIRR-Fleet#class-b-probe) | GIRR | 85,000* |
 

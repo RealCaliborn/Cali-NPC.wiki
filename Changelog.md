@@ -1,0 +1,68 @@
+[Home](Home)
+
+# Changelog
+
+Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
+
+## 3.2.0 (2026-07-21)
+
+- Nearly doubled the mod's total encounter roster (148 to 209 across the six factions) by filling in missing formation variants using only ships you've already met — more variety in what you run into, no new threats added to the existing five hostile factions.
+- Golden Knights patrols now call for backup when attacked: a damaged patrol can scramble nearby fighters, and if that's not enough, GKNT will pull in Poseidon's Wrath or Enclave allies to help. Golden Knights also now show up naturally escorting Enclave cargo runs and flying joint patrols with Poseidon's Wrath.
+- Golden Knights' reputation ladder (their friendly-helper system) got wider: high standing can now summon a combined-arms response, and the very top of the ladder has a rare chance to send their new flagship to your aid.
+- Blackmoon Security's Sentinel patrols now escalate when provoked: attacking one can draw a second Sentinel-G, then a pair of them, and eventually Golden Knight reinforcements against Blackmoon. New larger Sentinel formations added.
+- New Golden Knights flagship: **The Sword of Justice**. A heavily armored capital-class ship carrying railguns, plasma turrets, lasers, guided missiles, and a jump drive. Appears rarely as a deep-space boss encounter, or as an extremely rare top-tier Golden Knights reputation reward.
+
+## 3.1.4 (2026-07-20)
+
+- Every mobile NPC combat and cargo ship now spawns with an energy shield. Roughly 30 encounter types that previously arrived shieldless are covered, including fighters, sentinels, swarms, mayday waves, and reinforcements. Stations are unchanged.
+- Ships no longer spawn with missing weapons: 67 ghost blocks that silently vanished at spawn were fixed or replaced with working guns, and 10 empty mounts on the Scarab, Urchin B, and Swallow were re-armed.
+- 79 vanilla turrets that were effectively decorative because their aiming range was stuck at 0.1 m now aim properly, including interior defense turrets across 17 ships and the Saber's gatlings.
+- Boss encounters are now properly gated so multiple bosses cannot stack. The Boss Encounter no longer spawns two Krakens on top of each other, and the ThunderKraken variant is now actually used as a new heavy standoff threat.
+- All Poseidon's Wrath faction stations are now destructible; they were invulnerable by mistake.
+- 14 combat and reinforcement groups that could never despawn now clean up normally after fights.
+- Timer-driven weapon systems on 4 ships now actually fire, and silent chat callouts were restored on 5 ships.
+- Faction-screen text now uses the Blackmoon name consistently and includes several typo fixes.
+- Housekeeping: removed internal dead code, corrected Urchin loot-container names, and completed miscellaneous audit fixes.
+
+## 3.1.3 (2026-07-15)
+
+- Multi-ship encounters now spawn with at least 500 m between ships. An audit found 58 of 104 formations spawning too close — several with ships overlapping or inside each other's shield bubbles, and six spawning ships at the exact same coordinates (guaranteed collisions). Formations keep their shapes, just spread to safe distances.
+- Trident gyroscope bank halved (183 to 92) — more sim-speed relief on the biggest ship. Turning ability is unchanged; the removed gyros were verified non-structural.
+
+## 3.1.2 (2026-07-15)
+
+- Trident encounters no longer wreck sim speed. Two fixes: the Trident and its Hoplon escort were launching full-size Thunderbolt gunships that never despawned — up to 8 permanent extra warships piling into every encounter and lingering in the world afterward. They now launch their intended Nymph fighters instead, which clean up normally.
+- Trident point-defense bank trimmed from 56 to 18 PDX turrets, spread evenly so every hull face keeps anti-missile cover. Its torpedoes, railguns, EMPs and heavy guns are untouched — still the hardest-hitting Poseidon's Wrath ship, now far cheaper to simulate.
+
+## 3.1.1 (2026-07-10)
+
+- Restored the GIRR lead-ship target-detection callout sound.
+- Removed spurious error-log spam that appeared each time a GIRR heavy hauler spawned.
+
+## 3.1.0 (2026-07-10)
+
+- GIRR Modified Miner now maneuvers under AI control (added ion thrust covering all six directions).
+- Prebuilt prefab caches now ship with the mod — no more one-time build hitch the first time each ship spawns.
+
+## 3.0.9 (2026-07-10)
+
+- World speed limit raised to 400 m/s for both small and large grids.
+- All NPC autopilot speeds rescaled to stay competitive at the new ceiling.
+
+## 3.0.8 (2026-07-06)
+
+- GIRR and Poseidon's Wrath Nymph cargo containers now drop loot (a naming mismatch had been silently preventing it).
+
+## 3.0.7 (2026-07-06)
+
+- Kraken MAC cannons now fire.
+- Urchin B and Urchin S weapon fixes restoring their DPS.
+- VOID spawn frequency rebalanced.
+
+## 3.0.6 and earlier (2026-06-27 – 2026-07-05)
+
+Comprehensive V3 overhaul and early stabilization patches: faction reputation and neutrality fixes (Golden Knights and Enclave start neutral), station AI fixes, reinforcement/escort signal fixes across every faction, and numerous spawn-condition corrections that had been silently preventing encounters from appearing at all. Full detail in the repository `CHANGELOG.md`.
+
+---
+
+The unmodified classic version (Roach 2.1.1 and earlier) is archived separately: [Workshop item 3753253509](https://steamcommunity.com/sharedfiles/filedetails/?id=3753253509).

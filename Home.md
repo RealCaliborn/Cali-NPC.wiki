@@ -32,5 +32,7 @@ Both Workshop items are required:
 | [Weapons](Weapons) | Ranges, damage character, ammunition, and counterplay |
 | [Loot and Salvage](Loot-and-Salvage) | Reward objects, cargo, and practical salvage priorities |
 | [Spawning and Despawn](Spawning-and-Despawn) | Why encounters appear, change at arrival, replenish, persist, or leave |
+| [Spawngroups](Spawngroups) | Full reference: every named encounter, what it spawns, and how it's triggered |
+| [Changelog](Changelog) | Version history |
 
 Credits: Modular Encounters Systems by MeridiusIX.

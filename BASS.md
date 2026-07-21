@@ -6,7 +6,9 @@ Founded by Manny, Blackmoon Allied Security Services is a hostile private milita
 
 The investment firm Parks and Gimbal owns both a controlling interest in BASS and a large share of the debt of Allied Astronautical (ASTRA), an arms-dealing corporation that follows profit into warmongering and legally suspect work. Rumor holds that BASS manufactures opportunities for ASTRA to sell more wares.
 
-BASS is hostile by default and offers no player-facing trade or redemption path. Sentinels appear in space cargo-style encounters and triggered groups, including formations of one to three Sentinel-M units with Sentinel-G support. Their strength is coordination: ranged torpedoes backed by laser-beam coverage.
+BASS is hostile by default and offers no player-facing trade or redemption path. Sentinels appear in space cargo-style encounters and triggered groups, including formations that now scale up to five Sentinel-M units together or mixed Sentinel-M/Sentinel-G groups. Their strength is coordination: ranged torpedoes backed by laser-beam coverage.
+
+Provoking a Sentinel-M patrol doesn't end the fight where it started. A lone Sentinel-M under attack can call in one Sentinel-G, and if you're still pressing after that, a second pair of Sentinel-G follows — and if you keep going, Golden Knights show up against BASS. Some Sentinel-M patrols also keep a Golden Knight liaison fighter nearby even before any shooting starts, a sign BASS's aggression hasn't gone unnoticed by the law.
 
 ## Fleet roster
 

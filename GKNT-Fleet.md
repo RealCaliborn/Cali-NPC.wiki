@@ -39,3 +39,25 @@ This small-grid fighter relies on speed and attack geometry rather than capital 
 The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in its compact flight, weapon, and power hardware.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 1 smaller cargo container. Where you may meet it: mayday jumps, reputation-based helper encounters, and merchant protection responses.
+
+## The Sword of Justice
+
+*A heavily armored capital ship flying Golden Knights colors — this is the law showing up in force.*
+
+**Specs:** Large-grid ship, 2,194 blocks, single Remote Control; shield fitted at spawn (no built-in shields). Carries a jump drive, the only Golden Knights ship that does.
+
+**Role / tier:** capital flagship, **B tier** by measured firepower (**202,132 known DPS, several mounts still unverified**), but treated by the encounter itself as boss-tier — it uses its own dedicated anti-stack rule so it doesn't crowd out (or get crowded out by) Poseidon's Wrath's Trident or Void Walkers' Kraken and Leviathan. Its autopilot is modeled on Poseidon's Wrath's standoff-capital pattern, so expect it to hold range and lean on railguns and guided weapons rather than closing to brawl; exact engagement distances are unverified. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
+
+| Weapon | Count | Maximum range | Ammunition | DPS contribution |
+|---|---:|---:|---|---:|
+| MA PDX | 16 | 5,000 m | Guided missile | 96,000 |
+| AMS Laser | 4 | Unverified | Energy beam | 57,600 |
+| Railgunx Turret (150 mm) | 4 | 10,000 m | Railgun turret | 24,000 |
+| Nova Turret (Strike variant) | 4 | 4,500 m | Plasma | 18,332 |
+| Railgunx Turret (small) | 2 | 8,000 m | Railgun | 6,200 |
+| MA Gimbal Laser (armored variant) | 8 | Unverified | Energy beam (unverified variant) | Unverified |
+| MA Gladius | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | Unverified |
+
+Heavily plated for a Golden Knights hull — hundreds of heavy armor blocks make this the toughest thing the faction fields, not a fast interceptor. Salvage priorities are the railgun and plasma turrets, the jump drive, and intact power/thrust systems.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Where you may meet it: an extremely rare natural encounter in deep space, or an extremely rare reward for the highest Golden Knights reputation standing.
