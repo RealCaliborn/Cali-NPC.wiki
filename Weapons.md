@@ -89,3 +89,20 @@ This index covers every weapon family named in the fleet loadouts. Ranges and DP
 | In-game weapon | Maximum range | DPS each | Damage / ammunition | Practical counterplay |
 |---|---:|---:|---|---|
 | Guardian Drone Launcher | — | 0 direct | Deploys armed autonomous drones | Destroy or suppress the carrier while tracking the independent drones. |
+
+---
+
+## How these numbers were determined
+
+Every figure on this page comes from the mod's actual weapon data, not an estimate — each weapon's fire rate, damage, and reload behavior were read directly from its definition and cross-checked against every ship that carries it.
+
+Two figures are shown wherever they meaningfully differ:
+
+- **Nominal DPS** — the raw damage rate while a weapon is actively firing, as if it never had to stop.
+- **Sustained DPS** — what it can actually keep dishing out over a real fight, once its true throttle kicks in: some weapons overheat and need to cool down before their next shot, others fire in short bursts with a reload pause between them. Where only one figure is shown, the weapon has no such throttle, or its burst-cycle rate already is the honest number.
+
+Multi-barrel or multi-mount weapon systems — a turret built from several independent guns, for example — have every one of their firing points added together rather than counted as a single mount. Torpedoes and guided missiles are shown as their per-shot damage rather than a rate, since real output depends on reload time and whether they actually connect.
+
+A handful of weapons are marked **Unresolved** or **TBD** rather than guessed at — their damage couldn't be reliably determined this pass, usually because the weapon's own data is incomplete or it comes from a third-party source that isn't fully documented. A few vanilla and other-mod weapons keep earlier estimated figures where the underlying data wasn't accessible; those are labeled **estimated**.
+
+This reference was last fully corrected and cross-checked on 2026-07-22.
