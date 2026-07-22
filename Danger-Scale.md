@@ -44,7 +44,8 @@ B tier is warship-grade. It can tear apart light large grids, miners, freighters
 | [Sentinel-M](BASS-Fleet#sentinel-m) | BASS | Nominal: 196,000 · Sustained: 6,000 |
 | [The Sword of Justice](GKNT-Fleet#the-sword-of-justice) | GKNT | 202,132 known + TBD |
 | [Modified Transport](GIRR-Fleet#modified-transport) | GIRR | Nominal: 421,630 · Sustained: 184,865 |
-| [Class B Probe](GIRR-Fleet#class-b-probe) | GIRR | Nominal: 111,600 · Sustained: 8,348 |
+| [Modified Miner](GIRR-Fleet#modified-miner) | GIRR | Nominal: 252,212 · Sustained: 163,691 |
+| [Modified Hauler](GIRR-Fleet#modified-hauler) | GIRR | Nominal: 238,378 · Sustained: 116,924 |
 
 ## C tier — light/medium combat
 
@@ -56,8 +57,8 @@ C tier can shred small grids and work ships and can mission-kill an unprepared l
 | [Bulk Freighter](PRTH-Fleet#bulk-freighter) | PRTH | Nominal: 182,618 · Sustained: 135,050 |
 | [Speartip-FG](PRTH-Fleet#speartip-fg) | PRTH | Nominal: 176,052 · Sustained: 46,056 |
 | [The Crown](PRTH-Fleet#the-crown) | PRTH | Nominal: 110,124 · Sustained: 13,724 |
-| [Modified Miner](GIRR-Fleet#modified-miner) | GIRR | Nominal: 252,212 · Sustained: 163,691 |
-| [Modified Hauler](GIRR-Fleet#modified-hauler) | GIRR | Nominal: 238,378 · Sustained: 116,924 |
+| [Class B Probe](GIRR-Fleet#class-b-probe) | GIRR | Nominal: 111,600 · Sustained: 8,348 |
+| [Scarab](ECHO-Fleet#scarab) | ECHO | Nominal: 104,562 · Sustained: 12,474 |
 | [Sentinel-G](BASS-Fleet#sentinel-g) | BASS | Nominal: 76,808 · Sustained: 9,608 |
 | [Urchin S](VOID-Fleet#urchin-s) | VOID | Nominal: 194,250 · Sustained: 22,654 |
 | [Class A Probe](GIRR-Fleet#class-a-probe) | GIRR | Nominal: 89,000 · Sustained: 8,424 |
@@ -70,7 +71,6 @@ D tier is manageable for a prepared combat craft but remains dangerous to charac
 | Ship | Faction | Total DPS |
 |---|---|---:|
 | [Urchin B](VOID-Fleet#urchin-b) | VOID | Nominal: 60,155 · Sustained: 8,555 |
-| [Scarab](ECHO-Fleet#scarab) | ECHO | Nominal: 104,562 · Sustained: 12,474 |
 | [Stingbaby](VOID-Fleet#stingbaby) | VOID | 8,600 |
 | [Cargo Freighter](ECHO-Fleet#cargo-freighter) | ECHO | Nominal: 36,900 · Sustained: 17,700 |
 | [Small Cargo Ship](ECHO-Fleet#small-cargo-ship) | ECHO | Nominal: 33,600 · Sustained: 14,400 |
@@ -82,4 +82,4 @@ D tier is manageable for a prepared combat craft but remains dangerous to charac
 | [Swallow Light Fighter](GKNT-Fleet#swallow-light-fighter) | GKNT | 8,200 |
 | [Mandir](ECHO-Fleet#mandir) | ECHO | 0 |
 
-**Every ship's DPS reference has now been corrected from verified per-prefab weapon data (`.wiki-build/ship-facts/` plus a confirmed extraction-gap patch for `MA_Guardian`/`MA_Fixed_T3`/`MA_Fixed_T2` — see `prefab-dps-reference.md`), replacing the earlier armor-block-inflated figures. Both nominal and sustained totals are now shown wherever they differ. Several corrected totals would justify a different tier if the tiers were rebuilt from scratch — Class B Probe (now the lowest B-tier total by a wide margin, sitting mid-pack within C-tier's range), Modified Hauler and Modified Miner (now exceeding several B-tier ships), and Scarab (now exceeding two C-tier ships) — but no ship has been moved between tier tables this pass; tier reassignment is a planned future pass.**
+**Every ship's DPS reference has now been corrected from verified per-prefab weapon data (`.wiki-build/ship-facts/` plus a confirmed extraction-gap patch for `MA_Guardian`/`MA_Fixed_T3`/`MA_Fixed_T2` — see `prefab-dps-reference.md`), replacing the earlier armor-block-inflated figures. Both nominal and sustained totals are now shown wherever they differ. Four ships moved tiers to match the corrected numbers (2026-07-22): Class B Probe (B → C, was the lowest B-tier total by a wide margin), Modified Hauler and Modified Miner (C → B, both now exceed several former B-tier ships), and Scarab (D → C, now exceeds two former C-tier ships).**

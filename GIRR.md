@@ -16,9 +16,9 @@ GIRR is hostile by default. Its reputation arc is the straightforward pirate one
 | [Repurposed Passenger Transport](GIRR-Fleet#repurposed-passenger-transport) | B | Mixed heavy gunship |
 | [Modified Merchant](GIRR-Fleet#modified-merchant) | B | Laser/artillery gunship |
 | [Modified Cargo Hauler](GIRR-Fleet#modified-cargo-hauler) | B | Armed hauler with capital MAC |
-| [Class B Probe](GIRR-Fleet#class-b-probe) | B | Heavy bait platform |
-| [Modified Miner](GIRR-Fleet#modified-miner) | C | Cannon/railgun raider |
-| [Modified Hauler](GIRR-Fleet#modified-hauler) | C | Close brawler |
+| [Modified Miner](GIRR-Fleet#modified-miner) | B | Cannon/railgun raider |
+| [Modified Hauler](GIRR-Fleet#modified-hauler) | B | Close brawler |
+| [Class B Probe](GIRR-Fleet#class-b-probe) | C | Heavy bait platform |
 | [Class A Probe](GIRR-Fleet#class-a-probe) | C | Bait unit |
 
 See the [GIRR Fleet](GIRR-Fleet) for complete loadouts and encounter notes.

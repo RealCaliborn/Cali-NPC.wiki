@@ -10,7 +10,7 @@ ECHO begins neutral and is tradeable. Attacking or grinding ECHO property damage
 
 | Hull | Tier | Role |
 |---|---:|---|
-| [Scarab](ECHO-Fleet#scarab) | D | Defensive escort |
+| [Scarab](ECHO-Fleet#scarab) | C | Defensive escort |
 | [Cargo Freighter](ECHO-Fleet#cargo-freighter) | D | Armed merchant |
 | [Small Cargo Ship](ECHO-Fleet#small-cargo-ship) | D | Light merchant |
 | [Port Royal](ECHO-Fleet#port-royal) | D | Armed station / trade-station variant |

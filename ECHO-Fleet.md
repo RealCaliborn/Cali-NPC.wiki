@@ -10,7 +10,7 @@ ECHO is neutral and tradeable by default. Its mobile grids replenish weapons dur
 
 **Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** defensive brawler, **D tier**, **Nominal: 104,562 · Sustained: 12,474 DPS**. It closes rather than holding a naval standoff and can protect ECHO traffic. It closes to about **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** defensive brawler, **C tier**, **Nominal: 104,562 · Sustained: 12,474 DPS**. It closes rather than holding a naval standoff and can protect ECHO traffic. It closes to about **900 m** and breaks off beyond **1,000 m**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|

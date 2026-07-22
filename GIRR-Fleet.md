@@ -168,7 +168,7 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 **Specs:** Large-grid ship, ~150 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy bait platform, **B tier**, **Nominal: 111,600 · Sustained: 8,348 DPS**. It fights around **2,000–2,250 m** after activation. Engaging it can draw heavier GIRR forces.
+**Role / tier:** heavy bait platform, **C tier**, **Nominal: 111,600 · Sustained: 8,348 DPS**. It fights around **2,000–2,250 m** after activation. Engaging it can draw heavier GIRR forces.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -187,7 +187,7 @@ This is a laser platform — AMS and fixed beam mounts — disguised as an objec
 
 **Specs:** Large-grid ship, ~1,450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff raider, **C tier**, **Nominal: 252,212 · Sustained: 163,691 DPS**. Standard behavior holds around **2,000–2,250 m**; mayday opposition variants can use **4,500–4,750 m** spacing.
+**Role / tier:** standoff raider, **B tier**, **Nominal: 252,212 · Sustained: 163,691 DPS**. Standard behavior holds around **2,000–2,250 m**; mayday opposition variants can use **4,500–4,750 m** spacing.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -209,7 +209,7 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 **Specs:** Large-grid ship, ~1,750 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** close brawler, **C tier**, **Nominal: 238,378 · Sustained: 116,924 DPS**. It closes to about **400 m** and breaks off beyond **700 m**.
+**Role / tier:** close brawler, **B tier**, **Nominal: 238,378 · Sustained: 116,924 DPS**. It closes to about **400 m** and breaks off beyond **700 m**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
