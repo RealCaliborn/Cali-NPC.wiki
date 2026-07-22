@@ -49,7 +49,7 @@ B tier is warship-grade. It can tear apart light large grids, miners, freighters
 
 ## C tier — light/medium combat
 
-C tier can shred small grids and work ships and can mission-kill an unprepared large grid. Specialized weapons matter: Sentinel-G and Urchin S carry very short-range ion turrets, while The Crown is a station rather than a roaming attacker.
+C tier can shred small grids and work ships and can mission-kill an unprepared large grid. Specialized weapons matter: Sentinel-G and Urchin S carry very short-range EMP Turret mounts, while The Crown is a station rather than a roaming attacker.
 
 | Ship | Faction | Total DPS |
 |---|---|---:|
@@ -82,4 +82,4 @@ D tier is manageable for a prepared combat craft but remains dangerous to charac
 | [Swallow Light Fighter](GKNT-Fleet#swallow-light-fighter) | GKNT | 8,200 |
 | [Mandir](ECHO-Fleet#mandir) | ECHO | 0 |
 
-**Every ship's DPS reference has now been corrected from verified per-prefab weapon data (`.wiki-build/ship-facts/` plus a confirmed extraction-gap patch for `MA_Guardian`/`MA_Fixed_T3`/`MA_Fixed_T2` — see `prefab-dps-reference.md`), replacing the earlier armor-block-inflated figures. Both nominal and sustained totals are now shown wherever they differ. Four ships moved tiers to match the corrected numbers (2026-07-22): Class B Probe (B → C, was the lowest B-tier total by a wide margin), Modified Hauler and Modified Miner (C → B, both now exceed several former B-tier ships), and Scarab (D → C, now exceeds two former C-tier ships).**
+**Every ship's DPS reference has now been corrected from verified per-prefab weapon data (`.wiki-build/ship-facts/` plus a confirmed extraction-gap patch for `Guardian T4 Beam (5-barrel)`/`T3 Fixed Laser`/`T2 Fixed Laser` — see `prefab-dps-reference.md`), replacing the earlier armor-block-inflated figures. Both nominal and sustained totals are now shown wherever they differ. Four ships moved tiers to match the corrected numbers (2026-07-22): Class B Probe (B → C, was the lowest B-tier total by a wide margin), Modified Hauler and Modified Miner (C → B, both now exceed several former B-tier ships), and Scarab (D → C, now exceeds two former C-tier ships).**

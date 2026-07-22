@@ -14,12 +14,12 @@ Golden Knight fighters replenish their weapons during active encounters. They ar
 
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|
-| Tank Plasma Cannon | 4 | Unresolved | Plasma ammunition | TBD |
-| Gatling Turret | 2 | 800 m | 25×184 mm NATO | 1,000 |
-| Fixed Rotary Cannon | 1 | 2,200 m | Gatling ammunition | 2,500 |
+| Fixed 10MJ Plasma Cannon | 4 | Unresolved | Plasma ammunition | TBD |
+| Gatling Gun / Turret | 2 | 800 m | 25×184 mm NATO | 1,000 |
+| 30mm Rotary Cannon | 1 | 2,200 m | Gatling ammunition | 2,500 |
 | Rocket Launcher | 2 | 1,000 m | 200 mm missiles | 400 |
 
-This small-grid fighter relies on speed and attack geometry rather than capital armor. Useful salvage is concentrated in compact weapons, thrusters, power, and control systems. The 4× Tank Plasma Cannon mounts collide with a same-named WeaponDefinition in the same dependency mod that has RateOfFire=1/ShotsInBurst=1 — it looks non-functional or a placeholder, so no reliable DPS is derived for it yet; treat fighter passes as dangerous until it's verified in play.
+This small-grid fighter relies on speed and attack geometry rather than capital armor. Useful salvage is concentrated in compact weapons, thrusters, power, and control systems. The 4× Fixed 10MJ Plasma Cannon mounts collide with a same-named WeaponDefinition in the same dependency mod that has RateOfFire=1/ShotsInBurst=1 — it looks non-functional or a placeholder, so no reliable DPS is derived for it yet; treat fighter passes as dangerous until it's verified in play.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 2 smaller cargo containers. Where you may meet it: space patrols, mayday jumps, reputation-based helper encounters, and merchant protection responses.
 
@@ -33,7 +33,7 @@ This small-grid fighter relies on speed and attack geometry rather than capital 
 
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|
-| EX Blaster | 4 | 1,200 m | Energy-bolt projectiles | 8,000 |
+| EX-Blaster | 4 | 1,200 m | Energy-bolt projectiles | 8,000 |
 | Rocket Launcher | 1 | 1,000 m | 200 mm missile | 200 |
 
 The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in its compact flight, weapon, and power hardware.
@@ -50,14 +50,14 @@ The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in
 
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|
-| MA PDX | 16 | 2,500 m | Energy beam | 96,000 |
-| AMS Laser | 4 | 1,500 m | Energy beam | 57,600 |
-| Railgunx Turret (150 mm) | 4 | 10,000 m | Railgun turret | 24,000 |
-| Nova Turret (Strike variant) | 4 | 4,500 m | Plasma | 18,332 |
-| Railgunx Turret (small) | 2 | 8,000 m | Railgun | 6,200 |
-| MA Gimbal Laser (armored variant) | 8 | Unverified | Energy beam (unverified variant) | Unverified |
-| MA Gladius | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | Unverified |
+| T1 PDX Laser | 16 | 2,500 m | Energy beam | 96,000 |
+| Discoball Laser AMS | 4 | 1,500 m | Energy beam | 57,600 |
+| 150mm Railgun Turret | 4 | 4,000 m | Railgun turret | 24,000 |
+| Nova Strike Turret (3-barrel) | 4 | 4,500 m, will not engage inside 500 m | Plasma | 18,332 |
+| 75mm Railgun Turret | 2 | 3,000 m | Railgun | 6,200 |
+| T1 Gimbal Laser Armored | 8 | Unverified | Energy beam (unverified variant) | Unverified |
+| Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | Unverified |
 
-Heavily plated for a Golden Knights hull — hundreds of heavy armor blocks make this the toughest thing the faction fields, not a fast interceptor. Salvage priorities are the railgun and plasma turrets, the jump drive, and intact power/thrust systems. This ship predates the `.wiki-build/ship-facts/` extraction pass and its figures are kept as-is from the prior doc; the MA Gimbal Laser (armored variant) and MA Gladius mounts remain genuinely unverified for this specific hull rather than assumed equal to the general weapon reference.
+Heavily plated for a Golden Knights hull — hundreds of heavy armor blocks make this the toughest thing the faction fields, not a fast interceptor. Salvage priorities are the railgun and plasma turrets, the jump drive, and intact power/thrust systems. This ship predates the `.wiki-build/ship-facts/` extraction pass and its figures are kept as-is from the prior doc; the T1 Gimbal Laser Armored and Gladius Heavy Laser mounts remain genuinely unverified for this specific hull rather than assumed equal to the general weapon reference.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Where you may meet it: an extremely rare natural encounter in deep space, or an extremely rare reward for the highest Golden Knights reputation standing.

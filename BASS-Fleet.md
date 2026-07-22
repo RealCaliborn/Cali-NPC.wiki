@@ -14,10 +14,10 @@ All BASS grids replenish their weapon systems during an encounter. Counts and DP
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| MA PDT | 8 | 2,500 m | Energy beam | 48,000 | 2,400 |
-| M1 Torpedo | 7 | 10,000 m | Guided torpedo | 112,000 | — |
-| MA PDX | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
-| MA Gimbal Laser | 2 | 2,500 m | Energy beam | 12,000 | 1,200 |
+| PDT Point Defense Turret | 8 | 1,000 m, minimum 50 m | Energy beam | 48,000 | 2,400 |
+| M-1 Torpedo | 7 | 10,000 m | Guided torpedo | 112,000 | — |
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
+| T1 Gimbal Laser | 2 | 2,500 m | Energy beam | 12,000 | 1,200 |
 
 The mixed battery gives broad coverage rather than a safe rear quarter. Salvage priorities are the torpedo and beam systems plus intact propulsion and power components.
 
@@ -33,12 +33,12 @@ The mixed battery gives broad coverage rather than a safe rear quarter. Salvage 
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| MA PDT | 8 | 2,500 m | Energy beam | 48,000 | 2,400 |
-| Ion Turret | 4 | 750 m | Ion beam; negligible damage | 0 | 0 |
-| MA PDX | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
-| MA Gladius | 1 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 4,808 |
+| PDT Point Defense Turret | 8 | 1,000 m, minimum 50 m | Energy beam | 48,000 | 2,400 |
+| EMP Turret | 4 | 750 m | Ion beam; negligible damage | 0 | 0 |
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
+| Gladius Heavy Laser | 1 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 4,808 |
 
-The ion turrets are short-range discharge weapons with negligible damage. Strip intact beam, ion, power, and thrust components after the fight.
+The EMP Turret mounts are short-range discharge weapons with negligible damage. Strip intact beam, ion, power, and thrust components after the fight.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: no cargo containers are listed. Where you may meet it: triggered space support and Sentinel-M formations.
 

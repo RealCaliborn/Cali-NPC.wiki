@@ -14,21 +14,21 @@ Poseidon's Wrath grids replenish weapons during encounters. Their doctrine mixes
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| M1 Torpedo | 22 | 10,000 m | Guided torpedo | 352,000 | — |
-| MA PDX | 18 | 2,500 m | Energy beam | 108,000 | 10,800 |
-| Ion Turret | 12 | 750 m | Ion beam; negligible damage | 0 | 0 |
-| MXA Shiva | 12 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | ~0 (area blast) |
-| Small Railgun Turret | 12 | 8,000 m | 75 mm railgun ammunition | 37,200 | 9,300 |
-| Gimbal Laser T2 Armored | 8 | 2,500 m | Energy beam | 48,000 | 8,000 |
-| Paladin Cannon | 5 | 3,500 m | Heavy cannon ammunition | — | 13,940 |
-| MA Derecho | 4 | 5,000 m | Guided missile | 24,000 | 24,000 |
-| MA Gladius | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 19,232 |
-| MA T2 PDX | 4 | 2,500 m | Energy beam | 24,000 | 4,000 |
-| MA Fixed T3 | 4 | 2,500 m | Fixed energy beam | 28,800 | 19,200 |
-| MXA MACL | 2 | Map-wide (sync-distance cap) | MAC ammunition | 114,000 | 1,868 |
-| Nova Strike Plasma Turret | 2 | 4,500 m | Plasma projectile | 27,500 | 27,500 |
-| MA Guardian | 2 | 2,500 m | 5-barrel laser beam | — | 48,000 |
-| Guardian Drone Launcher | 1 | — | Autonomous drone | — | 0 |
+| M-1 Torpedo | 22 | 10,000 m | Guided torpedo | 352,000 | — |
+| T1 PDX Laser | 18 | 2,500 m | Energy beam | 108,000 | 10,800 |
+| EMP Turret | 12 | 750 m | Ion beam; negligible damage | 0 | 0 |
+| Shiva Missile Pod | 12 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | ~0 (area blast) |
+| 75mm Railgun Turret | 12 | 3,000 m | 75 mm railgun ammunition | 37,200 | 9,300 |
+| T2 Gimbal Laser Armored | 8 | 2,500 m | Energy beam | 48,000 | 8,000 |
+| Paladin Cannon | 5 | 3,000 m | Heavy cannon ammunition | — | 13,940 |
+| MA Derecho Missile Storm | 4 | 4,500 m | Guided missile | 24,000 | 24,000 |
+| Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 19,232 |
+| PDX Laser T2 | 4 | 2,500 m | Energy beam | 24,000 | 4,000 |
+| T3 Fixed Laser | 4 | 2,500 m | Fixed energy beam | 28,800 | 19,200 |
+| Mark IX MAC | 2 | Map-wide (sync-distance cap) | MAC ammunition | 114,000 | 1,868 |
+| Nova Strike Turret (3-barrel) | 2 | 4,500 m, will not engage inside 500 m | Plasma projectile | 27,500 | 27,500 |
+| Guardian T4 Beam (5-barrel) | 2 | 2,500 m | 5-barrel laser beam | — | 48,000 |
+| Guardian AI Launcher | 1 | — | Autonomous drone | — | 0 |
 
 High-value salvage includes torpedo systems, MACs, drone hardware, power, and control blocks.
 
@@ -44,11 +44,11 @@ High-value salvage includes torpedo systems, MACs, drone hardware, power, and co
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| MA PDX | 15 | 2,500 m | Energy beam | 90,000 | 9,000 |
-| M1 Torpedo | 12 | 10,000 m | Guided torpedo | 192,000 | — |
-| MA Crouching Tiger | 12 | 3,500 m | 150 mm shells | — | 16,092 |
-| Archer Pod | 4 | 10,000 m | Guided explosive missiles | ~2 | ~2 |
-| MXA Shiva | 4 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | ~0 (area blast) |
+| T1 PDX Laser | 15 | 2,500 m | Energy beam | 90,000 | 9,000 |
+| M-1 Torpedo | 12 | 10,000 m | Guided torpedo | 192,000 | — |
+| Crouching Tiger AC 150mm | 12 | 2,500 m | 150 mm shells | — | 16,092 |
+| M42 Archer Missile Pod | 4 | 10,000 m | Guided explosive missiles | ~2 | ~2 |
+| Shiva Missile Pod | 4 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | ~0 (area blast) |
 
 Treat unexploded nuclear ordnance and a dying weapons section with caution. Salvage priorities are torpedo launchers, beam and ballistic systems, power, and thrust.
 
@@ -64,9 +64,9 @@ Treat unexploded nuclear ordnance and a dying weapons section with caution. Salv
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Heavy Bolter | 14 | 3,500 m | Bolter ammunition | 288,750 | 43,316 |
-| Medium Railgun Turret | 8 | 10,000 m | Railgun ammunition | 48,000 | 24,000 |
-| MA PDX | 2 | 2,500 m | Energy beam | 12,000 | 1,200 |
+| Heavy Bolter | 14 | 3,000 m | Bolter ammunition | 288,750 | 43,316 |
+| 150mm Railgun Turret | 8 | 4,000 m | Railgun ammunition | 48,000 | 24,000 |
+| T1 PDX Laser | 2 | 2,500 m | Energy beam | 12,000 | 1,200 |
 | Interior Turret | 1 | 800 m | Rifle ammunition | 300 | 300 |
 
 The concentrated bolter bank makes intact weapon blocks and ammunition-handling components the obvious salvage prize.
@@ -83,10 +83,10 @@ The concentrated bolter bank makes intact weapon blocks and ammunition-handling 
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| MA Blister 32 | 20 | 2,000 m | 30 mm shells | 192,000 | 64,000 |
-| Heavy Bolter | 6 | 3,500 m | Bolter ammunition | 123,750 | 18,564 |
-| MA Crouching Tiger | 3 | 3,500 m | 150 mm shells | — | 4,023 |
-| Paladin Cannon | 2 | 3,500 m | Heavy cannon ammunition | — | 5,576 |
+| MA Blister Turret | 20 | 1,250 m | 30 mm shells | 192,000 | 64,000 |
+| Heavy Bolter | 6 | 3,000 m | Bolter ammunition | 123,750 | 18,564 |
+| Crouching Tiger AC 150mm | 3 | 2,500 m | 150 mm shells | — | 4,023 |
+| Paladin Cannon | 2 | 3,000 m | Heavy cannon ammunition | — | 5,576 |
 | Interior Turret | 1 | 800 m | Rifle ammunition | 300 | 300 |
 
 Salvage priorities are bolters, autocannons, thrust, and power.
@@ -103,8 +103,8 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Heavy Bolter | 8 | 3,500 m | Bolter ammunition | 165,000 | 24,752 |
-| MA PDX | 8 | 2,500 m | Energy beam | 48,000 | 4,800 |
+| Heavy Bolter | 8 | 3,000 m | Bolter ammunition | 165,000 | 24,752 |
+| T1 PDX Laser | 8 | 2,500 m | Energy beam | 48,000 | 4,800 |
 | Interior Turret | 2 | 800 m | Rifle ammunition | 600 | 600 |
 
 **Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: 8 large cargo holds, 1 smaller cargo container. Where you may meet it: space cargo lanes and random deep-space encounters, alone or with protection.
@@ -119,16 +119,16 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| M58 Archer Pod | 6 | 10,000 m | Guided explosive missiles | ~3 | ~3 |
-| MA Crouching Tiger | 4 | 3,500 m | 150 mm shells | — | 5,364 |
+| M58 Archer Missile Pod | 6 | 7,500 m | Guided explosive missiles | ~3 | ~3 |
+| Crouching Tiger AC 150mm | 4 | 2,500 m | 150 mm shells | — | 5,364 |
 | Interior Turret | 3 | 800 m | Rifle ammunition | 900 | 900 |
-| MA Blister | 2 | 2,000 m | 30 mm shells | 19,200 | 6,400 |
-| MA Interior Laser | 2 | 1,000 m | Energy beam | 28,800 | 100 |
-| MXA BreakWater | 2 | 10,000 m | Heavy railgun ammunition | 116,250 | 116,250 |
-| C200 mm Turret | 1 | 8,000 m | AP/HE shells | 4,000 | 3,333 |
-| MA PDX | 1 | 2,500 m | Energy beam | 6,000 | 600 |
-| Archer Pod | 1 | 10,000 m | Guided explosive missiles | 0 | 0 |
-| MXA SoF Coilgun | 1 | 8,000 m | Coilgun ammunition | 2,100 | 2,100 |
+| MA Blister Turret | 2 | 1,250 m | 30 mm shells | 19,200 | 6,400 |
+| Tetra Interior Defense Laser | 2 | 1,000 m | Energy beam | 28,800 | 100 |
+| Mark 15 Breakwater (3-barrel) | 2 | 5,500 m | Heavy railgun ammunition | 116,250 | 116,250 |
+| 203mm Gun Turret | 1 | 3,500 m | AP/HE shells | 4,000 | 3,333 |
+| T1 PDX Laser | 1 | 2,500 m | Energy beam | 6,000 | 600 |
+| M42 Archer Missile Pod | 1 | 10,000 m | Guided explosive missiles | 0 | 0 |
+| 11A2R1 Deckgun | 1 | 4,000 m | Coilgun ammunition | 2,100 | 2,100 |
 
 **Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: no cargo containers are listed. Where you may meet it: space cargo lanes and random deep-space encounters, alone or with protection.
 
@@ -142,8 +142,8 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| MA Tiger | 22 | 3,500 m | 150 mm shells | — | 29,502 |
-| Railgun | 9 | 10,000 m | 250 mm, 32,500-damage slugs | 146,250 | 16,254 |
+| Tiger AC 150mm | 22 | 2,500 m | 150 mm shells | — | 29,502 |
+| Railgun250mm (fixed) | 9 | 10,000 m | 250 mm, 32,500-damage slugs | 146,250 | 16,254 |
 | Interior Turret | 1 | 800 m | Rifle ammunition | 300 | 300 |
 
 Ballistic cannons and railguns are the main salvage draw.
@@ -160,8 +160,8 @@ Ballistic cannons and railguns are the main salvage draw.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Gatling Gun | 14 | 800 m | 25×184 mm NATO | 7,000 | 7,000 |
-| Fixed 150 mm Railgun | 4 | 10,000 m | Railgun ammunition | 36,000 | 4,500 |
+| Gatling Gun / Turret | 14 | 800 m | 25×184 mm NATO | 7,000 | 7,000 |
+| Railgun150mm (fixed) | 4 | 10,000 m | Railgun ammunition | 36,000 | 4,500 |
 
 Railguns, compact thrusters, and power are worthwhile salvage. It commonly screens Hoplon and Trident groups.
 
@@ -177,10 +177,10 @@ Railguns, compact thrusters, and power are worthwhile salvage. It commonly scree
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| MA PDX | 6 | 2,500 m | Energy beam | 36,000 | 3,600 |
-| M1 Torpedo | 4 | 10,000 m | Guided torpedo | 64,000 | — |
-| M8 Launcher | 4 | 4,000 m | Guided missile | 124 | 124 |
-| CIWS | 2 | 2,200 m | Point-defense ammunition | 10,000 | 10,000 |
+| T1 PDX Laser | 6 | 2,500 m | Energy beam | 36,000 | 3,600 |
+| M-1 Torpedo | 4 | 10,000 m | Guided torpedo | 64,000 | — |
+| M-8 Destroyer Launcher | 4 | 4,000 m | Guided missile | 124 | 124 |
+| 30mm CIWS Turret | 2 | 1,200 m | Point-defense ammunition | 10,000 | 10,000 |
 
 **Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: 3 smaller cargo containers. Where you may meet it: inner and outer space installations and VOID mayday sites.
 
@@ -194,11 +194,11 @@ Railguns, compact thrusters, and power are worthwhile salvage. It commonly scree
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| M8 Launcher | 2 | 4,000 m | Guided missile | 62 | 62 |
-| MA PDX | 1 | 2,500 m | Energy beam | 6,000 | 600 |
-| CIWS | 1 | 2,200 m | Point-defense ammunition | 5,000 | 5,000 |
-| C200 mm Turret | 1 | 8,000 m | AP/HE shells | 4,000 | 3,333 |
+| M-8 Destroyer Launcher | 2 | 4,000 m | Guided missile | 62 | 62 |
+| T1 PDX Laser | 1 | 2,500 m | Energy beam | 6,000 | 600 |
+| 30mm CIWS Turret | 1 | 1,200 m | Point-defense ammunition | 5,000 | 5,000 |
+| 203mm Gun Turret | 1 | 3,500 m | AP/HE shells | 4,000 | 3,333 |
 | Interior Turret | 1 | 800 m | Rifle ammunition | 300 | 300 |
-| C100 mm Turret | 1 | About 8,000 m | HE shells plus 2,500 m flak | ~150 | ~150 |
+| 100mm Gun Turret | 1 | 2,500 m | HE shells plus short-range flak | ~150 | ~150 |
 
 **Player intel:** The standard version has Shield system: yes—1 NPC-grade shield emitter and 1 controller; the trade version has no shield system. Container layout: 1 locker or weapon-rack container, 2 large cargo holds, 1 smaller cargo container. Where you may meet it: outer-space installations and trade encounters, plus inner or outer VOID mayday sites.

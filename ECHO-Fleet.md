@@ -14,12 +14,12 @@ ECHO is neutral and tradeable by default. Its mobile grids replenish weapons dur
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Armored Gimbal Laser | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
-| MA PDX | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
-| MA Fixed T2 | 4 | 2,500 m | Energy beam | 24,000 | 4,000 |
-| M8 Launcher | 2 | 4,000 m | Guided missile | 62 | 62 |
-| Ion Turret | 2 | 750 m | Ion beam; negligible damage | 0 | 0 |
-| Railgun | 2 | 10,000 m | 250 mm, 32,500-damage slugs | 32,500 | 3,612 |
+| T1 Gimbal Laser Armored | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
+| T2 Fixed Laser | 4 | 2,500 m | Energy beam | 24,000 | 4,000 |
+| M-8 Destroyer Launcher | 2 | 4,000 m | Guided missile | 62 | 62 |
+| EMP Turret | 2 | 750 m | Ion beam; negligible damage | 0 | 0 |
+| Railgun250mm (fixed) | 2 | 10,000 m | 250 mm, 32,500-damage slugs | 32,500 | 3,612 |
 
 Salvage priorities are beams, railguns, lasers, ion systems, and flight hardware.
 
@@ -36,8 +36,8 @@ Salvage priorities are beams, railguns, lasers, ion systems, and flight hardware
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | Interior Turret | 3 | 800 m | Rifle ammunition | 900 | 900 |
-| Large Ion Cannon | 3 | 2,500 m | Ion beam | 7,200 | 7,200 |
-| MA Blister | 3 | 2,000 m | 30 mm shells | 28,800 | 9,600 |
+| Ion Cannon | 3 | 2,500 m | Ion beam | 7,200 | 7,200 |
+| MA Blister Turret | 3 | 1,250 m | 30 mm shells | 28,800 | 9,600 |
 
 Coverage is defensive rather than a concentrated bow battery. Armor distribution is unverified.
 
@@ -53,8 +53,8 @@ Coverage is defensive rather than a concentrated bow battery. Armor distribution
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| MA Blister | 3 | 2,000 m | 30 mm shells | 28,800 | 9,600 |
-| Large Ion Cannon | 2 | 2,500 m | Ion beam | 4,800 | 4,800 |
+| MA Blister Turret | 3 | 1,250 m | 30 mm shells | 28,800 | 9,600 |
+| Ion Cannon | 2 | 2,500 m | Ion beam | 4,800 | 4,800 |
 
 Armor distribution is unverified.
 
@@ -71,8 +71,8 @@ Armor distribution is unverified.
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | Interior Turret | 6 | 800 m | Rifle ammunition | 1,800 | 1,800 |
-| MA PDX | 2 | 2,500 m | Energy beam | 12,000 | 1,200 |
-| MA T2 PDX | 2 | 2,500 m | Energy beam | 12,000 | 2,000 |
+| T1 PDX Laser | 2 | 2,500 m | Energy beam | 12,000 | 1,200 |
+| PDX Laser T2 | 2 | 2,500 m | Energy beam | 12,000 | 2,000 |
 
 Store initialization is used for trade encounters.
 
