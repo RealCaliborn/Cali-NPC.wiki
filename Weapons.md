@@ -105,4 +105,6 @@ Multi-barrel or multi-mount weapon systems — a turret built from several indep
 
 A handful of weapons are marked **Unresolved** or **TBD** rather than guessed at — their damage couldn't be reliably determined this pass, usually because the weapon's own data is incomplete or it comes from a third-party source that isn't fully documented. A few vanilla and other-mod weapons keep earlier estimated figures where the underlying data wasn't accessible; those are labeled **estimated**.
 
+**A note on range.** The figures above reflect a weapon's output at close-to-moderate range. The railgun family in particular — Fixed Railgun, the Railgun Turret, Small Railgun Turret, and Medium Railgun Turret — actually loses damage the further its shot has to travel, dropping to about half by the time it reaches its listed maximum range. AMS Laser falls off even sooner, down to less than a third of its close-range damage at long range. The heavy AP turrets (C300/C400/C500 mm) and Heavy Bolter don't have this problem — their damage holds steady across their whole range. So a ship built around heavy railguns hits hardest up close; don't expect the same punch from it at the far edge of its range.
+
 This reference was last fully corrected and cross-checked on 2026-07-22.
