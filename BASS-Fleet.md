@@ -10,14 +10,14 @@ All BASS grids replenish their weapon systems during an encounter. Counts and DP
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** long-range sentinel, **B tier**, **212,800 DPS**. It tries to hold **7,750–8,000 m**, using torpedoes at range while its lasers cover closer threats. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
+**Role / tier:** long-range sentinel, **B tier**, **Nominal: 196,000 · Sustained: 6,000 DPS**. It tries to hold **7,750–8,000 m**, using torpedoes at range while its lasers cover closer threats. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
 
-| Weapon | Count | Maximum range | Ammunition | DPS contribution |
-|---|---:|---:|---|---:|
-| MA PDT | 8 | 2,500 m | Energy beam | 48,000 |
-| M1 Torpedo | 7 | 10,000 m | Guided torpedo | 112,000 |
-| MA PDX | 4 | 2,500 m | Energy beam | 24,000 |
-| MA Gimbal Laser | 2 | 2,500 m | Energy beam | 28,000 |
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| MA PDT | 8 | 2,500 m | Energy beam | 48,000 | 2,400 |
+| M1 Torpedo | 7 | 10,000 m | Guided torpedo | 112,000 | — |
+| MA PDX | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
+| MA Gimbal Laser | 2 | 2,500 m | Energy beam | 12,000 | 1,200 |
 
 The mixed battery gives broad coverage rather than a safe rear quarter. Salvage priorities are the torpedo and beam systems plus intact propulsion and power components.
 
@@ -29,14 +29,14 @@ The mixed battery gives broad coverage rather than a safe rear quarter. Salvage 
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** close-range sentinel, **C tier**, **72,000 DPS**. It uses a close-brawler pattern while Sentinel-M units hold farther out. It closes to about **400 m** and breaks off beyond **700 m**.
+**Role / tier:** close-range sentinel, **C tier**, **Nominal: 76,808 · Sustained: 9,608 DPS**. It uses a close-brawler pattern while Sentinel-M units hold farther out. It closes to about **400 m** and breaks off beyond **700 m**.
 
-| Weapon | Count | Maximum range | Ammunition | DPS contribution |
-|---|---:|---:|---|---:|
-| MA PDT | 8 | 2,500 m | Energy beam | 48,000 |
-| Ion Turret | 4 | 750 m | Ion beam; negligible damage | 0 |
-| MA PDX | 4 | 2,500 m | Energy beam | 24,000 |
-| MA Gladius | 1 | Laser 2,500 m; ion 750 m | Dual energy beams | Unverified |
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| MA PDT | 8 | 2,500 m | Energy beam | 48,000 | 2,400 |
+| Ion Turret | 4 | 750 m | Ion beam; negligible damage | 0 | 0 |
+| MA PDX | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
+| MA Gladius | 1 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 4,808 |
 
 The ion turrets are short-range discharge weapons with negligible damage. Strip intact beam, ion, power, and thrust components after the fight.
 

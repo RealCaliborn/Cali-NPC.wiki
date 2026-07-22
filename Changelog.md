@@ -4,6 +4,19 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.2.1 (2026-07-21)
+
+- Blackmoon Security's Sentinels can now talk: terse, cold status callouts when they spot you, take damage, call in help through their Distress Network, or stand watch — matching their mercenary-machine feel, with new sound effects to match.
+- Golden Knights patrols and their new flagship now have their own combat radio chatter, separate from the civilians they rescue: dispatch-style calls when they engage, take damage, or scramble reinforcements, plus a proper command voice for the Sword of Justice directing the fight.
+- Golden Knights' VIP-escort patrols now announce when they take up escort position, when the ship they're protecting comes under attack, and when the job's done.
+- Enclave's Scarab escort ship, previously silent, now has full combat chatter matching the rest of Enclave's fleet.
+- Void Walkers' ThunderKraken and the small Stingbaby/StingBro escorts now join the ambient Void scream broadcasts other Void ships already had.
+- Added new sound effects to existing Gerry's Independent Republican Regiment and Poseidon's Wrath chatter (jump drives, engaging enemies, territorial warnings, fighter launches) that previously played silently.
+- Fixed a bug where two Void Walker bosses (Kraken, Leviathan, or the ThunderKraken variant) could spawn near each other at the same time — they now properly avoid stacking, same as other factions' flagships.
+- Fixed the same stacking issue for Golden Knights' new flagship, The Sword of Justice.
+- Gerry's Independent Republican Regiment's MRC07 cruiser now follows the same boss-encounter spacing rules as other factions' flagships.
+- Blackmoon Security's jetpack-suppression field — previously non-functional — now actually works as intended.
+
 ## 3.2.0 (2026-07-21)
 
 - Nearly doubled the mod's total encounter roster (148 to 209 across the six factions) by filling in missing formation variants using only ships you've already met — more variety in what you run into, no new threats added to the existing five hostile factions.
