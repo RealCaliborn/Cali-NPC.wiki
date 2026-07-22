@@ -36,11 +36,11 @@ High-value salvage includes torpedo systems, MACs, drone hardware, power, and co
 
 ## Hoplon
 
-*A shield-wall ship in spirit: distant, deliberate, and carrying nuclear teeth.*
+*A shield-wall ship in spirit: deliberate, close enough now to use every gun, and carrying nuclear teeth.*
 
 **Specs:** Large-grid ship, ~900 blocks; Shield system: yes—1 NPC-grade shield emitter and 2 controllers.
 
-**Role / tier:** long-range heavy escort, **B tier**, **Nominal: 298,094 · Sustained: 25,094 DPS**. It tries to hold **7,750–8,000 m**, pressing with torpedoes, laser beams, and ballistic cannon fire. Its four Shiva nuclear torpedoes are area weapons whose danger is not captured by conventional DPS.
+**Role / tier:** heavy escort, **B tier**, **Nominal: 298,094 · Sustained: 25,094 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**, near enough that its PDX lasers and Crouching Tiger cannons fire alongside its torpedoes instead of sitting unused. Its four Shiva nuclear torpedoes are area weapons whose danger is not captured by conventional DPS.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|

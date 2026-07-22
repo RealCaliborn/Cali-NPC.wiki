@@ -10,7 +10,7 @@ All BASS grids replenish their weapon systems during an encounter. Counts and DP
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** long-range sentinel, **B tier**, **Nominal: 196,000 · Sustained: 6,000 DPS**. It tries to hold **7,750–8,000 m**, using torpedoes at range while its lasers cover closer threats. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
+**Role / tier:** sentinel, **B tier**, **Nominal: 196,000 · Sustained: 6,000 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, close enough that its PDT turrets, PDX lasers, and Gimbal Laser join its torpedoes in the fight instead of sitting unused at range. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -29,7 +29,7 @@ The mixed battery gives broad coverage rather than a safe rear quarter. Salvage 
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** close-range sentinel, **C tier**, **Nominal: 76,808 · Sustained: 9,608 DPS**. It uses a close-brawler pattern while Sentinel-M units hold farther out. It closes to about **400 m** and breaks off beyond **700 m**.
+**Role / tier:** close-range sentinel, **C tier**, **Nominal: 76,808 · Sustained: 9,608 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, the same close-brawler range Sentinel-M now shares alongside it.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|

@@ -6,11 +6,11 @@ NPC ships do not all fly the same way. Their hull, weapons, and assigned encount
 
 ## Standoff gunships
 
-Standoff ships try to preserve a firing band instead of orbiting at point-blank range. Common bands are **2,000–2,250 m**, **3,500–3,750 m**, **4,500–4,750 m**, and **7,750–8,000 m**. Lampreys point fixed MACs into the fight at 3.5–3.75 km; Chordata and ThunderKraken work at 4.5–4.75 km; Hoplon and Sentinel-M try to operate at 7.75–8 km. Closing the range does not switch off their turrets—it changes which parts of the battery can join in.
+Standoff ships try to preserve a firing band instead of orbiting at point-blank range. Common bands are **2,000–2,250 m** and **3,500–3,750 m**. Lampreys point fixed MACs into the fight at 3.5–3.75 km; ThunderKraken and Hoplon hold at 2–2.25 km, close enough that their whole battery — not just their longest-ranged guns — can actually fire. Closing the range does not switch off their turrets—it changes which parts of the battery can join in.
 
 ## Brawlers
 
-Brawlers close and keep pressure on the target. Kraken, Scarab, many GIRR conversions, Golden Knight responders, and Poseidon's Wrath escorts use this family of movement. Some use an especially close form, including Sentinel-G and Modified Hauler variants. Their advantage is overlapping turret arcs; their weakness is that damage to thrust or attitude control can spoil the attack geometry.
+Brawlers close and keep pressure on the target. Kraken, Chordata, Leviathan, Scarab, many GIRR conversions, Golden Knight responders, and Poseidon's Wrath escorts use this family of movement. Some use an especially close form, including Sentinel-G, Sentinel-M, and Modified Hauler variants. Their advantage is overlapping turret arcs; their weakness is that damage to thrust or attitude control can spoil the attack geometry.
 
 ## Strafing fighters
 

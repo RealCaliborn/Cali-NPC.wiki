@@ -122,7 +122,7 @@ The railguns, MACs, bolters, and large-grid utility blocks make strong salvage t
 
 **Specs:** Large-grid ship, ~1,250 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff gunship, **B tier**, **Nominal: 222,892 · Sustained: 70,888 DPS**, normally around **2,000–2,250 m**; mayday variants can attempt 7,750–8,000 m spacing.
+**Role / tier:** standoff gunship, **B tier**, **Nominal: 222,892 · Sustained: 70,888 DPS**, holds around **2,000–2,250 m** in both its normal and mayday-reinforcement spawns.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -187,7 +187,7 @@ This is a laser platform — AMS and fixed beam mounts — disguised as an objec
 
 **Specs:** Large-grid ship, ~1,450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff raider, **B tier**, **Nominal: 252,212 · Sustained: 163,691 DPS**. Standard behavior holds around **2,000–2,250 m**; mayday opposition variants can use **4,500–4,750 m** spacing.
+**Role / tier:** raider, **B tier**, **Nominal: 252,212 · Sustained: 163,691 DPS**. Standard behavior closes to about **900 m** and breaks off beyond **1,000 m**; mayday opposition variants can use **4,500–4,750 m** spacing instead.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|

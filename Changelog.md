@@ -4,6 +4,11 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.2.2 (2026-07-22)
+
+- Fixed 13 ships holding position farther from their target than their own weapons could reach, meaning part (or in a few cases, nearly all) of their armament never fired: Void Walkers' Leviathan, Chordata, ThunderKraken, Hunter, StingBro, Urchin B, Urchin S, and Mahi; Gerry's Independent Republican Regiment's Modified Miner and a Modified Merchant reinforcement variant; Poseidon's Wrath's Hoplon; and Blackmoon Security's Sentinel-M.
+- Several of these now close to a much shorter, more aggressive range so their full weapon loadout contributes — expect Leviathan, Chordata, and Sentinel-M in particular to fight noticeably closer and more aggressively than before.
+
 ## 3.2.1 (2026-07-21)
 
 - Blackmoon Security's Sentinels can now talk: terse, cold status callouts when they spot you, take damage, call in help through their Distress Network, or stand watch — matching their mercenary-machine feel, with new sound effects to match.

@@ -10,7 +10,7 @@ VOID grids replenish weapons during active encounters. Their largest hulls layer
 
 **Specs:** Large-grid ship, ~10,750 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** capital boss, **S tier**, **Nominal: 3,705,066 · Sustained: 699,800 DPS**. Its battery reaches across the encounter: torpedoes open at **10,000 m**, its 500mm Gun Turret out to **5,000 m**, while MACs and dense laser defense keep pressure on the approach. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail. It closes to about **4,500 m** and breaks off beyond **4,750 m**.
+**Role / tier:** capital boss, **S tier**, **Nominal: 3,705,066 · Sustained: 699,800 DPS**. Its battery reaches across the encounter: torpedoes open at **10,000 m**, its 500mm Gun Turret out to **5,000 m**, while MACs and dense laser defense keep pressure on the approach — but the ship itself presses in close, closing to about **900 m** and breaking off beyond **1,000 m** so its short-range batteries add to that long-range fire rather than sitting idle. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -41,7 +41,7 @@ Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lase
 
 **Specs:** Large-grid ship, ~11,600 blocks; shield fitted at spawn (no built-in shields); 8 armed warheads.
 
-**Role / tier:** heavy boss combatant, **A tier**, **Nominal: 1,948,400 · Sustained: 671,506 DPS**. Both encounter names use the same Kraken hull. Kraken brawls around **2,000–2,250 m**; ThunderKraken holds **4,500–4,750 m** with its bow toward the target and sustained MAC fire. The hull contains **8 armed warheads**. Keep distance from a crippled or dying Kraken.
+**Role / tier:** heavy boss combatant, **A tier**, **Nominal: 1,948,400 · Sustained: 671,506 DPS**. Both encounter names use the same Kraken hull and the same **2,000–2,250 m** engagement band. Kraken brawls at that range; ThunderKraken holds the same distance but keeps its bow toward the target for sustained MAC fire rather than turning broadside. The hull contains **8 armed warheads**. Keep distance from a crippled or dying Kraken.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -70,7 +70,7 @@ The enormous shared loadout has layered coverage. Salvage priorities are MACs, t
 
 **Specs:** Large-grid ship, ~2,100 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy long-range hunter, **A tier**, **Nominal: 557,968 · Sustained: 189,836 DPS**, holding **4,500–4,750 m**. Standard and mayday variants hold about **4,500–4,750 m**; a boss-support variant closes to **2,000 m** and breaks off beyond **2,250 m**.
+**Role / tier:** heavy hunter, **A tier**, **Nominal: 557,968 · Sustained: 189,836 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m** — standard, mayday, and boss-support variants all now use the same range.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -156,7 +156,7 @@ MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable 
 
 **Specs:** Small-grid ship, ~1,350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** beam-saturation attacker, **C tier**, **Nominal: 206,400 known + TBD · Sustained: 13,924 known + TBD DPS**. Its thirty-two beam mounts create saturation rather than single-shot artillery pressure. Most variants hold about **2,000–2,250 m**; one mayday-wave variant closes to **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** beam-saturation attacker, **C tier**, **Nominal: 206,400 known + TBD · Sustained: 13,924 known + TBD DPS**. Its thirty-two beam mounts create saturation rather than single-shot artillery pressure. Most variants close to about **400 m** and break off beyond **700 m**; one mayday-wave variant closes to **900 m** and breaks off beyond **1,000 m**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -175,7 +175,7 @@ Beam mounts, railguns, thrust, and power are the salvage priorities. The 4× M-1
 
 **Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** railgun/ion skirmisher, **C tier**, **Nominal: 194,250 · Sustained: 22,654 DPS**. It closes to about **4,500 m** and breaks off beyond **4,750 m**.
+**Role / tier:** railgun/ion skirmisher, **C tier**, **Nominal: 194,250 · Sustained: 22,654 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -194,7 +194,7 @@ The EMP Turret mounts are short-range discharge weapons with negligible damage. 
 
 **Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** light attacker, **D tier**, **Nominal: 60,155 · Sustained: 8,555 DPS**. It closes to about **3,500 m** and breaks off beyond **3,750 m**.
+**Role / tier:** light attacker, **D tier**, **Nominal: 60,155 · Sustained: 8,555 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -230,7 +230,7 @@ It relies on numbers and close coverage. Compact weapons, thrusters, and power a
 
 **Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** close-range gun platform, **D tier**, **24,176 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**.
+**Role / tier:** close-range gun platform, **D tier**, **24,176 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m**.
 
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|
@@ -250,7 +250,7 @@ Cannons, CIWS, thrust, and power are the useful salvage.
 
 **Specs:** Large-grid ship, ~400 blocks; Shield system: yes—1 NPC-grade shield emitter and 1 controller.
 
-**Role / tier:** drone carrier, **D tier**, **Nominal: 26,000 · Sustained: 8,466 DPS plus drones**. It carries two drone launchers, so raw weapon DPS badly understates the continuing threat. It closes to about **4,500 m** and breaks off beyond **4,750 m**.
+**Role / tier:** drone carrier, **D tier**, **Nominal: 26,000 · Sustained: 8,466 DPS plus drones**. It carries two drone launchers, so raw weapon DPS badly understates the continuing threat. It closes to about **2,000 m** and breaks off beyond **2,250 m**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
