@@ -10,7 +10,7 @@ Poseidon's Wrath grids replenish weapons during encounters. Their doctrine mixes
 
 **Specs:** Large-grid ship, ~6,600 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy command combatant, **A tier**, **Nominal: 844,672 · Sustained: 185,840 DPS**. It holds roughly **2,000–2,250 m** once engaged, backed by torpedoes, laser beams, and MAC fire. It coordinates a formation that can include Hoplons, Thunderbolts, Speartips, and Nymph fighters.
+**Role / tier:** heavy command combatant, **A tier**, **Nominal: 844,672 · Sustained: 185,840 DPS**. It holds roughly **2,000–2,250 m** once engaged, backed by torpedoes, laser beams, and MAC fire. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit. It coordinates a formation that can include Hoplons, Thunderbolts, Speartips, and Nymph fighters.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -79,7 +79,7 @@ The concentrated bolter bank makes intact weapon blocks and ammunition-handling 
 
 **Specs:** Large-grid ship, ~800 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** brawling escort, **B tier**, **Nominal: 325,649 · Sustained: 92,463 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** brawling escort, **B tier**, **Nominal: 325,649 · Sustained: 92,463 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m**. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|

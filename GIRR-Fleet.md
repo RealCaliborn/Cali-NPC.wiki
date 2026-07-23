@@ -10,7 +10,7 @@ GIRR weapon systems replenish during encounters. Most hulls are converted civili
 
 **Specs:** Large-grid ship, ~9,950 blocks; Shield system: yes—2 NPC-grade shield emitters and 1 controller.
 
-**Role / tier:** capital boss, **S tier**, **Nominal: 2,652,076 · Sustained: 1,399,290 DPS**. It holds roughly **2,000–2,250 m**, saturating the fight with heavy shells, autocannon fire, torpedoes, lasers, railguns, and a deployed drone. It is a boss encounter and can coordinate additional threats. Boss destruction may produce a severe final explosion; clear the hull when its core is failing.
+**Role / tier:** capital boss, **S tier**, **Nominal: 2,652,076 · Sustained: 1,399,290 DPS**. It holds roughly **2,000–2,250 m**, saturating the fight with heavy shells, autocannon fire, torpedoes, lasers, railguns, and a deployed drone. If its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — rare, but a real hard-counter to shield tanking. It is a boss encounter and can coordinate additional threats. Boss destruction may produce a severe final explosion; clear the hull when its core is failing.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -46,7 +46,7 @@ Exact armor distribution is unverified. Salvage priorities are the heavy artille
 
 **Specs:** Large-grid ship, ~3,800 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy brawler, **A tier**, **Nominal: 1,301,669 · Sustained: 265,237 DPS**. It closes with a large bolter/laser broadside and sixteen torpedoes; one variant can bring support. It closes to about **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** heavy brawler, **A tier**, **Nominal: 1,301,669 · Sustained: 265,237 DPS**. It closes with a large bolter/laser broadside and sixteen torpedoes; one variant can bring support. It closes to about **900 m** and breaks off beyond **1,000 m**. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|

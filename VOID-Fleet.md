@@ -10,7 +10,7 @@ VOID grids replenish weapons during active encounters. Their largest hulls layer
 
 **Specs:** Large-grid ship, ~10,750 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** capital boss, **S tier**, **Nominal: 3,705,066 · Sustained: 699,800 DPS**. Its battery reaches across the encounter: torpedoes open at **10,000 m**, its 500mm Gun Turret out to **5,000 m**, while MACs and dense laser defense keep pressure on the approach — but the ship itself presses in close, closing to about **900 m** and breaking off beyond **1,000 m** so its short-range batteries add to that long-range fire rather than sitting idle. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
+**Role / tier:** capital boss, **S tier**, **Nominal: 3,705,066 · Sustained: 699,800 DPS**. Its battery reaches across the encounter: torpedoes open at **10,000 m**, its 500mm Gun Turret out to **5,000 m**, while MACs and dense laser defense keep pressure on the approach — but the ship itself presses in close, closing to about **900 m** and breaking off beyond **1,000 m** so its short-range batteries add to that long-range fire rather than sitting idle. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit, and if its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — a rare but real hard-counter to shield tanking. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -230,7 +230,7 @@ It relies on numbers and close coverage. Compact weapons, thrusters, and power a
 
 **Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** close-range gun platform, **D tier**, **24,176 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** close-range gun platform, **D tier**, **24,176 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m**. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit.
 
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|
