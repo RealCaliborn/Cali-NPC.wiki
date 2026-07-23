@@ -94,9 +94,33 @@ This index covers every weapon family named in the fleet loadouts, using the nam
 
 ---
 
+## Fighting through shields
+
+Every weapon's damage numbers above are its output against an unshielded target. Against a shield, that number changes — sometimes drastically — because a weapon's damage to shields specifically is tracked as its own separate multiplier in the underlying data, independent of its listed DPS. This was never checked in any earlier version of this page. It has now been read directly from every weapon's own data, and the differences are large enough to matter tactically.
+
+**Excellent shield-strippers (8x or more against shields):**
+- The entire MA energy-beam family — T1/T2 PDX Laser, T1/T2 Gimbal Laser (and Armored variants), T2/T3 Fixed Laser, Guardian T4 Beam, Tetra Interior Defense Laser — all deal **10x** their listed damage to shields.
+- Gladius Heavy Laser's ion mode alone spikes to **50x** against shields (its laser mode is the standard 10x).
+- Ion Cannon deals **8x** against shields.
+- Nova Strike Turret deals **9x** against shields.
+- Paladin Cannon deals **7x** against shields — see also its bypass note below.
+- Mark II MAC and Mark IX MAC both deal **4x–5x** against shields depending on which power setting is firing.
+
+**Weaker than their listed DPS against shields (roughly 0.5x–0.8x):** M-1 Torpedo, M-8 Destroyer Launcher, M-12 Swarmer, and most of the 30mm autocannon family (30mm AutoCannon Turret, 30mm CIWS Turret, 30mm Rotary Cannon) all do noticeably less damage to a shield than their raw numbers suggest — they're hull-breakers, not shield-breakers.
+
+**Everything else** — Discoball Laser AMS, XP1 - Laser Turret, EX-Blaster, Slinger/Tiger/Crouching Tiger AC 150mm, M42/M58 Archer Missile Pods, M-2 Destroyer Launcher, and Shiva Missile Pod — deals identical damage whether the target is shielded or not.
+
+**Two real shield-bypass mechanics exist** (damage that skips the shield's health pool and hits the hull directly, not just a bigger multiplier against it):
+- **Paladin Cannon** has a small, constant **~2%** chance for a hit to fully ignore the shield.
+- **500mm Gun Turret**'s rare nuclear-tipped Casaba round, if it lands, cascades into a chain of sub-munitions that fully bypass shields — but this only applies to that specific round; the turret's standard AP and HE fire has no such effect.
+
 ## How these numbers were determined
 
 Every figure on this page comes from the mod's actual weapon data, not an estimate — each weapon's name, fire rate, damage, range, and reload behavior was read directly from its definition and cross-checked against every ship that carries it. Weapon names are the ones shown in the in-game G-menu, not the mod's internal names.
+
+Several weapons fire from a pool of multiple ammo definitions rather than one. Distinguishing a genuine second selectable round (like an AP/HE choice) from an impact-triggered fragment or sub-munition (a shrapnel burst, a follow-up detonation stage) isn't guesswork — WeaponCore's own data marks every ammo type as directly-fireable or not (`HardPointUsable`), which is what this page's per-weapon figures are built from.
+
+Figures on this page assume WeaponCore's own default settings. WeaponCore does support a server-side override file that can change any weapon's damage, range, or shield behavior on a per-world basis, but that file lives in a world's own save data, not in any mod's content — Cali-NPC ships no such override, so what's documented here is what you'll see in an unmodified world.
 
 **Correction (2026-07-22): the range column on an earlier version of this page was wrong for most non-beam weapons** — it had been carried forward from an older estimate that was never actually checked against the weapon data, while only the damage figures were re-verified. Nearly every gun turret, railgun, and cannon had a range roughly double its real value; a couple were also missing minimum-engagement-range "dead zones" (Nova Strike Turret won't fire inside 500 m; PDT Point Defense Turret won't fire inside 50 m). Every range on this page has now been checked directly against source. Beam weapons were unaffected — their range comes from a different part of the data that was already being read correctly.
 
@@ -111,4 +135,4 @@ A handful of weapons are marked **Unresolved** or **TBD** rather than guessed at
 
 **A note on range.** The figures above reflect a weapon's output at close-to-moderate range. The railgun family in particular — Railgun250mm/150mm/75mm and their turreted versions — actually loses damage the further its shot has to travel, dropping to about half by the time it reaches its listed maximum range. Discoball Laser AMS falls off even sooner, down to less than a third of its close-range damage at long range. The heavy gun turrets (300/400/500mm) and Heavy Bolter don't have this problem — their damage holds steady across their whole range. So a ship built around heavy railguns hits hardest up close; don't expect the same punch from it at the far edge of its range.
 
-This reference was last fully corrected and cross-checked on 2026-07-22.
+This reference was last fully corrected and cross-checked on 2026-07-23, adding the shield-interaction data above.
