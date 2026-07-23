@@ -96,7 +96,15 @@ This index covers every weapon family named in the fleet loadouts, using the nam
 
 ## Fighting through shields
 
-Every weapon's damage numbers above are its output against an unshielded target. Against a shield, that number changes — sometimes drastically — because a weapon's damage to shields specifically is tracked as its own separate multiplier in the underlying data, independent of its listed DPS. This was never checked in any earlier version of this page. It has now been read directly from every weapon's own data, and the differences are large enough to matter tactically.
+### How a shield actually fails
+
+Shields don't just soak damage until their health bar hits zero — the defense-shield system itself tracks a shield's charge percentage and heat together, and once a shield is significantly weakened *and* running hot, every further hit gets a real, escalating chance to skip the shield's health pool entirely and land on the hull directly. This has nothing to do with which weapon is firing — it's a property of the shield's own condition, and it applies to any weapon hitting it.
+
+In practice this means a shield below roughly 60% of its adjusted (heat-derated) charge starts rolling this chance on every hit, climbing from effectively 0% at that point to roughly a 1-in-3 chance per hit once the shield is fully drained and overheated. Below that threshold, a lucky hit can occasionally reach the hull directly, and the more a shield is run down, the more often it happens. This is why sustained, focused fire against one target is so much more effective than spreading damage across several — a shield that's merely dented doesn't get any of this benefit, but one that's driven into the red starts leaking damage through on its own, on top of whatever it's already failing to absorb from a hard counter (see below).
+
+### Per-weapon shield multipliers
+
+Separately from the mechanic above, every weapon's damage numbers earlier in this page are its output against an unshielded target. Against a shield, that number changes — sometimes drastically — because a weapon's damage to shields specifically is tracked as its own separate multiplier in the underlying data, independent of its listed DPS. This was never checked in any earlier version of this page. It has now been read directly from every weapon's own data, and the differences are large enough to matter tactically.
 
 **Excellent shield-strippers (8x or more against shields):**
 - The entire MA energy-beam family — T1/T2 PDX Laser, T1/T2 Gimbal Laser (and Armored variants), T2/T3 Fixed Laser, Guardian T4 Beam, Tetra Interior Defense Laser — all deal **10x** their listed damage to shields.
@@ -110,7 +118,7 @@ Every weapon's damage numbers above are its output against an unshielded target.
 
 **Everything else** — Discoball Laser AMS, XP1 - Laser Turret, EX-Blaster, Slinger/Tiger/Crouching Tiger AC 150mm, M42/M58 Archer Missile Pods, M-2 Destroyer Launcher, and Shiva Missile Pod — deals identical damage whether the target is shielded or not.
 
-**Two real shield-bypass mechanics exist** (damage that skips the shield's health pool and hits the hull directly, not just a bigger multiplier against it):
+**Two weapons carry their own guaranteed (or near-guaranteed) bypass on top of everything above** — distinct from the shield-condition-based chance described earlier, these trigger regardless of how healthy the target's shield is:
 - **Paladin Cannon** has a small, constant **~2%** chance for a hit to fully ignore the shield.
 - **500mm Gun Turret**'s rare nuclear-tipped Casaba round, if it lands, cascades into a chain of sub-munitions that fully bypass shields — but this only applies to that specific round; the turret's standard AP and HE fire has no such effect.
 
@@ -121,6 +129,8 @@ Every figure on this page comes from the mod's actual weapon data, not an estima
 Several weapons fire from a pool of multiple ammo definitions rather than one. Distinguishing a genuine second selectable round (like an AP/HE choice) from an impact-triggered fragment or sub-munition (a shrapnel burst, a follow-up detonation stage) isn't guesswork — WeaponCore's own data marks every ammo type as directly-fireable or not (`HardPointUsable`), which is what this page's per-weapon figures are built from.
 
 Figures on this page assume WeaponCore's own default settings. WeaponCore does support a server-side override file that can change any weapon's damage, range, or shield behavior on a per-world basis, but that file lives in a world's own save data, not in any mod's content — Cali-NPC ships no such override, so what's documented here is what you'll see in an unmodified world.
+
+The "how a shield actually fails" mechanic above comes from the Defense Shields mod itself (the shield system every faction's ships use), not from WeaponCore — its own default shield-management setting is active on this mod's ships, and nothing in Cali-NPC changes it.
 
 **Correction (2026-07-22): the range column on an earlier version of this page was wrong for most non-beam weapons** — it had been carried forward from an older estimate that was never actually checked against the weapon data, while only the damage figures were re-verified. Nearly every gun turret, railgun, and cannon had a range roughly double its real value; a couple were also missing minimum-engagement-range "dead zones" (Nova Strike Turret won't fire inside 500 m; PDT Point Defense Turret won't fire inside 50 m). Every range on this page has now been checked directly against source. Beam weapons were unaffected — their range comes from a different part of the data that was already being read correctly.
 
