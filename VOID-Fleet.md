@@ -2,7 +2,7 @@
 
 # VOID Fleet
 
-VOID grids replenish weapons during active encounters. Their largest hulls layer long-range ordnance over aggressive movement. Nuclear or armed conventional warheads make some kills dangerous at point-blank range. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
+VOID grids replenish weapons during active encounters. Numeric totals are continuous-fire gunnery only; guided ordnance and drone hazards are listed separately because their payload/cycle mechanics are not comparable to gun DPS. Their largest hulls layer long-range ordnance over aggressive movement. Nuclear or armed conventional warheads make some kills dangerous at point-blank range. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
 
 ## Leviathan
 
@@ -10,18 +10,20 @@ VOID grids replenish weapons during active encounters. Their largest hulls layer
 
 **Specs:** Large-grid ship, ~10,750 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** capital boss, **S tier**, **Nominal: 3,705,066 · Sustained: 699,800 DPS**. Its battery reaches across the encounter: torpedoes open at **10,000 m**, its 500mm Gun Turret out to **5,000 m**, while MACs and dense laser defense keep pressure on the approach — but the ship itself presses in close, closing to about **900 m** and breaking off beyond **1,000 m** so its short-range batteries add to that long-range fire rather than sitting idle. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit, and if its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — a rare but real hard-counter to shield tanking. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
+**Role / tier:** capital boss, **S tier**, **Nominal: 2,969,062 · Sustained: 699,796 DPS**. Its battery reaches across the encounter: torpedoes open at **10,000 m**, its 500mm Gun Turret out to **5,000 m**, while MACs and dense laser defense keep pressure on the approach — but the ship itself presses in close, closing to about **900 m** and breaking off beyond **1,000 m** so its short-range batteries add to that long-range fire rather than sitting idle. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit, and if its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — a rare but real hard-counter to shield tanking. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
+
+**Ordnance:** 46× M-1: up to ~46,000,000 per coordinated launch, ~30 s cycles; 8× M42: up to ~256,000 explosive or ~832,000 kinetic per coordinated salvo, then ~20 s reload; 20× Shiva: up to ~16,500,000, ~120 s cycles; 1× Guardian deploys a drone about every ~6.67 s (720-damage grouped-burst beam; ~10,000/10 m self-destruct).
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| M-1 Torpedo | 46 | 10,000 m | Guided torpedo | 736,000 | — |
+| M-1 Torpedo | 46 | 10,000 m | Guided torpedo | — | — |
 | Discoball Laser AMS | 44 | 1,500 m | Energy beam | 633,600 | 8,228 |
-| Shiva Missile Pod | 20 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | ~0 (area blast) |
+| Shiva Missile Pod | 20 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 | Gladius Heavy Laser | 16 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 76,928 |
 | T1 PDX Laser | 16 | 2,500 m | Energy beam | 96,000 | 9,600 |
 | Interior Turret | 12 | 800 m | Rifle ammunition | 3,600 | 3,600 |
 | The Spicy Meatball Turret | 12 | 1,250 m | 30 mm shells | 115,200 | 115,200 |
-| M42 Archer Missile Pod | 8 | 10,000 m | Guided explosive missiles | ~4 | ~4 |
+| M42 Archer Missile Pod | 8 | 10,000 m | Guided explosive missiles | — | — |
 | Mark IX MAC | 8 | Map-wide (sync-distance cap) | MAC ammunition | 456,000 | 7,472 |
 | 500mm Gun Turret | 6 | 5,000 m main gun; 1,200 m gatlings | AP shells | 996,000 | 53,142 |
 | EMP Turret | 4 | 750 m | Ion beam; negligible damage | 0 | 0 |
@@ -29,7 +31,7 @@ VOID grids replenish weapons during active encounters. Their largest hulls layer
 | Paladin Cannon | 4 | 3,000 m | Heavy cannon ammunition | — | 11,152 |
 | 250mm Railgun Turret | 4 | 5,000 m | 250 mm, 32,500-damage slugs | 368,332 | 202,224 |
 | Mark 15 Breakwater (3-barrel) | 2 | 5,500 m | Heavy railgun ammunition | 116,250 | 116,250 |
-| Guardian AI Launcher | 1 | — | Autonomous drone | — | 0 |
+| Guardian AI Launcher | 1 | — | Autonomous drone | — | — |
 
 Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lasers, reactors, propulsion, and control systems.
 
@@ -41,24 +43,26 @@ Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lase
 
 **Specs:** Large-grid ship, ~11,600 blocks; shield fitted at spawn (no built-in shields); 8 armed warheads.
 
-**Role / tier:** heavy boss combatant, **A tier**, **Nominal: 1,948,400 · Sustained: 671,506 DPS**. Both encounter names use the same Kraken hull and the same **2,000–2,250 m** engagement band. Kraken brawls at that range; ThunderKraken holds the same distance but keeps its bow toward the target for sustained MAC fire rather than turning broadside. The hull contains **8 armed warheads**. Keep distance from a crippled or dying Kraken.
+**Role / tier:** heavy boss combatant, **A tier**, **Nominal: 1,628,394 · Sustained: 671,500 DPS**. Both encounter names use the same Kraken hull and the same **2,000–2,250 m** engagement band. Kraken brawls at that range; ThunderKraken holds the same distance but keeps its bow toward the target for sustained MAC fire rather than turning broadside. The hull contains **8 armed warheads**. Keep distance from a crippled or dying Kraken.
+
+**Ordnance:** Each hull carries 20× M-1 (up to ~20,000,000 per coordinated launch, ~30 s cycles), 12× M42 (up to ~384,000 explosive or ~1,248,000 kinetic per coordinated salvo, then ~20 s reload), and 4× Shiva (up to ~3,300,000, ~120 s cycles).
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | T1 PDX Laser | 28 | 2,500 m | Energy beam | 168,000 | 16,800 |
-| M-1 Torpedo | 20 | 10,000 m | Guided torpedo | 320,000 | — |
+| M-1 Torpedo | 20 | 10,000 m | Guided torpedo | — | — |
 | Interior Turret | 18 | 800 m | Rifle ammunition | 5,400 | 5,400 |
 | T2 Gimbal Laser Armored | 16 | 2,500 m | Energy beam | 96,000 | 16,000 |
 | 100mm Gun Turret | 12 | 2,500 m | HE shells plus short-range flak | ~1,800 | ~1,800 |
 | 203mm Gun Turret | 12 | 3,500 m | AP/HE shells | 48,000 | 39,996 |
 | Gladius Heavy Laser | 12 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 57,696 |
-| M42 Archer Missile Pod | 12 | 10,000 m | Guided explosive missiles | ~6 | ~6 |
+| M42 Archer Missile Pod | 12 | 10,000 m | Guided explosive missiles | — | — |
 | Mark IX MAC | 8 | Map-wide (sync-distance cap) | MAC ammunition | 456,000 | 7,472 |
 | 250mm Railgun Turret | 6 | 5,000 m | 250 mm, 32,500-damage slugs | 552,498 | 303,336 |
 | PDX Laser T2 | 4 | 2,500 m | Energy beam | 24,000 | 4,000 |
 | Mark II MAC | 4 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 171,000 | 171,000 |
 | Guardian T4 Beam (5-barrel) | 2 | 2,500 m | 5-barrel laser beam | — | 48,000 |
-| Shiva Missile Pod | 4 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | ~0 (area blast) |
+| Shiva Missile Pod | 4 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 
 The enormous shared loadout has layered coverage. Salvage priorities are MACs, torpedoes, lasers, railguns, reactors, and propulsion, but the armed warheads and Shiva weapons make close work hazardous.
 
@@ -70,17 +74,19 @@ The enormous shared loadout has layered coverage. Salvage priorities are MACs, t
 
 **Specs:** Large-grid ship, ~2,100 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy hunter, **A tier**, **Nominal: 557,968 · Sustained: 189,836 DPS**. Standard, mayday, and boss-support variants close to about **900 m** and break off beyond **1,000 m**.
+**Role / tier:** heavy hunter, **B tier**, **Nominal: 301,410 · Sustained: 189,278 DPS**. Standard, mayday, and boss-support variants close to about **900 m** and break off beyond **1,000 m**.
+
+**Ordnance:** 18× M-8 provide up to ~1,008,000 per coordinated two-missile burst, ~15 s cycles; 16× M-1 provide up to ~16,000,000 per coordinated launch, ~30 s cycles; 1× Shiva adds ~825,000 on a ~120 s cycle.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| M-8 Destroyer Launcher | 18 | 4,000 m | Guided missile | 558 | 558 |
+| M-8 Destroyer Launcher | 18 | 4,000 m | Guided missile | — | — |
 | The Spicy Meatball Turret | 18 | 1,250 m | 30 mm shells | 172,800 | 172,800 |
-| M-1 Torpedo | 16 | 10,000 m | Guided torpedo | 256,000 | — |
+| M-1 Torpedo | 16 | 10,000 m | Guided torpedo | — | — |
 | Crouching Tiger AC 150mm | 10 | 2,500 m | 150 mm shells | — | 13,410 |
 | Interior Turret | 4 | 800 m | Rifle ammunition | 1,200 | 1,200 |
 | Mark IX MAC | 2 | Map-wide (sync-distance cap) | MAC ammunition | 114,000 | 1,868 |
-| Shiva Missile Pod | 1 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | ~0 (area blast) |
+| Shiva Missile Pod | 1 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 
 Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 
@@ -92,17 +98,19 @@ Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 
 **Specs:** Large-grid ship, ~1,400 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff ship, **A tier**, **Nominal: 764,660 known + TBD · Sustained: 400,256 known + TBD DPS**. It holds **3,500–3,750 m** and actively uses its fixed guns.
+**Role / tier:** standoff ship, **A tier**, **Nominal: 572,350 known + TBD · Sustained: 399,946 known + TBD DPS**. It holds **3,500–3,750 m** and actively uses its fixed guns.
+
+**Ordnance:** 10× M-8 provide up to ~560,000 per coordinated burst, ~15 s cycles; 12× M-1 provide up to ~12,000,000 per coordinated launch, ~30 s cycles; 2× Shiva add up to ~1,650,000, ~120 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | Large-Calibre Cannon (vanilla Autocannon) | 12 | Unresolved | Large-calibre shells | TBD | TBD |
-| M-1 Torpedo | 12 | 10,000 m | Guided torpedo | 192,000 | — |
-| M-8 Destroyer Launcher | 10 | 4,000 m | Guided missile | 310 | 310 |
+| M-1 Torpedo | 12 | 10,000 m | Guided torpedo | — | — |
+| M-8 Destroyer Launcher | 10 | 4,000 m | Guided missile | — | — |
 | Mark II MAC | 9 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 384,750 | 384,750 |
 | Railgun250mm (fixed) | 8 | 10,000 m | 250 mm, 32,500-damage slugs | 130,000 | 14,448 |
 | Discoball Laser AMS | 4 | 1,500 m | Energy beam | 57,600 | 748 |
-| Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | ~0 (area blast) |
+| Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 
 Its bow-on fixed battery defines the threat. The 12× vanilla Large-Calibre Cannon mounts have a known fire rate (80/min, 12 s reload) but unsourced ammo damage, so their contribution stays TBD rather than guessed. MACs, torpedoes, railguns, power, and forward propulsion are valuable salvage.
 
@@ -114,14 +122,16 @@ Its bow-on fixed battery defines the threat. The 12× vanilla Large-Calibre Cann
 
 **Specs:** Large-grid ship, ~2,400 blocks; Shield system: yes—1 NPC-grade shield emitter and 2 controllers.
 
-**Role / tier:** heavy gunship, **A tier**, **Nominal: 726,370 · Sustained: 397,760 DPS**. Most variants hold about **2,000–2,250 m**; its solitary mayday variant closes to **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** heavy gunship, **A tier**, **Nominal: 726,366 · Sustained: 397,756 DPS**. Most variants hold about **2,000–2,250 m**; its solitary mayday variant closes to **900 m** and breaks off beyond **1,000 m**.
+
+**Ordnance:** 8× M42 provide up to ~256,000 explosive or ~832,000 kinetic per coordinated 10-shot salvo, then ~20 s reload.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | Interior Turret | 18 | 800 m | Rifle ammunition | 5,400 | 5,400 |
 | T2 Gimbal Laser Armored | 15 | 2,500 m | Energy beam | 90,000 | 15,000 |
 | Discoball Laser AMS | 12 | 1,500 m | Energy beam | 172,800 | 2,244 |
-| M42 Archer Missile Pod | 8 | 10,000 m | Guided explosive missiles | ~4 | ~4 |
+| M42 Archer Missile Pod | 8 | 10,000 m | Guided explosive missiles | — | — |
 | Slinger AC 150mm | 6 | 2,500 m | Autocannon ammunition | 240,000 | 240,000 |
 | 300mm Gun Turret | 2 | 4,000 m | AP shells | 34,000 | 34,000 |
 | 250mm Railgun Turret | 2 | 5,000 m | 250 mm, 32,500-damage slugs | 184,166 | 101,112 |
@@ -136,15 +146,17 @@ The autocannon bank, lasers, artillery, and large-grid systems are its salvage h
 
 **Specs:** Large-grid ship, ~1,300 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff combatant, **B tier**, **Nominal: 460,872 · Sustained: 268,872 DPS**. It holds **3,500–3,750 m** and uses fixed MACs. Two Shiva nuclear torpedoes make its practical threat higher than the total.
+**Role / tier:** standoff combatant, **B tier**, **Nominal: 256,500 · Sustained: 256,500 DPS**. It holds **3,500–3,750 m** and uses fixed MACs. Two Shiva nuclear torpedoes make its practical threat higher than the total.
+
+**Ordnance:** 2× Derecho deliver ~8,000 per missile and about ~96,000/s combined while their unknown-size magazines hold, then ~8.67 s reload; 12× M-8 provide up to ~672,000 per coordinated burst, ~15 s cycles; 12× M-1 provide up to ~12,000,000, ~30 s cycles; 2× Shiva add up to ~1,650,000, ~120 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| M-1 Torpedo | 12 | 10,000 m | Guided torpedo | 192,000 | — |
-| M-8 Destroyer Launcher | 12 | 4,000 m | Guided missile | 372 | 372 |
+| M-1 Torpedo | 12 | 10,000 m | Guided torpedo | — | — |
+| M-8 Destroyer Launcher | 12 | 4,000 m | Guided missile | — | — |
 | Mark II MAC | 6 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 256,500 | 256,500 |
-| MA Derecho Missile Storm | 2 | 4,500 m | Guided missile | 12,000 | 12,000 |
-| Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | ~0 (area blast) |
+| MA Derecho Missile Storm | 2 | 4,500 m | Guided missile | — | — |
+| Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 
 MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable salvage.
 
@@ -156,13 +168,15 @@ MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable 
 
 **Specs:** Small-grid ship, ~1,350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** beam-saturation attacker, **B tier**, **Nominal: 206,400 known + TBD · Sustained: 13,924 known + TBD DPS**. Its thirty-two beam mounts create saturation rather than single-shot artillery pressure. Most variants close to about **400 m** and break off beyond **700 m**; one mayday-wave variant closes to **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** beam-saturation attacker, **B tier**, **Nominal: 204,400 known + TBD · Sustained: 11,924 known + TBD DPS**. Its thirty-two beam mounts create saturation rather than single-shot artillery pressure. Most variants close to about **400 m** and break off beyond **700 m**; one mayday-wave variant closes to **900 m** and breaks off beyond **1,000 m**.
+
+**Ordnance:** 4× M-2 provide up to ~36,000 per coordinated launch, ~7 s cycles; 4× M-12 provide up to ~9,600 per coordinated two-shot burst, then ~6 s reload.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | PDT Point Defense Turret | 32 | 1,000 m, minimum 50 m | Energy beam | 192,000 | 9,600 |
-| M-12 Swarmer | 4 | Unresolved | Guided swarm missiles | TBD | TBD |
-| M-2 Destroyer Launcher | 4 | 2,000 m | Guided missile | 2,000 | 2,000 |
+| M-12 Swarmer | 4 | Unresolved | Guided swarm missiles | — | — |
+| M-2 Destroyer Launcher | 4 | 2,000 m | Guided missile | — | — |
 | Railgun75mm (fixed) | 4 | 8,000 m | 75 mm railgun ammunition | 12,400 | 2,324 |
 
 Beam mounts, railguns, thrust, and power are the salvage priorities. The 4× M-12 Swarmer mounts use a third-party WeaponCore definition (workshop mod 1919062467) with no established DPS yet — left as TBD rather than guessed.
@@ -194,12 +208,14 @@ The EMP Turret mounts are short-range discharge weapons with negligible damage. 
 
 **Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** light attacker, **D tier**, **Nominal: 60,155 · Sustained: 8,555 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**.
+**Role / tier:** light attacker, **D tier**, **Nominal: 60,000 · Sustained: 8,400 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**.
+
+**Ordnance:** 5× M-8 provide up to ~280,000 per coordinated two-missile burst, ~15 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | T2 Fixed Laser | 6 | 2,500 m | Energy beam | 36,000 | 6,000 |
-| M-8 Destroyer Launcher | 5 | 4,000 m | Guided missile | 155 | 155 |
+| M-8 Destroyer Launcher | 5 | 4,000 m | Guided missile | — | — |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
 
 Missile racks, lasers, compact power, and thrust are the main salvage.
@@ -232,13 +248,15 @@ It relies on numbers and close coverage. Compact weapons, thrusters, and power a
 
 **Role / tier:** close-range gun platform, **D tier**, **24,176 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m**. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit.
 
+**Ordnance:** 1× M42 provides up to ~32,000 explosive or ~104,000 kinetic per 10-shot salvo, then ~20 s reload.
+
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|
 | 30mm AutoCannon Turret | 16 | 1,200 m | Light cannon ammunition | 8,000 |
 | 30mm CIWS Turret | 2 | 1,200 m | Point-defense ammunition | 10,000 |
 | Interior Turret | 2 | 800 m | Rifle ammunition | 600 |
 | Paladin Cannon | 2 | 3,000 m | Heavy cannon ammunition | 5,576 |
-| M42 Archer Missile Pod | 1 | 10,000 m | Guided explosive missiles | 0 |
+| M42 Archer Missile Pod | 1 | 10,000 m | Guided explosive missiles | — |
 
 Cannons, CIWS, thrust, and power are the useful salvage.
 
@@ -252,11 +270,13 @@ Cannons, CIWS, thrust, and power are the useful salvage.
 
 **Role / tier:** drone carrier, **D tier**, **Nominal: 26,000 · Sustained: 8,466 DPS plus drones**. It carries two drone launchers, so raw weapon DPS badly understates the continuing threat. It closes to about **2,000 m** and breaks off beyond **2,250 m**.
 
+**Ordnance:** 2× Guardian launchers each deploy a persistent drone about every ~6.67 s. Each drone repeats a 720-damage beam in groups of up to 30 shots at up to 60 shots/s, pauses ~5 s between groups, and self-destructs for ~10,000 damage in 10 m.
+
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | T1 Gimbal Laser Armored | 3 | 2,500 m | Energy beam | 18,000 | 1,800 |
 | 203mm Gun Turret | 2 | 3,500 m | AP/HE shells | 8,000 | 6,666 |
-| Guardian AI Launcher | 2 | — | Autonomous drone | — | 0 |
+| Guardian AI Launcher | 2 | — | Autonomous drone | — | — |
 
 Drone hardware, artillery, power, and propulsion are the main salvage targets.
 

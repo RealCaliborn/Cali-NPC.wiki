@@ -79,16 +79,21 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 
 ## Guided missiles & torpedoes
 
-| In-game weapon | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition | Practical counterplay |
-|---|---:|---:|---:|---:|---|---|
-| M-1 Torpedo | 10,000 m | 16,000 (alpha strike) | — | 0.8x | Guided torpedo; direct plus fragmentation; shown as a per-shot alpha figure, not a rate | Layer point defense, maneuver, and avoid presenting clustered systems. |
-| MA Derecho Missile Storm | 4,500 m | 6,000 | 6,000 | 1.5x | Guided missile | Use point defense and lateral movement against massed racks. |
-| M-8 Destroyer Launcher | 4,000 m | 31 | 31 | 0.7x | Guided missile; burst-cycle figure | Individually light; saturation is the real risk. |
-| M-2 Destroyer Launcher | 2,000 m | 500 | 500 | baseline | Guided missile | Deny the short launch window and use point defense. |
-| Rocket Launcher | 1,000 m | 200 | 200 | n/a (vanilla) | 200 mm missile | Keep fighters from settling into close attack passes. |
-| M42 / M58 Archer Missile Pods | 10,000 m (M58 small-grid variant: 7,500 m) | ~0.5 | ~0.5 | baseline | Guided explosive missile pod; low materiality | Use point defense and maneuver. |
-| M-12 Swarmer | Unresolved | TBD | TBD | 0.8x | Guided swarm missiles | Expect saturation and keep point defense layered. |
-| Shiva Missile Pod | 12,500 m | — | ~0 direct | baseline | Guided nuclear torpedo; about 50 m blast radius, ~825k damage, plus a genuine EMP field on detonation | Intercept at distance and spread critical systems; raw DPS is misleading. |
+These launchers are rated by payload and real launch cycle, not by continuous-fire DPS. Payload totals are upper bounds: fragments, shrapnel, and terminal warheads must all connect to realize the full figure.
+
+| In-game weapon | Maximum range | Real payload per launch | Blast radius | Real cycle time | Notes |
+|---|---:|---:|---:|---|---|
+| M-1 Torpedo | 10,000 m | Up to ~1,000,000: 20 terminal warheads, each ~15,000 direct + 35,000 blast | 10 m per warhead | ~30 s between launches | Smart-guided primary and boost stage; terminal warheads are unguided and have no EWAR. vs Shields: 0.8x. |
+| MA Derecho Missile Storm | 4,500 m | ~4,000 per missile; ~48,000/s while firing at ~12 shots/s | 5 m | Magazine fire followed by ~8.67 s reload when dry | Magazine size is not present in the source, so the firing-window rate is approximate and is not a stable long-run DPS figure. vs Shields: 1.5x. |
+| M-8 Destroyer Launcher | 4,000 m | ~28,000 per missile; up to ~56,000 per two-missile burst | 5 m per fragment | ~15 s between bursts; two shots ~0.5 s apart | Each missile releases 14 unguided ~2,000-damage fragments. Accurate and Saturation rounds share this payload. vs Shields: 0.7x. |
+| M-2 Destroyer Launcher | 2,000 m | Up to ~9,000: 18 terminal fragments × ~500 | 5 m per fragment | ~7 s between launches | Guided carrier; terminal fragments are unguided and have no EWAR. vs Shields: baseline. |
+| Rocket Launcher | 1,000 m | 200 per rocket | Vanilla rocket splash | Fires continuously at 200 DPS-equivalent | Vanilla weapon, outside this ordnance audit; kept as a continuous rate since it doesn't share the reload-cycle behavior of the audited launchers. |
+| M42 Archer Missile Pod — Explosive | 10,000 m | ~3,200 per missile; up to ~32,000 per 10-shot salvo | 6 m | 10 shots ~0.125 s apart (~1.25 s), then ~20 s reload | Smart-guided. vs Shields: baseline. |
+| M42 Archer Missile Pod — Kinetic | 10,000 m | ~10,400 per missile; up to ~104,000 per salvo | 2 m final blast, plus direct hit and shrapnel | Same 10-shot/~20 s cadence | ~4,200 direct + 20 × ~300 shrapnel + ~200 blast; starts dumb-fire and becomes guided. vs Shields: baseline. |
+| M58 Archer Missile Pod — Explosive | 10,000 m full-size; 7,500 m small-grid `_S` | Full-size: ~1,200 per missile/~12,000 per salvo; `_S`: ~700/~7,000 | 5 m full-size; 3 m `_S` | Same 10-shot/~20 s cadence | The grid-size difference is material. vs Shields: baseline. |
+| M58 Archer Missile Pod — Kinetic | 10,000 m full-size; 7,500 m small-grid `_S` | Full-size: ~2,400 per missile/~24,000 per salvo; `_S`: ~1,120/~11,200 | `_S` includes a 1 m final blast | Same 10-shot/~20 s cadence | Full-size: ~1,400 direct + 10 × ~100 shrapnel. `_S`: ~800 direct + 10 × ~25 shrapnel + ~70 blast. vs Shields: baseline. |
+| M-12 Swarmer | Unresolved | ~1,200 per missile; up to ~2,400 per two-shot burst | 4 m | Two shots ~0.125 s apart, then ~6 s reload | Smart-guided in both stages; no EWAR. vs Shields: 0.8x. |
+| Shiva Missile Pod | 12,500 m | ~825,000 per missile | 50 m | ~120 s between launches | Guided nuclear torpedo. Detonation also triggers a genuine EMP field: 50,000,000 strength, 100 m radius, 900-tick duration. vs Shields: baseline. |
 
 ## Area & special
 
@@ -99,9 +104,9 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 
 ## Drones
 
-| In-game weapon | Maximum range | DPS each | vs Shields | Damage / ammunition | Practical counterplay |
-|---|---:|---:|---:|---|---|
-| Guardian AI Launcher | — | 0 direct | 20x (drone's own fire) | Deploys armed autonomous drones | Destroy or suppress the carrier while tracking the independent drones. |
+| In-game weapon | Deployment cadence | Drone weapon | Drone firing pattern | Self-destruct hazard | Practical counterplay |
+|---|---|---|---|---|---|
+| Guardian AI Launcher | One persistent guided drone about every ~6.67 s | 720-damage beam; vs Shields: 20x | Rapid groups of up to 30 shots at up to 60 shots/s, then ~5 s between groups; repeats while the drone survives | ~10,000-damage blast in a 10 m radius on death or expiry | Treat this as a carrier/drone-bay mechanic, not launcher DPS. Suppress the carrier, track each independent drone, and give destroyed drones room to detonate. |
 
 ---
 
@@ -109,7 +114,7 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 
 Weapon names are the ones shown in the in-game G-menu, not the mod's internal names. Ranges and damage are maximum definition values, checked directly against each weapon's own data. Mount arcs, target motion, projectile travel, and ammunition can reduce practical output.
 
-**Nominal DPS** is a weapon's raw damage rate while actively firing; **Sustained DPS** is what it actually keeps dishing out over a real fight once heat or burst-and-reload throttling is accounted for. Where only one figure is shown, the weapon has no such throttle. Multi-barrel mounts have every firing point added together; torpedoes and guided missiles are shown as per-shot damage rather than a rate. See [WeaponCore](WeaponCore) for the mechanics behind range, DPS throttling, and how a weapon's real primary ammo is told apart from its impact effects, and [Ammo](Ammo) for what the ammunition types themselves mean.
+**Nominal DPS** is a continuous-fire weapon's raw damage rate while actively firing; **Sustained DPS** is what it actually keeps dishing out over a real fight once heat or burst-and-reload throttling is accounted for. Where only one figure is shown, the weapon has no such throttle. Multi-barrel mounts have every firing point added together. Guided ordnance instead lists its real terminal payload and launch cycle, while drone bays describe deployment cadence and the deployed craft separately. See [WeaponCore](WeaponCore) for the mechanics behind range, DPS throttling, and how a weapon's real primary ammo is told apart from its impact effects, and [Ammo](Ammo) for what the ammunition types themselves mean.
 
 A handful of weapons are marked **Unresolved** or **TBD** rather than guessed at — their damage can't be reliably determined, usually because the weapon's own data is incomplete or it comes from a third-party source that isn't fully documented. A few vanilla and other-mod weapons use estimated figures where the underlying data isn't accessible; those are labeled **estimated**.
 

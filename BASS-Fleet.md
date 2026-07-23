@@ -2,7 +2,7 @@
 
 # BASS Fleet
 
-All BASS grids replenish their weapon systems during an encounter. Counts and DPS below are installed-loadout figures; guided ordnance effectiveness depends on hits. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
+All BASS grids replenish their weapon systems during an encounter. Counts are installed-loadout figures; numeric totals are continuous-fire gunnery only. Guided ordnance is listed separately because its payload/cycle mechanics are not comparable to gun DPS. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
 
 ## Sentinel-M
 
@@ -10,12 +10,14 @@ All BASS grids replenish their weapon systems during an encounter. Counts and DP
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** sentinel, **B tier**, **Nominal: 196,000 · Sustained: 6,000 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, close enough that its PDT turrets, PDX lasers, and Gimbal Laser join its torpedoes in the fight instead of sitting unused at range. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
+**Role / tier:** sentinel, **C tier**, **Nominal: 84,000 · Sustained: 6,000 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, close enough that its PDT turrets, PDX lasers, and Gimbal Laser join its torpedoes in the fight instead of sitting unused at range. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
+
+**Ordnance:** 7× M-1 provide up to ~7,000,000 per coordinated launch on ~30 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | PDT Point Defense Turret | 8 | 1,000 m, minimum 50 m | Energy beam | 48,000 | 2,400 |
-| M-1 Torpedo | 7 | 10,000 m | Guided torpedo | 112,000 | — |
+| M-1 Torpedo | 7 | 10,000 m | Guided torpedo | — | — |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
 | T1 Gimbal Laser | 2 | 2,500 m | Energy beam | 12,000 | 1,200 |
 

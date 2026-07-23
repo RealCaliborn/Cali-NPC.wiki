@@ -2,7 +2,7 @@
 
 # ECHO Fleet and Stations
 
-ECHO is neutral and tradeable by default. Its mobile grids replenish weapons during encounters. Trade-station variants are separately configured even where they share the same visible hull; all seven ECHO and common encounter objects are documented here. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
+ECHO is neutral and tradeable by default. Its mobile grids replenish weapons during encounters. Numeric totals are continuous-fire gunnery only; guided ordnance is listed separately because its payload/cycle mechanics are not comparable to gun DPS. Trade-station variants are separately configured even where they share the same visible hull; all seven ECHO and common encounter objects are documented here. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
 
 ## Scarab
 
@@ -10,14 +10,16 @@ ECHO is neutral and tradeable by default. Its mobile grids replenish weapons dur
 
 **Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** defensive brawler, **C tier**, **Nominal: 104,562 · Sustained: 12,474 DPS**. It closes rather than holding a naval standoff and can protect ECHO traffic. It closes to about **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** defensive brawler, **C tier**, **Nominal: 104,500 · Sustained: 12,412 DPS**. It closes rather than holding a naval standoff and can protect ECHO traffic. It closes to about **900 m** and breaks off beyond **1,000 m**.
+
+**Ordnance:** 2× M-8 provide up to ~112,000 per coordinated two-missile burst on ~15 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | T1 Gimbal Laser Armored | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
 | T2 Fixed Laser | 4 | 2,500 m | Energy beam | 24,000 | 4,000 |
-| M-8 Destroyer Launcher | 2 | 4,000 m | Guided missile | 62 | 62 |
+| M-8 Destroyer Launcher | 2 | 4,000 m | Guided missile | — | — |
 | EMP Turret | 2 | 750 m | Ion beam; negligible damage | 0 | 0 |
 | Railgun250mm (fixed) | 2 | 10,000 m | 250 mm, 32,500-damage slugs | 32,500 | 3,612 |
 
