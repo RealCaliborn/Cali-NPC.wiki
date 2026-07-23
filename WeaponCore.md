@@ -11,7 +11,7 @@ A weapon's real maximum range comes from one of two places, and they don't alway
 - **The mount's own engagement cap.** Many turrets and cannons have an explicit AI engagement limit set on the mount itself. When this is set, it's authoritative — it can be considerably shorter than the physical distance the ammunition could otherwise travel. A shell that could fly ten kilometers might still be capped at five, because that's as far as the turret is allowed to aim.
 - **The ammunition's own travel distance.** When a weapon has no such cap, its real range falls back to how far its shot physically travels before expiring. Beam weapons almost always work this way — their range comes purely from the beam's own reach.
 
-The [Weapons](Weapons) page always lists the one that actually applies. This is also why beam ranges have historically been more reliable than gun and railgun ranges: a beam's range only ever comes from one source, while a hardpoint-capped weapon's listed range can be silently wrong if only the ammunition side was ever checked.
+The [Weapons](Weapons) page always lists the one that actually applies. A beam's range comes from one source, while a hardpoint-capped weapon requires both the mount cap and ammunition travel distance to determine its effective maximum.
 
 Some weapons also have a **minimum** engagement range — a dead zone where they refuse to fire at all if the target is too close. This is called out directly on any weapon that has one.
 

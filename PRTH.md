@@ -18,7 +18,7 @@ Poseidon's Wrath begins hostile, but players can repair that relationship by def
 | [Bulk Freighter](PRTH-Fleet#bulk-freighter) | C | Railgun freighter |
 | [Speartip-FG](PRTH-Fleet#speartip-fg) | C | Ballistic/railgun escort |
 | [The Crown](PRTH-Fleet#the-crown) | C | Armed trade station |
-| [Nymph](PRTH-Fleet#nymph) | C | Long-range fighter |
+| [Nymph](PRTH-Fleet#nymph) | D | Long-range fighter |
 | [Zenith Trade Hub](PRTH-Fleet#zenith-trade-hub) | D | Trade station |
 
 See the [PRTH Fleet](PRTH-Fleet) for complete loadouts and encounter notes.

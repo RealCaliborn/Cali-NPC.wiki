@@ -16,7 +16,7 @@ VOID is hostile by default. Its encounters are combat problems rather than a tra
 | [Lamprey](VOID-Fleet#lamprey) | A | MAC standoff ship |
 | [Stingray](VOID-Fleet#stingray) | A | Heavy gunship |
 | [Lamprey B](VOID-Fleet#lamprey-b) | B | Torpedo/MAC standoff ship |
-| [StingBro](VOID-Fleet#stingbro) | C | Beam-saturation rack |
+| [StingBro](VOID-Fleet#stingbro) | B | Beam-saturation rack |
 | [Urchin S](VOID-Fleet#urchin-s) | C | Railgun/ion skirmisher |
 | [Urchin B](VOID-Fleet#urchin-b) | D | Light laser/missile attacker |
 | [Stingbaby](VOID-Fleet#stingbaby) | D | Swarm fighter |

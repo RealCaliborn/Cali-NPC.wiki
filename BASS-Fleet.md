@@ -29,7 +29,7 @@ The mixed battery gives broad coverage rather than a safe rear quarter. Salvage 
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** close-range sentinel, **C tier**, **Nominal: 76,808 · Sustained: 9,608 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, the same close-brawler range Sentinel-M now shares alongside it.
+**Role / tier:** close-range sentinel, **C tier**, **Nominal: 76,808 · Sustained: 9,608 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, the same close-brawler range used by Sentinel-M.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -44,6 +44,6 @@ The EMP Turret mounts are short-range discharge weapons with negligible damage. 
 
 ## Formations and escalation
 
-Sentinel-M patrols now appear alone, in groups of up to five, or mixed with Sentinel-G — bigger fights than the original one-to-three-ship formations. Sentinel-M also has a "Watch Post" variant that keeps a Golden Knight fighter nearby as a liaison, even with no combat underway; this doesn't change the Sentinel-M itself, only the company it keeps.
+Sentinel-M patrols appear alone, in groups of up to five, or mixed with Sentinel-G. Sentinel-M also has a "Watch Post" variant that keeps a Golden Knight fighter nearby as a liaison, even with no combat underway; this doesn't change the Sentinel-M itself, only the company it keeps.
 
 Attacking a Sentinel-M escalates the fight in stages: a first Sentinel-G reinforcement arrives, then — if you keep fighting — a second wave of two more Sentinel-G, and finally Golden Knights intervene against BASS. Backing off early avoids the later stages; a fight that runs long enough will draw all of it.

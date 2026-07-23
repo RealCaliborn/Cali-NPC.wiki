@@ -95,7 +95,7 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 ## Repurposed Passenger Transport
 
-*Passenger decks now carry a mixed battery designed to erase witnesses.*
+*Passenger decks carry a mixed battery designed to erase witnesses.*
 
 **Specs:** Large-grid ship, ~2,900 blocks; Shield system: yes—1 NPC-grade shield emitter and 1 controller.
 

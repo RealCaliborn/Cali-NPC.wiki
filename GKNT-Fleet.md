@@ -58,6 +58,6 @@ The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in
 | T1 Gimbal Laser Armored | 8 | Unverified | Energy beam (unverified variant) | Unverified |
 | Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | Unverified |
 
-Heavily plated for a Golden Knights hull — hundreds of heavy armor blocks make this the toughest thing the faction fields, not a fast interceptor. Salvage priorities are the railgun and plasma turrets, the jump drive, and intact power/thrust systems. This ship predates the `.wiki-build/ship-facts/` extraction pass and its figures are kept as-is from the prior doc; the T1 Gimbal Laser Armored and Gladius Heavy Laser mounts remain genuinely unverified for this specific hull rather than assumed equal to the general weapon reference.
+Heavily plated for a Golden Knights hull — hundreds of heavy armor blocks make this the toughest thing the faction fields, not a fast interceptor. Salvage priorities are the railgun and plasma turrets, the jump drive, and intact power/thrust systems. The measured DPS total excludes the T1 Gimbal Laser Armored and Gladius Heavy Laser mounts because their output remains unverified for this specific hull.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Where you may meet it: an extremely rare natural encounter in deep space, or an extremely rare reward for the highest Golden Knights reputation standing.

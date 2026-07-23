@@ -36,7 +36,7 @@ High-value salvage includes torpedo systems, MACs, drone hardware, power, and co
 
 ## Hoplon
 
-*A shield-wall ship in spirit: deliberate, close enough now to use every gun, and carrying nuclear teeth.*
+*A deliberate shield-wall ship that brings every gun into range and carries nuclear teeth.*
 
 **Specs:** Large-grid ship, ~900 blocks; Shield system: yes—1 NPC-grade shield emitter and 2 controllers.
 
@@ -115,7 +115,7 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 **Specs:** Large-grid ship, ~1,050 blocks; Shield system: yes—1 NPC-grade shield emitter and 1 controller.
 
-**Role / tier:** armed freighter, **C tier**, **Nominal: 182,618 · Sustained: 135,050 DPS**.
+**Role / tier:** armed freighter, **C tier**, **Nominal: 182,617 · Sustained: 135,050 DPS**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -156,7 +156,7 @@ Ballistic cannons and railguns are the main salvage draw.
 
 **Specs:** Small-grid ship, ~1,850 blocks; Shield system: yes—8 NPC-grade shield emitters and 1 controller.
 
-**Role / tier:** long-range fighter, **C tier**, **Nominal: 43,000 · Sustained: 11,500 DPS**. Although its flight pattern can brawl, its four railguns reach **10,000 m**, so it can contribute well before the merge; a bank of gatling guns takes over at knife range. Its attack passes close to about **900 m** and break off beyond **1,000 m**.
+**Role / tier:** long-range fighter, **D tier**, **Nominal: 43,000 · Sustained: 11,500 DPS**. Although its flight pattern can brawl, its four railguns reach **10,000 m**, so it can contribute well before the merge; a bank of gatling guns takes over at knife range. Its attack passes close to about **900 m** and break off beyond **1,000 m**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|

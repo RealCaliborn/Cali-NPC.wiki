@@ -70,7 +70,7 @@ The enormous shared loadout has layered coverage. Salvage priorities are MACs, t
 
 **Specs:** Large-grid ship, ~2,100 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy hunter, **A tier**, **Nominal: 557,968 · Sustained: 189,836 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m** — standard, mayday, and boss-support variants all now use the same range.
+**Role / tier:** heavy hunter, **A tier**, **Nominal: 557,968 · Sustained: 189,836 DPS**. Standard, mayday, and boss-support variants close to about **900 m** and break off beyond **1,000 m**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -156,7 +156,7 @@ MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable 
 
 **Specs:** Small-grid ship, ~1,350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** beam-saturation attacker, **C tier**, **Nominal: 206,400 known + TBD · Sustained: 13,924 known + TBD DPS**. Its thirty-two beam mounts create saturation rather than single-shot artillery pressure. Most variants close to about **400 m** and break off beyond **700 m**; one mayday-wave variant closes to **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** beam-saturation attacker, **B tier**, **Nominal: 206,400 known + TBD · Sustained: 13,924 known + TBD DPS**. Its thirty-two beam mounts create saturation rather than single-shot artillery pressure. Most variants close to about **400 m** and break off beyond **700 m**; one mayday-wave variant closes to **900 m** and breaks off beyond **1,000 m**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
