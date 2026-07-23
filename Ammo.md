@@ -26,3 +26,7 @@ A few weapon families — most notably the railgun family and the Discoball Lase
 ## Damage type
 
 Every round is fundamentally either kinetic or energy in nature, which matters most for how it interacts with a shield — see [Defense Shields](Defense-Shields) and the "vs Shields" column on the [Weapons](Weapons) page for the practical effect of that distinction on each weapon.
+
+## Grid size
+
+By default, a small-grid weapon hitting a large-grid target takes an additional penalty beyond its listed damage unless its ammunition explicitly compensates for the size difference — small ships genuinely punch below their raw numbers against capital hulls, on top of anything else working against them.

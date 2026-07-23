@@ -55,8 +55,8 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 | Interior Turret | 800 m | 300 | 300 | n/a (vanilla) | Rifle ammunition | A character and boarding hazard; remain behind cover. |
 | Large-Calibre Cannon (vanilla Autocannon) | Unresolved | TBD | TBD | n/a (vanilla) | Large-calibre shells; fire rate is 80 rounds/min with a 12 s reload, but ammo damage isn't in the available source data | Avoid a steady approach regardless. |
 
-¹ The 500mm Gun Turret's rare nuclear-tipped Casaba round, if it lands, cascades into a chain of sub-munitions that fully bypass shields regardless of condition — its standard AP and HE fire has no such effect.
-² Paladin Cannon also has a small, constant ~2% chance per hit to bypass a shield outright, regardless of its condition.
+¹ The 500mm Gun Turret's rare nuclear-tipped Casaba round itself doesn't bypass shields on impact, but the moment it lands it triggers a chain of sub-munitions that do — including a real EMP field in the chain's final stage. Its standard AP and HE fire has no such effect.
+² Paladin Cannon also carries a small, ~2% chance per hit to bypass a shield outright on top of everything above.
 
 ## Railguns, Coilguns & MACs
 
@@ -64,8 +64,8 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 |---|---:|---:|---:|---:|---|---|
 | Mark 15 Breakwater (3-barrel) | 5,500 m | 58,125 | 58,125 | 1.5x–2.5x (round-dependent) | Heavy railgun ammunition | Avoid predictable vectors; use cover where available. |
 | 11A2R1 Deckgun | 4,000 m | 2,100 | 2,100 | 1.5x–2.5x (round-dependent) | Coilgun ammunition | Use the same anti-railgun movement: no constant vector. |
-| Mark II MAC | Map-wide (sync-distance cap) | 42,750 | 42,750 | 4x–5x | 42,750-damage fixed MAC round | Force the hull to turn and spoil its bow-on solution. |
-| Mark IX MAC | Map-wide (sync-distance cap) | 57,000 | 934 | 4x–5x | Fixed MAC ammunition; burst-limited (single shot, ~61 s cycle) | Move laterally and attack the firing axis; damage forward aim or thrust. |
+| Mark II MAC | Map-wide (sync-distance cap) | 42,750 | 42,750 | 4x–5x³ | 42,750-damage fixed MAC round | Force the hull to turn and spoil its bow-on solution. |
+| Mark IX MAC | Map-wide (sync-distance cap) | 57,000 | 934 | 4x–5x³ | Fixed MAC ammunition; burst-limited (single shot, ~61 s cycle) | Move laterally and attack the firing axis; damage forward aim or thrust. |
 | Railgun250mm (fixed) | 10,000 m | 16,250 | 1,806 | 1.5x | 250 mm, 32,500-damage slug | Use lateral motion and distributed systems. |
 | 250mm Railgun Turret (4-hardpoint: 3 barrels + designator) | 5,000 m | 92,083 | 50,556 | 1.5x | 250 mm, 32,500-damage slug per barrel | Use lateral motion and distributed systems; this is the heaviest railgun mount in the fleet. |
 | Railgun150mm (fixed) | 10,000 m | 9,000 | 1,125 | 1.5x | Railgun ammunition | Nymph can snipe from far outside normal fighter range. |
@@ -74,6 +74,8 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 | 75mm Railgun Turret | 3,000 m | 3,100 | 775 | 1.5x | 75 mm railgun ammunition | Keep changing speed and heading. |
 
 *The 500mm Gun Turret is listed once, under Ballistic Cannon, since it's a conventional naval gun rather than a railgun or MAC, despite superficially similar naming.*
+
+³ Both MACs' Low Power fire deals a flat 4x to shields directly. High Power fire's own hit is negligible — nearly all of its damage actually arrives through a secondary payload the round triggers on the way in, and that payload is what carries the real 5x. The practical effect is the same either way, but the 5x isn't on the round itself.
 
 ## Guided missiles & torpedoes
 
@@ -86,13 +88,13 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 | Rocket Launcher | 1,000 m | 200 | 200 | n/a (vanilla) | 200 mm missile | Keep fighters from settling into close attack passes. |
 | M42 / M58 Archer Missile Pods | 10,000 m (M58 small-grid variant: 7,500 m) | ~0.5 | ~0.5 | baseline | Guided explosive missile pod; low materiality | Use point defense and maneuver. |
 | M-12 Swarmer | Unresolved | TBD | TBD | 0.8x | Guided swarm missiles | Expect saturation and keep point defense layered. |
-| Shiva Missile Pod | 12,500 m | — | ~0 direct | baseline | Guided nuclear torpedo; about 50 m blast radius, ~825k damage | Intercept at distance and spread critical systems; raw DPS is misleading. |
+| Shiva Missile Pod | 12,500 m | — | ~0 direct | baseline | Guided nuclear torpedo; about 50 m blast radius, ~825k damage, plus a genuine EMP field on detonation | Intercept at distance and spread critical systems; raw DPS is misleading. |
 
 ## Area & special
 
 | In-game weapon | Maximum range | DPS each | vs Shields | Damage / ammunition | Practical counterplay |
 |---|---:|---:|---:|---|---|
-| EMP Turret | 750 m | ~0 | n/a | Short-range ion discharge beam; despite the name, the weapon's own data has EWAR disabled — no shield/power disruption effect exists | Stay outside its very short range. |
+| EMP Turret | 750 m | ~0 | n/a | Short-range ion discharge beam; despite the name, the weapon's own data has EWAR disabled — no shield/power disruption effect exists. (Genuine EMP fields do exist elsewhere in the fleet — see Shiva Missile Pod above and the 500mm Gun Turret's Casaba round — this weapon just isn't one of them.) | Stay outside its very short range. |
 | Armed warhead | Contact / proximity | Not rated | n/a | Area explosion | Do not linger beside crippled warhead-carrying hulls. |
 
 ## Drones
