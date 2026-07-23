@@ -1,0 +1,42 @@
+[Home](Home)
+
+# WeaponCore
+
+Every weapon in this mod — every turret, cannon, railgun, missile launcher, and beam — runs on the same underlying combat framework, WeaponCore. This page explains the mechanics that framework applies across the board, so the per-weapon figures on the [Weapons](Weapons) page make sense in context. For what individual ammo types (AP, HE, guided, shrapnel, and so on) actually mean, see [Ammo](Ammo).
+
+## Range: two different numbers, and only one wins
+
+A weapon's real maximum range comes from one of two places, and they don't always agree:
+
+- **The mount's own engagement cap.** Many turrets and cannons have an explicit AI engagement limit set on the mount itself. When this is set, it's authoritative — it can be considerably shorter than the physical distance the ammunition could otherwise travel. A shell that could fly ten kilometers might still be capped at five, because that's as far as the turret is allowed to aim.
+- **The ammunition's own travel distance.** When a weapon has no such cap, its real range falls back to how far its shot physically travels before expiring. Beam weapons almost always work this way — their range comes purely from the beam's own reach.
+
+The [Weapons](Weapons) page always lists the one that actually applies. This is also why beam ranges have historically been more reliable than gun and railgun ranges: a beam's range only ever comes from one source, while a hardpoint-capped weapon's listed range can be silently wrong if only the ammunition side was ever checked.
+
+Some weapons also have a **minimum** engagement range — a dead zone where they refuse to fire at all if the target is too close. This is called out directly on any weapon that has one.
+
+## Nominal vs. Sustained DPS
+
+A weapon's raw fire rate — how fast it would deal damage if it could fire forever without stopping — is rarely what it actually delivers in a real fight. Most weapons have some kind of throttle:
+
+- **Heat.** Firing generates heat; once a weapon runs hot, it has to slow down or stop until it cools. A weapon like this hits hard in a short opening burst and noticeably less hard afterward.
+- **Burst-and-reload cycles.** Some weapons fire a fixed number of rounds in quick succession, then have a mandatory pause before the next burst. Averaged over that whole cycle, the real damage rate is much lower than the burst-only number suggests.
+
+The [Weapons](Weapons) page shows both: **Nominal DPS** is the uncapped rate, and **Sustained DPS** is the honest long-run average once the throttle is accounted for. A weapon with only one figure listed has no such throttle — its number is already the real, sustained rate.
+
+## One weapon, several ammo types
+
+Many weapons don't fire a single fixed round — they draw from a pool of several ammo definitions. Two very different things can be going on when that happens, and telling them apart matters:
+
+- **A genuine selectable round.** Some weapons can choose between meaningfully different ammunition — an armor-piercing shell versus a high-explosive one, for example — as their actual primary fire.
+- **An impact-triggered fragment or sub-munition.** Many "extra" ammo entries attached to a weapon are never fired on their own at all. They're spawned automatically when the primary round hits something — a shrapnel burst, a follow-up detonation stage, a proximity-triggered secondary charge. These contribute to a weapon's total damage but aren't a separate choice a player or the AI makes.
+
+The framework's own data marks every ammo type as one or the other, which is what makes it possible to tell a weapon's real primary loadout apart from its impact effects rather than guessing from naming alone. Where a weapon's real, independently-fireable rounds differ meaningfully from each other (in range, damage, or shield behavior), the [Weapons](Weapons) page notes that explicitly rather than collapsing them into one misleading average.
+
+## Damage scaling
+
+Beyond raw damage, every weapon's ammunition carries its own multipliers for how effective it is against different kinds of targets — grid size, armor type, and shields specifically all scale independently of a weapon's base damage number. The shield-specific piece of this is significant enough to have its own page: see [Defense Shields](Defense-Shields) for how shields work, and the "vs Shields" column on the [Weapons](Weapons) page for what each weapon actually does to one.
+
+## Range falloff
+
+A handful of weapon families lose damage the farther their shot has to travel, dropping toward a fraction of their close-range damage by the time they reach maximum range. This is called out directly on any weapon where it applies — most weapons hold their full damage across their entire range and have no such penalty.
