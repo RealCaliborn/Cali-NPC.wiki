@@ -4,7 +4,9 @@
 
 Most hostile bosses share a 20 km exclusion. The Sword of Justice uses an independent GKNT-only 20 km exclusion.
 
-| Formation | Minimum threat within 10 km | Initial ships |
+The formations store intended minimum threat values, but their MES threat checks are disabled. These values currently do not prevent spawning.
+
+| Formation | Configured minimum within 10 km (not enforced) | Initial ships |
 |---|---:|---|
 | VOID Kraken + Lampreys | 1,500 | Kraken, 2 Lampreys |
 | VOID Kraken formation | 2,500 | Kraken, Urchin S, Urchin B |

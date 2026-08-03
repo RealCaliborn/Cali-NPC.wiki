@@ -8,7 +8,7 @@ Rewards come in three broad forms: assigned cargo in merchant or raider holds, d
 
 Cargo-capable encounters can receive themed container contents when they spawn. ECHO freighters carry multiple large and small freight holds, while the Poseidon's Wrath Cargo Hauler has eight large holds and a smaller container. GIRR's converted civilian hulls mix ordinary or unnamed cargo space with occasional lockers, and many combat hulls use armories, armory lockers, weapon racks, or ordinary lockers. The largest VOID hulls are especially storage-heavy: Kraken and Leviathan each carry sixteen named armory containers, additional lockers, and seven large cargo holds. These are installed-container patterns, not promises about what will be inside. Trade-station inventories are commercial stock, not guaranteed salvage tables.
 
-Easy and medium ECHO and Poseidon's Wrath maydays have separate reward encounters that create a **Salvage and Incentive Loot Pod** with one named large reward container. The pod is passive and exists to deliver the event reward. The **Mayday Container** is an event objective/marker and has no cargo container, so it is not documented as a guaranteed reward cache. Exact item quantities remain unverified because the container assignment does not provide a fixed player-facing manifest.
+ECHO and Poseidon's Wrath station maydays create a passive **Salvage and Incentive Loot Pod** on completion. Easy uses its Easy reward pool. Medium uses 1.5 times the Medium component ranges plus 3–6 million credits and 8–15 assistance kits. Hard uses twice the Medium component ranges plus 4–8 million credits and 10–20 assistance kits. The **Mayday Container** is an event controller rather than a reward cache and has no cargo container.
 
 ## What is worth stripping
 

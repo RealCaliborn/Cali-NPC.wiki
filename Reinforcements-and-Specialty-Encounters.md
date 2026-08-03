@@ -9,7 +9,7 @@ Reinforcements are not always listed beside the original contact and may jump in
 - **Fighter bays / replace loops:** Carriers relaunch fighters as they die. Kill the carrier, not the endless fighters.
 - **Armor-breach reserves:** The first time a boss takes armor (deformation) damage, it calls in a one-time heavy reinforcement — the trigger is that first hull damage, not the shield dropping. Expect a fresh threat the instant you punch through to the armor.
 - **Call-for-support tiers:** Attacking cargo or station traffic summons scaled backup. Bigger targets produce heavier responses.
-- **Mayday sieges:** Approaching a PRTH or ECHO station under attack can drop you into a threat-scaled series of attack waves from one of several factions, with a loot reward for clearing them. This is a full encounter family of its own — see [Station Maydays](Station-Maydays) for the attacker matrix, wave manifests, and rewards.
+- **Mayday sieges:** Approaching a PRTH or ECHO station under attack can drop you into a multi-wave assault from one of several factions, with a loot reward for clearing it. Easy, Medium, and Hard variants exist, but their configured threat gates are disabled. See [Station Maydays](Station-Maydays) for the attacker matrix, wave manifests, and rewards.
 - **Protection escorts:** Guardian fighters turn on you if you harm the grid they are escorting.
 - **Traps & decoys:** Bait ships may spring ambushes or self-destruct.
 - **Coordination / target-sharing:** Aggroing one ship can vector the whole nearby group onto you. This is mod-wide and applies to every faction.
@@ -22,7 +22,7 @@ Void Walkers (VOID) use fighter screens and a heavy reserve around their carrier
 - **Kraken fighter bays:** When you come within roughly 2 km, both bays begin launching Stingbaby fighters on a timer, up to four per side. Destroyed fighters are replaced. Focus on the Kraken to stop the loop.
 - **Kraken armor-breach reserve:** The first time the Kraken's armor takes damage, it makes a one-time call for a Lamprey B. Be ready for a fresh heavy contact as you start damaging the hull.
 - **ThunderKraken carrier bays:** The ThunderKraken runs its own two-bay carrier, activating at roughly 3 km. Each bay relaunches StingBro fighters on a timer but is capped at six launches over the fight, so the fighter pressure is finite rather than endless. Once its armor is breached it makes a one-time call for two Lamprey B ships.
-- **Leviathan carrier wings:** The Leviathan is no longer a silent standoff hull — it launches paired Stingray/Chordata wings from two independent bays, activating at roughly 3 km, capped at four wing launches per bay. When its armor is breached it calls in one Mahi and two Lamprey B ships. Its intimidation scream is still only a broadcast, but the ship behind it now reinforces itself.
+- **Leviathan carrier wings:** The Leviathan launches paired Stingray/Chordata wings from two independent bays, activating at roughly 3 km and capped at four wing launches per bay. When its armor is breached it calls in one Mahi and two Lamprey B ships. Its intimidation scream is a broadcast rather than a spawn trigger.
 - **Stingray escorts:** At roughly 2.5 km, a Stingray deploys one Stingbaby, two Stingbabies, or two Stingbabies plus one StingBro, depending on the ship. This screen deploys once and does not replace losses.
 - **Non-summoning contacts:** The Mahi does not summon or launch anything of its own — it is itself the drone carrier other ships lean on.
 

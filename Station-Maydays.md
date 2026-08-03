@@ -2,7 +2,7 @@
 
 # Station Maydays
 
-Some PRTH and ECHO stations broadcast a mayday when a hostile faction moves in to assault them. Answering it means travelling to the station and holding off a series of attack waves; clear them all and the station pays out. As of **3.3.1** this is a full, threat-scaled encounter family rather than the old single-attacker siege — a defended station can be assaulted by any of several factions, and how hard the assault hits scales with how dangerous you already are.
+Some PRTH and ECHO stations broadcast a mayday when a hostile faction moves in to assault them. Answering it means travelling to the station and holding off a series of attack waves; clear them all and the station pays out. A defended station can be assaulted by several factions, with Easy, Medium, and Hard variants.
 
 For where the ships in these waves sit on the firepower ladder, see [Danger Scale](Danger-Scale). For the broader set of reinforcement mechanics the waves lean on, see [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters). For the base encounter types, see [Encounters](Encounters).
 
@@ -13,13 +13,15 @@ For where the ships in these waves sit on the firepower ladder, see [Danger Scal
   - **PRTH-defended stations** can be assaulted by **VOID, ECHO, GIRR, or BASS**.
   - **ECHO-defended stations** can be assaulted by **VOID, PRTH, GIRR, or BASS**.
   - GKNT never assaults a station (see [GKNT below](#a-note-on-gknt)).
-- **Difficulty comes from your threat** measured within 10 km of you when the encounter resolves:
+- **Configured difficulty bands:** the definitions contain the following values, measured within 10 km, but their MES threat checks are disabled. These values currently do not restrict which variant can spawn:
 
 | Difficulty | Threat within 10 km | Waves |
 |---|---|---:|
 | Easy | 1,000 – 1,999 | 3 |
 | Medium | 2,000 – 4,999 | 5 |
 | Hard | 5,000 + | 5 |
+
+MES selects among otherwise eligible variants using normal encounter selection and relative frequency weights. Do not infer the wave count from nearby threat alone.
 
 The tables below list the **initial ships in each wave**. Native ship mechanics — carrier fighter bays, distress calls, escort launches, boss reinforcements — fire on top of these, so a wave can field considerably more than its listed manifest.
 
