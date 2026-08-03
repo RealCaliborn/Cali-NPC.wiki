@@ -30,4 +30,4 @@ Boss encounters are major, announced threats gated by encounter conditions and n
 
 ## Reinforcement and specialty encounters
 
-Many encounters do not stay as they first appear: bosses relaunch fighters, damaged traffic calls for scaled backup, stations pull you into staged mayday sieges, and probes spring traps. These reinforcement and specialty mechanics — who calls what, what triggers it, and how to read it — have their own page: [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters). Destroying one wave does not guarantee that every scheduled response has already arrived.
+Many encounters do not stay as they first appear. Timed and staged scenarios have a dedicated index at [Special Encounters](Special-Encounters); ship-native and general reinforcement mechanics remain on [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters). Destroying one wave does not guarantee that every scheduled response has arrived.

@@ -2,7 +2,7 @@
 
 # Reinforcements & Specialty Encounters
 
-Reinforcements are not always listed beside the original contact and may jump in at a new position. Destroying one wave does not mean every scheduled response has arrived. Watch the original ship, nearby contacts, and newly appearing signals throughout the engagement. For where these events sit on the threat ladder, see [Danger Scale](Danger-Scale); for the base encounter shapes they build on, see [Encounters](Encounters).
+Reinforcements are not always listed beside the original contact and may jump in at a new position. Destroying one wave does not mean every scheduled response has arrived. Timed and staged scenarios are indexed at [Special Encounters](Special-Encounters); this page explains broader reinforcement mechanics. For where these events sit on the threat ladder, see [Danger Scale](Danger-Scale); for the base encounter shapes they build on, see [Encounters](Encounters).
 
 ## Common Patterns
 
