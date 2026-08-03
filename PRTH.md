@@ -6,6 +6,8 @@ Founded by Triton, Poseidon's Wrath is a hostile order of religious zealots seek
 
 Poseidon's Wrath begins hostile, but players can repair that relationship by defending the Wrath's station maydays. Combat and salvage against their assets push the relationship the other way. They appear as space cargo traffic, random deep-space patrol formations, stations, trade hubs, distress events, and heavy fleet encounters. A redeemed pilot can eventually approach their commercial sites without treating every signal as a firing solution.
 
+**In station maydays:** PRTH sits on both sides of the expanded [Station Maydays](Station-Maydays). Its own stations broadcast for help when VOID, ECHO, GIRR, or BASS move in, and PRTH itself is one of the factions that assaults ECHO-defended stations — building from Nymph and Speartip screens through Hoplon carriers and Thunderbolts to a Trident-led finish.
+
 ## Fleet roster
 
 | Hull | Tier | Role |

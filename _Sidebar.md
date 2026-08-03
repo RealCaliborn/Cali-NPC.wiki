@@ -18,6 +18,8 @@
 
 **Systems**
 - [Encounters](Encounters)
+- [Station Maydays](Station-Maydays)
+- [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters)
 - [Combat Behaviors](Combat-Behaviors)
 - [Danger Scale](Danger-Scale)
 - [Weapons](Weapons)

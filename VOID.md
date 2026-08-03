@@ -6,6 +6,8 @@ Founded by Emptiness, the Void Walkers are a hostile nomadic race that hides in 
 
 VOID is hostile by default. Its encounters are combat problems rather than a trade or reputation career: small organisms swarm, larger hunters control distance, and bosses anchor entire events. Expect space patrols, ambushes around distress sites, and capital encounters announced as major threats. Answering a merchant mayday can place you between the distressed station and arriving VOID waves.
 
+**In station maydays:** VOID is the marquee attacker in the expanded [Station Maydays](Station-Maydays), assaulting both PRTH- and ECHO-defended stations. Its waves escalate from swarm fighters through standoff hulls to its heaviest carriers — a Kraken finish on Medium, and a Kraken, ThunderKraken, and Leviathan stacked across the final Hard waves, each with its own fighter bays and armor-breach reserves.
+
 ## Fleet roster
 
 | Hull | Tier | Role |

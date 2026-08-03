@@ -4,6 +4,20 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.3.1 (2026-08-02)
+
+**Expanded Station Maydays.** PRTH and ECHO station maydays are now a complete, threat-scaled, multi-faction encounter family. Full attacker matrix, wave manifests, and rewards: [Station Maydays](Station-Maydays).
+
+- PRTH and ECHO stations can now come under attack from VOID, GIRR, BASS, or the opposing PRTH/ECHO faction — not just Void Walkers.
+- Difficulty is chosen from your threat within 10 km: Easy at 1,000–1,999, Medium at 2,000–4,999, and Hard at 5,000+. Easy runs 3 waves; Medium and Hard run 5, with larger, higher-tier formations.
+- Faction escalation is explicit: VOID Medium culminates in a Kraken and VOID Hard escalates through Kraken, ThunderKraken, and Leviathan on waves 3–5; PRTH builds to Trident-led waves; GIRR to MRC07-led waves; BASS to dense Sentinel-G/Sentinel-M networks; ECHO to static Mandir siege platforms with mobile escorts.
+- Golden Knights are intentionally not an aggressor, in keeping with their police/protection role; their protection and support mechanics are unchanged.
+- **ThunderKraken and Leviathan gained full carrier systems** instead of one-shot behavior. ThunderKraken runs two independent StingBro replacement bays and calls 2 Lamprey B after an armor breach. Leviathan runs two independent paired Stingray/Chordata wings and calls 1 Mahi plus 2 Lamprey B after an armor breach.
+- Native reinforcement mechanics (PRTH, GIRR, BASS, ECHO, GKNT-support, and the VOID carriers) now count toward wave completion — a wave stays open while any survivor it launched or called in is still alive.
+- Station sensor chatter names the actual incoming ships and quantities in every wave.
+- Medium and Hard maydays pay from their own scaled reward pools — component ranges scaled up from the station's existing Medium ranges, plus credits and assistance kits — rather than stacking on the old loot; Easy keeps its existing pool.
+- ECHO assault ships engage you for the encounter without changing ECHO's normal global Neutral standing. Nearby maydays and boss carriers are kept isolated so they don't interfere with each other's wave checks.
+
 ## 3.2.2 (2026-07-22)
 
 - Fixed 13 ships holding position farther from their target than their own weapons could reach, meaning part (or in a few cases, nearly all) of their armament never fired: Void Walkers' Leviathan, Chordata, ThunderKraken, Hunter, StingBro, Urchin B, Urchin S, and Mahi; Gerry's Independent Republican Regiment's Modified Miner and a Modified Merchant reinforcement variant; Poseidon's Wrath's Hoplon; and Blackmoon Security's Sentinel-M.

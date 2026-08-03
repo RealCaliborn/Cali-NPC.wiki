@@ -4,7 +4,9 @@
 
 Founded by Haxor Black, the Enclave for Control of the Human Order is a neutral sect of humans serving AI overlords who seek control of the human population. Rumors suggest a hidden human may be in charge, but ECHO's visible face is the trade network: merchants, freighters, trade stations, and hired security moving goods through dangerous space.
 
-ECHO begins neutral and is tradeable. Attacking or grinding ECHO property damages ECHO standing and also strains relations with its protectors; assisting ECHO against attackers improves relations. Hostile players can trigger a distress call, and Golden Knight fighters may jump in. ECHO appears as passing space cargo, random stations, trade stations, guarded traffic, and mayday sites under VOID attack.
+ECHO begins neutral and is tradeable. Attacking or grinding ECHO property damages ECHO standing and also strains relations with its protectors; assisting ECHO against attackers improves relations. Hostile players can trigger a distress call, and Golden Knight fighters may jump in. ECHO appears as passing space cargo, random stations, trade stations, guarded traffic, and station maydays.
+
+**In station maydays:** ECHO is on both sides of the expanded [Station Maydays](Station-Maydays). Its own stations broadcast for help when VOID, PRTH, GIRR, or BASS assault them, and ECHO itself is one of the factions that assaults PRTH-defended stations — Scarab-and-freighter formations building toward static Mandir siege platforms. ECHO assault ships target you only for that encounter; this does not change ECHO's global Neutral standing elsewhere.
 
 ## Fleet roster
 

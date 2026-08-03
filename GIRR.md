@@ -6,6 +6,8 @@ Founded by Geraldine Shultz, Gerry's Independent Republican Regiment is a hostil
 
 GIRR is hostile by default. Its reputation arc is the straightforward pirate one: its traffic and traps are threats, while neutral merchants and police treat GIRR as an attacker. GIRR appears in cargo lanes, pirate patrols, mayday opposition, probe traps, reinforcement groups, and the MRC07 boss event. Assume a derelict-looking probe may be the first piece of a larger engagement.
 
+**In station maydays:** GIRR is one of the factions that assaults both PRTH- and ECHO-defended stations in the expanded [Station Maydays](Station-Maydays). Its converted industrial hulls give way to Captured Cruisers and, on the final Medium and Hard waves, the MRC07 flagship.
+
 ## Fleet roster
 
 | Hull | Tier | Role |

@@ -10,6 +10,8 @@ Golden Knight patrols don't just sit there when you open fire on them. A damaged
 
 At the top of the reputation ladder (**+1500**), grateful Golden Knights can send more than a pair of fighters: a combined response of one Saber and one Swallow together, or — very rarely — their flagship.
 
+**In station maydays:** By design, Golden Knights are **not** an aggressor in the expanded [Station Maydays](Station-Maydays). As a neutral police/protection faction they oppose hostile actors rather than raiding stations, so GKNT never appears on a station-assault ladder. They still turn up through their normal protection and support mechanics and their established relationship with ECHO.
+
 ## Fleet roster
 
 | Hull | Tier | Role |

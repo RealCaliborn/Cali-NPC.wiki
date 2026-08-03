@@ -12,6 +12,8 @@ Provoking a Sentinel-M patrol doesn't end the fight where it started. A lone Sen
 
 Every BASS hull also carries a jetpack-suppression field: get close enough and your jetpack stops working, so don't plan on flying past their guns to board or flank.
 
+**In station maydays:** BASS is one of the factions that assaults both PRTH- and ECHO-defended stations in the expanded [Station Maydays](Station-Maydays), seeding the field with Sentinel-M spawner drones while heavier Sentinel-G waves build behind them. Against ECHO-defended stations, its late-assault stage trades the usual Golden Knight assistance for extra Sentinel-G pressure, keeping the established ECHO/GKNT relationship intact.
+
 ## Fleet roster
 
 | Hull | Tier | Role |

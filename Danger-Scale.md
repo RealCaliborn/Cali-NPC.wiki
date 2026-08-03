@@ -10,7 +10,7 @@ These ships can erase exposed large-grid sections almost immediately and saturat
 
 | Ship | Faction | Total DPS | Hazards |
 |---|---|---:|---|
-| [Leviathan](VOID-Fleet#leviathan) | VOID | Nominal: 2,969,062 · Sustained: 699,796 | Shield-bypass: Paladin Cannon, Casaba round; EMP: Shiva Missile Pod, Casaba round; Ordnance: 46× M-1, 8× M42 Archer, 20× Shiva, 1× Guardian AI |
+| [Leviathan](VOID-Fleet#leviathan) | VOID | Nominal: 2,969,062 · Sustained: 699,796 | Escalation: two Stingray/Chordata wings launch up to 4 each, then 1 Mahi and 2 Lamprey B after armor breach; Shield-bypass: Paladin Cannon, Casaba round; EMP: Shiva Missile Pod, Casaba round; Ordnance: 46× M-1, 8× M42 Archer, 20× Shiva, 1× Guardian AI |
 | [MRC07](GIRR-Fleet#mrc07) | GIRR | Nominal: 2,492,076 · Sustained: 1,399,290 | Escalation: calls up to 3 GIRR transports, miners, or merchants; Shield-bypass: Casaba round; EMP: Shiva Missile Pod, Casaba round; Ordnance: 10× M-1, 2× Shiva, 1× Guardian AI |
 
 ## A tier — heavy combatants
@@ -19,8 +19,8 @@ A tier can crack serious large-grid armor and overwhelm casual shield/point-defe
 
 | Ship | Faction | Total DPS | Hazards |
 |---|---|---:|---|
-| [ThunderKraken](VOID-Fleet#kraken-and-thunderkraken) | VOID | Nominal: 1,628,394 · Sustained: 671,500 | EMP: Shiva Missile Pod; Ordnance: 12× M42 Archer, 20× M-1, 4× Shiva |
-| [Kraken](VOID-Fleet#kraken-and-thunderkraken) | VOID | Nominal: 1,628,394 · Sustained: 671,500 | Escalation: launches up to 8 Stingbabies, then 1 Lamprey B after shield failure; EMP: Shiva Missile Pod; Ordnance: 12× M42 Archer, 20× M-1, 4× Shiva |
+| [ThunderKraken](VOID-Fleet#kraken-and-thunderkraken) | VOID | Nominal: 1,628,394 · Sustained: 671,500 | Escalation: two StingBro bays launch up to 6 each, then 2 Lamprey B after armor breach; EMP: Shiva Missile Pod; Ordnance: 12× M42 Archer, 20× M-1, 4× Shiva |
+| [Kraken](VOID-Fleet#kraken-and-thunderkraken) | VOID | Nominal: 1,628,394 · Sustained: 671,500 | Escalation: launches up to 8 Stingbabies, then 1 Lamprey B after armor breach; EMP: Shiva Missile Pod; Ordnance: 12× M42 Archer, 20× M-1, 4× Shiva |
 | [Captured Cruiser](GIRR-Fleet#captured-cruiser) | GIRR | Nominal: 1,045,668 · Sustained: 265,236 | Shield-bypass: Paladin Cannon; Ordnance: 2× M42 Archer, 16× M-1 |
 | [Stingray](VOID-Fleet#stingray) | VOID | Nominal: 726,366 · Sustained: 397,756 | Ordnance: 8× M42 Archer |
 | [Lamprey](VOID-Fleet#lamprey) | VOID | Nominal: 572,350 known + TBD · Sustained: 399,946 known + TBD | EMP: Shiva Missile Pod; Ordnance: 10× M-8, 12× M-1, 2× Shiva |
@@ -31,7 +31,7 @@ B tier is warship-grade. It can tear apart light large grids, miners, freighters
 
 | Ship | Faction | Total DPS | Hazards |
 |---|---|---:|---|
-| [Trident](PRTH-Fleet#trident) | PRTH | Nominal: 468,672 · Sustained: 161,840 | Escalation: launches up to 4 Nymphs, then 1 Speartip and 1 Thunderbolt after shield failure; Shield-bypass: Paladin Cannon; EMP: Shiva Missile Pod; Ordnance: 4× Derecho, 22× M-1, 12× Shiva, 1× Guardian AI |
+| [Trident](PRTH-Fleet#trident) | PRTH | Nominal: 468,672 · Sustained: 161,840 | Escalation: launches up to 4 Nymphs, then 1 Speartip and 1 Thunderbolt after armor breach; Shield-bypass: Paladin Cannon; EMP: Shiva Missile Pod; Ordnance: 4× Derecho, 22× M-1, 12× Shiva, 1× Guardian AI |
 | [Repurposed Passenger Transport](GIRR-Fleet#repurposed-passenger-transport) | GIRR | Nominal: 415,925 · Sustained: 237,674 | Ordnance: 1× Derecho |
 | [Modified Transport](GIRR-Fleet#modified-transport) | GIRR | Nominal: 405,382 · Sustained: 184,617 | Ordnance: 8× M-8, 1× M-1 |
 | [Modified Cargo Hauler](GIRR-Fleet#modified-cargo-hauler) | GIRR | Nominal: 357,800 · Sustained: 114,884 | Escalation: cargo variants call GIRR hauler, transport, miner, merchant, or cruiser support; Ordnance: 2× M-8 |
