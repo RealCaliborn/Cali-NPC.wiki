@@ -10,15 +10,15 @@ ECHO is neutral and tradeable by default. Its mobile grids replenish weapons dur
 
 **Specs:** Large-grid ship, ~450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** defensive brawler, **C tier**, **Nominal: 104,500 · Sustained: 12,412 DPS**. It closes rather than holding a naval standoff and can protect ECHO traffic. It closes to about **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** defensive brawler, **C tier**, **Nominal: 46,900 · Sustained: 18,012 DPS**. It closes rather than holding a naval standoff and can protect ECHO traffic. It closes to about **900 m** and breaks off beyond **1,000 m**.
 
 **Ordnance:** 2× M-8 provide up to ~112,000 per coordinated two-missile burst on ~15 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| T1 Gimbal Laser Armored | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
-| T1 PDX Laser | 4 | 2,500 m | Energy beam | 24,000 | 2,400 |
-| T2 Fixed Laser | 4 | 2,500 m | Energy beam | 24,000 | 4,000 |
+| T1 Gimbal Laser Armored | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| T2 Fixed Laser | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
 | M-8 Destroyer Launcher | 2 | 4,000 m | Guided missile | — | — |
 | EMP Turret | 2 | 750 m | Ion beam; negligible damage | 0 | 0 |
 | Railgun250mm (fixed) | 2 | 10,000 m | 250 mm, 32,500-damage slugs | 32,500 | 3,612 |
@@ -68,13 +68,13 @@ Armor distribution is unverified.
 
 **Specs:** Standard version: Large-grid station, ~900 blocks, Shield system: yes—1 NPC-grade shield emitter and 1 controller; trade version: Large-grid station, ~900 blocks, no shield system.
 
-**Role / tier:** armed station, **D tier**, **Nominal: 25,800 · Sustained: 5,000 DPS**. The ordinary station and separately configured trade-station version use the same combat figure. Both remain stationary; hostile damage can summon fighter support.
+**Role / tier:** armed station, **D tier**, **Nominal: 7,800 · Sustained: 7,800 DPS**. The ordinary station and separately configured trade-station version use the same combat figure. Both remain stationary; hostile damage can summon fighter support.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | Interior Turret | 6 | 800 m | Rifle ammunition | 1,800 | 1,800 |
-| T1 PDX Laser | 2 | 2,500 m | Energy beam | 12,000 | 1,200 |
-| PDX Laser T2 | 2 | 2,500 m | Energy beam | 12,000 | 2,000 |
+| T1 PDX Laser | 2 | 2,500 m | Energy beam | 1,200 | 1,200 |
+| PDX Laser T2 | 2 | 2,500 m | Energy beam | 4,800 | 4,800 |
 
 Store initialization is used for trade encounters.
 

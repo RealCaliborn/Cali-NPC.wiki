@@ -10,30 +10,30 @@ GIRR weapon systems replenish during encounters. Numeric totals are continuous-f
 
 **Specs:** Large-grid ship, ~9,950 blocks; Shield system: yes—2 NPC-grade shield emitters and 1 controller.
 
-**Role / tier:** capital boss, **S tier**, **Nominal: 2,492,076 · Sustained: 1,399,290 DPS**. It holds roughly **2,000–2,250 m**, saturating the fight with heavy shells, autocannon fire, torpedoes, lasers, railguns, and a deployed drone. If its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — rare, but a real hard-counter to shield tanking. It is a boss encounter and can coordinate additional threats. Boss destruction may produce a severe final explosion; clear the hull when its core is failing.
+**Role / tier:** capital boss, **S tier**, **Nominal: 1,598,956 · Sustained: 680,090 DPS**. It holds roughly **2,000–2,250 m**, saturating the fight with heavy shells, autocannon fire, torpedoes, lasers, railguns, and a deployed drone. If its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — rare, but a real hard-counter to shield tanking. It is a boss encounter and can coordinate additional threats. Boss destruction may produce a severe final explosion; clear the hull when its core is failing.
 
 **Ordnance:** 10× M-1 provide up to ~10,000,000 per coordinated launch, ~30 s cycles; 2× Shiva add up to ~1,650,000, ~120 s cycles; 1× Guardian deploys a drone about every ~6.67 s (720-damage grouped-burst beam; ~10,000/10 m self-destruct).
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| T1 PDX Laser | 20 | 2,500 m | Energy beam | 120,000 | 12,000 |
+| T1 PDX Laser | 20 | 2,500 m | Energy beam | 12,000 | 12,000 |
 | M-1 Torpedo | 10 | 10,000 m | Guided torpedo | — | — |
 | 75mm Railgun Turret | 8 | 3,000 m | 75 mm railgun ammunition | 24,800 | 6,200 |
 | Interior Turret | 7 | 800 m | Rifle ammunition | 2,100 | 2,100 |
-| Slinger AC 150mm | 7 | 2,500 m | Autocannon ammunition | 280,000 | 280,000 |
+| Slinger AC 150mm | 7 | 2,500 m | Autocannon ammunition | 14,000 | 14,000 |
 | 30mm CIWS Turret | 6 | 1,200 m | Point-defense ammunition | 30,000 | 30,000 |
-| Slinger AC 150mm | 6 | 2,500 m | Autocannon ammunition | 240,000 | 240,000 |
+| Slinger AC 150mm | 6 | 2,500 m | Autocannon ammunition | 12,000 | 12,000 |
 | Tiger AC 150mm | 6 | 2,500 m | 150 mm shells | — | 8,046 |
 | 250mm Railgun Turret | 6 | 5,000 m | 250 mm, 32,500-damage slugs | 552,498 | 303,336 |
-| Discoball Laser AMS | 4 | 1,500 m | Energy beam | 57,600 | 748 |
+| Discoball Laser AMS | 4 | 1,500 m | Energy beam | 1,680 | 748 |
 | 500mm Gun Turret | 4 | 5,000 m main gun; 1,200 m gatlings | AP shells | 664,000 | 35,428 |
-| Slinger AC 150mm | 4 | 2,500 m | Autocannon ammunition | 160,000 | 160,000 |
+| Slinger AC 150mm | 4 | 2,500 m | Autocannon ammunition | 8,000 | 8,000 |
 | Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 19,232 |
 | T3 Fixed Laser | 4 | 2,500 m | Fixed energy beam | 28,800 | 19,200 |
 | 150mm Railgun Turret | 4 | 4,000 m | Railgun ammunition | 24,000 | 12,000 |
 | 400mm Gun Turret | 3 | 5,000 m | AP shells | 165,000 | 165,000 |
-| Slinger AC 150mm | 2 | 2,500 m | Autocannon ammunition | 80,000 | 80,000 |
-| T2 Gimbal Laser | 2 | 2,500 m | Energy beam | 12,000 | 2,000 |
+| Slinger AC 150mm | 2 | 2,500 m | Autocannon ammunition | 4,000 | 4,000 |
+| T2 Gimbal Laser | 2 | 2,500 m | Energy beam | 4,800 | 4,800 |
 | Guardian T4 Beam (5-barrel) | 1 | 2,500 m | 5-barrel laser beam | — | 24,000 |
 | Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 | Guardian AI Launcher | 1 | — | Autonomous drone | — | — |
@@ -48,18 +48,18 @@ Exact armor distribution is unverified. Salvage priorities are the heavy artille
 
 **Specs:** Large-grid ship, ~3,800 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy brawler, **A tier**, **Nominal: 1,045,668 · Sustained: 265,236 DPS**. It closes with a large bolter/laser broadside and sixteen torpedoes; one variant can bring support. It closes to about **900 m** and breaks off beyond **1,000 m**. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit.
+**Role / tier:** heavy brawler, **A tier**, **Nominal: 744,468 · Sustained: 273,636 DPS**. It closes with a large bolter/laser broadside and sixteen torpedoes; one variant can bring support. It closes to about **900 m** and breaks off beyond **1,000 m**. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit.
 
 **Ordnance:** 16× M-1 provide up to ~16,000,000 per coordinated launch, ~30 s cycles; 2× M42 provide up to ~64,000 explosive or ~208,000 kinetic per coordinated salvo, then ~20 s reload.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Discoball Laser AMS | 20 | 1,500 m | Energy beam | 288,000 | 3,740 |
+| Discoball Laser AMS | 20 | 1,500 m | Energy beam | 8,400 | 3,740 |
 | Heavy Bolter | 20 | 3,000 m | Bolter ammunition | 412,500 | 61,880 |
 | M-1 Torpedo | 16 | 10,000 m | Guided torpedo | — | — |
 | Railgun250mm (fixed) | 8 | 10,000 m | 250 mm, 32,500-damage slugs | 130,000 | 14,448 |
 | Interior Turret | 6 | 800 m | Rifle ammunition | 1,800 | 1,800 |
-| T2 Gimbal Laser Armored | 6 | 2,500 m | Energy beam | 36,000 | 6,000 |
+| T2 Gimbal Laser Armored | 6 | 2,500 m | Energy beam | 14,400 | 14,400 |
 | The Spicy Meatball Turret | 6 | 1,250 m | 30 mm shells | 57,600 | 57,600 |
 | 30mm CIWS Turret | 4 | 1,200 m | Point-defense ammunition | 20,000 | 20,000 |
 | Nova Strike Turret (3-barrel) | 4 | 4,500 m, will not engage inside 500 m | Plasma projectile | 55,000 | 55,000 |
@@ -78,7 +78,7 @@ Heavy weapons, torpedoes, power, and jump/propulsion components dominate salvage
 
 **Specs:** Large-grid ship, ~1,900 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff heavy combatant, **B tier**, **Nominal: 405,382 · Sustained: 184,617 DPS**, normally fighting around **2,000–2,250 m**.
+**Role / tier:** standoff heavy combatant, **B tier**, **Nominal: 347,982 · Sustained: 184,617 DPS**, normally fighting around **2,000–2,250 m**.
 
 **Ordnance:** 8× M-8 provide up to ~448,000 per coordinated two-missile burst, ~15 s cycles; 1× M-1 adds up to ~1,000,000 on a ~30 s cycle.
 
@@ -88,7 +88,7 @@ Heavy weapons, torpedoes, power, and jump/propulsion components dominate salvage
 | T3 Fixed Laser | 8 | 2,500 m | Fixed energy beam | 57,600 | 38,400 |
 | Interior Turret | 6 | 800 m | Rifle ammunition | 1,800 | 1,800 |
 | 203mm Gun Turret | 5 | 3,500 m | AP/HE shells | 20,000 | 16,665 |
-| Tetra Interior Defense Laser | 4 | 1,000 m | Energy beam | 57,600 | 200 |
+| Tetra Interior Defense Laser | 4 | 1,000 m | Energy beam | 200 | 200 |
 | Railgun250mm (fixed) | 4 | 10,000 m | 250 mm, 32,500-damage slugs | 65,000 | 7,224 |
 | Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 9,616 |
 | 250mm Railgun Turret | 2 | 5,000 m | 250 mm, 32,500-damage slugs | 184,166 | 101,112 |
@@ -105,7 +105,7 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 **Specs:** Large-grid ship, ~2,900 blocks; Shield system: yes—1 NPC-grade shield emitter and 1 controller.
 
-**Role / tier:** standoff gunship, **B tier**, **Nominal: 415,925 · Sustained: 237,674 DPS**, fighting around **2,000–2,250 m**.
+**Role / tier:** standoff gunship, **B tier**, **Nominal: 367,325 · Sustained: 243,274 DPS**, fighting around **2,000–2,250 m**.
 
 **Ordnance:** 1× Derecho delivers ~4,000 per missile at about ~48,000/s while its unknown-size magazine holds, then ~8.67 s reload.
 
@@ -113,8 +113,8 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 |---|---:|---|---|---:|---:|
 | Heavy Bolter | 7 | 3,000 m | Bolter ammunition | 144,375 | 21,658 |
 | Interior Turret | 6 | 800 m | Rifle ammunition | 1,800 | 1,800 |
-| PDT Point Defense Turret | 6 | 1,000 m, minimum 50 m | Energy beam | 36,000 | 1,800 |
-| T2 Gimbal Laser Armored | 4 | 2,500 m | Energy beam | 24,000 | 4,000 |
+| PDT Point Defense Turret | 6 | 1,000 m, minimum 50 m | Energy beam | 1,800 | 1,800 |
+| T2 Gimbal Laser Armored | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
 | 203mm Gun Turret | 2 | 3,500 m | AP/HE shells | 8,000 | 6,666 |
 | Mark 15 Breakwater (3-barrel) | 2 | 5,500 m | Heavy railgun ammunition | 116,250 | 116,250 |
 | Mark II MAC | 2 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 85,500 | 85,500 |
@@ -130,16 +130,16 @@ The railguns, MACs, bolters, and large-grid utility blocks make strong salvage t
 
 **Specs:** Large-grid ship, ~1,250 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff gunship, **B tier**, **Nominal: 222,892 · Sustained: 70,888 DPS**, holds around **2,000–2,250 m** in both its normal and mayday-reinforcement spawns.
+**Role / tier:** standoff gunship, **C tier**, **Nominal: 82,352 · Sustained: 70,888 DPS**, holds around **2,000–2,250 m** in both its normal and mayday-reinforcement spawns.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Discoball Laser AMS | 8 | 1,500 m | Energy beam | 115,200 | 1,496 |
+| Discoball Laser AMS | 8 | 1,500 m | Energy beam | 3,360 | 1,496 |
 | Tiger AC 150mm | 8 | 2,500 m | 150 mm shells | — | 10,728 |
 | T3 Fixed Laser | 4 | 2,500 m | Fixed energy beam | 28,800 | 19,200 |
 | Crouching Tiger AC 150mm | 4 | 2,500 m | 150 mm shells | — | 5,364 |
 | 300mm Gun Turret | 2 | 4,000 m | AP shells | 34,000 | 34,000 |
-| Tetra Interior Defense Laser | 2 | 1,000 m | Energy beam | 28,800 | 100 |
+| Tetra Interior Defense Laser | 2 | 1,000 m | Energy beam | 100 | 100 |
 
 The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks.
 
@@ -178,14 +178,14 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 **Specs:** Large-grid ship, ~150 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy bait platform, **C tier**, **Nominal: 111,600 · Sustained: 8,348 DPS**. It fights around **2,000–2,250 m** after activation. Engaging it can draw heavier GIRR forces.
+**Role / tier:** heavy bait platform, **D tier**, **Nominal: 19,080 · Sustained: 18,148 DPS**. It fights around **2,000–2,250 m** after activation. Engaging it can draw heavier GIRR forces.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Discoball Laser AMS | 4 | 1,500 m | Energy beam | 57,600 | 748 |
-| T2 Fixed Laser | 6 | 2,500 m | Energy beam | 36,000 | 6,000 |
-| PDT Point Defense Turret | 2 | 1,000 m, minimum 50 m | Energy beam | 12,000 | 600 |
-| T2 Gimbal Laser Armored | 1 | 2,500 m | Energy beam | 6,000 | 1,000 |
+| Discoball Laser AMS | 4 | 1,500 m | Energy beam | 1,680 | 748 |
+| T2 Fixed Laser | 6 | 2,500 m | Energy beam | 14,400 | 14,400 |
+| PDT Point Defense Turret | 2 | 1,000 m, minimum 50 m | Energy beam | 600 | 600 |
+| T2 Gimbal Laser Armored | 1 | 2,500 m | Energy beam | 2,400 | 2,400 |
 
 This is a laser platform — AMS and fixed beam mounts — disguised as an object of interest. The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks. Laser and power components are the salvage highlights, but expect the encounter to expand before treating the field as secure.
 
@@ -219,14 +219,14 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 **Specs:** Large-grid ship, ~1,750 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** close brawler, **B tier**, **Nominal: 238,130 · Sustained: 116,676 DPS**. It closes to about **400 m** and breaks off beyond **700 m**.
+**Role / tier:** close brawler, **B tier**, **Nominal: 205,730 · Sustained: 116,676 DPS**. It closes to about **400 m** and breaks off beyond **700 m**.
 
 **Ordnance:** 8× M-8 provide up to ~448,000 per coordinated two-missile burst, ~15 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | M-8 Destroyer Launcher | 8 | 4,000 m | Guided missile | — | — |
-| T1 PDX Laser | 6 | 2,500 m | Energy beam | 36,000 | 3,600 |
+| T1 PDX Laser | 6 | 2,500 m | Energy beam | 3,600 | 3,600 |
 | Tiger AC 150mm | 4 | 2,500 m | 150 mm shells | — | 5,364 |
 | Interior Turret | 2 | 800 m | Rifle ammunition | 600 | 600 |
 | 250mm Railgun Turret | 2 | 5,000 m | 250 mm, 32,500-damage slugs | 184,166 | 101,112 |
@@ -240,11 +240,11 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 **Specs:** Large-grid ship, ~50 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** passive trap that becomes a light combatant, **C tier**, **Nominal: 89,000 · Sustained: 8,424 DPS**. Its purpose is to trigger a larger encounter rather than win alone.
+**Role / tier:** passive trap that becomes a light combatant, **C tier**, **Nominal: 66,200 · Sustained: 8,424 DPS**. Its purpose is to trigger a larger encounter rather than win alone.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| PDT Point Defense Turret | 4 | 1,000 m, minimum 50 m | Energy beam | 24,000 | 1,200 |
+| PDT Point Defense Turret | 4 | 1,000 m, minimum 50 m | Energy beam | 1,200 | 1,200 |
 | Railgun250mm (fixed) | 4 | 10,000 m | 250 mm, 32,500-damage slugs | 65,000 | 7,224 |
 
 The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks. Beam weapons, railguns, and power are its limited salvage value.

@@ -10,22 +10,22 @@ Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are c
 
 **Specs:** Large-grid ship, ~6,600 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy command combatant, **B tier**, **Nominal: 468,672 · Sustained: 161,840 DPS**. It holds roughly **2,000–2,250 m** once engaged, backed by torpedoes, laser beams, and MAC fire. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit. It coordinates a formation that can include Hoplons, Thunderbolts, Speartips, and Nymph fighters.
+**Role / tier:** heavy command combatant, **B tier**, **Nominal: 328,272 · Sustained: 178,640 DPS**. It holds roughly **2,000–2,250 m** once engaged, backed by torpedoes, laser beams, and MAC fire. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit. It coordinates a formation that can include Hoplons, Thunderbolts, Speartips, and Nymph fighters.
 
 **Ordnance:** 4× Derecho deliver ~16,000 per missile and about ~192,000/s combined while their unknown-size magazines hold, then ~8.67 s reload; 22× M-1 provide up to ~22,000,000 per coordinated launch, ~30 s cycles; 12× Shiva add up to ~9,900,000, ~120 s cycles; 1× Guardian deploys a drone about every ~6.67 s (720-damage grouped-burst beam; ~10,000/10 m self-destruct).
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | M-1 Torpedo | 22 | 10,000 m | Guided torpedo | — | — |
-| T1 PDX Laser | 18 | 2,500 m | Energy beam | 108,000 | 10,800 |
+| T1 PDX Laser | 18 | 2,500 m | Energy beam | 10,800 | 10,800 |
 | EMP Turret | 12 | 750 m | Ion beam; negligible damage | 0 | 0 |
 | Shiva Missile Pod | 12 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 | 75mm Railgun Turret | 12 | 3,000 m | 75 mm railgun ammunition | 37,200 | 9,300 |
-| T2 Gimbal Laser Armored | 8 | 2,500 m | Energy beam | 48,000 | 8,000 |
+| T2 Gimbal Laser Armored | 8 | 2,500 m | Energy beam | 19,200 | 19,200 |
 | Paladin Cannon | 5 | 3,000 m | Heavy cannon ammunition | — | 13,940 |
 | MA Derecho Missile Storm | 4 | 4,500 m | Guided missile | — | — |
 | Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 19,232 |
-| PDX Laser T2 | 4 | 2,500 m | Energy beam | 24,000 | 4,000 |
+| PDX Laser T2 | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
 | T3 Fixed Laser | 4 | 2,500 m | Fixed energy beam | 28,800 | 19,200 |
 | Mark IX MAC | 2 | Map-wide (sync-distance cap) | MAC ammunition | 114,000 | 1,868 |
 | Nova Strike Turret (3-barrel) | 2 | 4,500 m, will not engage inside 500 m | Plasma projectile | 27,500 | 27,500 |
@@ -42,13 +42,13 @@ High-value salvage includes torpedo systems, MACs, drone hardware, power, and co
 
 **Specs:** Large-grid ship, ~900 blocks; Shield system: yes—1 NPC-grade shield emitter and 2 controllers.
 
-**Role / tier:** heavy escort, **C tier**, **Nominal: 106,092 · Sustained: 25,092 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**, near enough that its PDX lasers and Crouching Tiger cannons fire alongside its torpedoes instead of sitting unused. Its four Shiva nuclear torpedoes are area weapons whose danger is not captured by conventional DPS.
+**Role / tier:** heavy escort, **D tier**, **Nominal: 25,092 · Sustained: 25,092 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**, near enough that its PDX lasers and Crouching Tiger cannons fire alongside its torpedoes instead of sitting unused. Its four Shiva nuclear torpedoes are area weapons whose danger is not captured by conventional DPS.
 
 **Ordnance:** 12× M-1 provide up to ~12,000,000 per coordinated launch, ~30 s cycles; 4× M42 provide up to ~128,000 explosive or ~416,000 kinetic per coordinated salvo, then ~20 s reload; 4× Shiva add up to ~3,300,000, ~120 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| T1 PDX Laser | 15 | 2,500 m | Energy beam | 90,000 | 9,000 |
+| T1 PDX Laser | 15 | 2,500 m | Energy beam | 9,000 | 9,000 |
 | M-1 Torpedo | 12 | 10,000 m | Guided torpedo | — | — |
 | Crouching Tiger AC 150mm | 12 | 2,500 m | 150 mm shells | — | 16,092 |
 | M42 Archer Missile Pod | 4 | 10,000 m | Guided explosive missiles | — | — |
@@ -64,13 +64,13 @@ Treat unexploded nuclear ordnance and a dying weapons section with caution. Salv
 
 **Specs:** Large-grid ship, ~1,150 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** gunship, **B tier**, **Nominal: 349,050 · Sustained: 68,816 DPS**. Standard variants brawl; formation variants may close even tighter. Standard variants close to about **900 m** and break off beyond **1,000 m**; reinforcement variants can close to **400 m** and break off beyond **700 m**.
+**Role / tier:** gunship, **B tier**, **Nominal: 338,250 · Sustained: 68,816 DPS**. Standard variants brawl; formation variants may close even tighter. Standard variants close to about **900 m** and break off beyond **1,000 m**; reinforcement variants can close to **400 m** and break off beyond **700 m**.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | Heavy Bolter | 14 | 3,000 m | Bolter ammunition | 288,750 | 43,316 |
 | 150mm Railgun Turret | 8 | 4,000 m | Railgun ammunition | 48,000 | 24,000 |
-| T1 PDX Laser | 2 | 2,500 m | Energy beam | 12,000 | 1,200 |
+| T1 PDX Laser | 2 | 2,500 m | Energy beam | 1,200 | 1,200 |
 | Interior Turret | 1 | 800 m | Rifle ammunition | 300 | 300 |
 
 The concentrated bolter bank makes intact weapon blocks and ammunition-handling components the obvious salvage prize.
@@ -103,12 +103,12 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 **Specs:** Large-grid ship, ~750 blocks; Shield system: yes—1 NPC-grade shield emitter and 1 controller.
 
-**Role / tier:** armed cargo ship, **B tier**, **Nominal: 213,600 · Sustained: 30,152 DPS**. It follows cargo routes and fights defensively rather than pursuing like a patrol.
+**Role / tier:** armed cargo ship, **C tier**, **Nominal: 170,400 · Sustained: 30,152 DPS**. It follows cargo routes and fights defensively rather than pursuing like a patrol.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | Heavy Bolter | 8 | 3,000 m | Bolter ammunition | 165,000 | 24,752 |
-| T1 PDX Laser | 8 | 2,500 m | Energy beam | 48,000 | 4,800 |
+| T1 PDX Laser | 8 | 2,500 m | Energy beam | 4,800 | 4,800 |
 | Interior Turret | 2 | 800 m | Rifle ammunition | 600 | 600 |
 
 **Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: 8 large cargo holds, 1 smaller cargo container. Where you may meet it: space cargo lanes and random deep-space encounters, alone or with protection.
@@ -119,7 +119,7 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 **Specs:** Large-grid ship, ~1,050 blocks; Shield system: yes—1 NPC-grade shield emitter and 1 controller.
 
-**Role / tier:** armed freighter, **C tier**, **Nominal: 182,614 · Sustained: 135,047 DPS**.
+**Role / tier:** armed freighter, **C tier**, **Nominal: 148,514 · Sustained: 135,047 DPS**.
 
 **Ordnance:** 6× M58 provide full-size salvos up to ~72,000 explosive or ~144,000 kinetic (small-grid `_S` equivalents: ~42,000/~67,200), and 1× M42 provides up to ~32,000 explosive or ~104,000 kinetic; each uses a 10-shot salvo followed by ~20 s reload.
 
@@ -129,10 +129,10 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 | Crouching Tiger AC 150mm | 4 | 2,500 m | 150 mm shells | — | 5,364 |
 | Interior Turret | 3 | 800 m | Rifle ammunition | 900 | 900 |
 | MA Blister Turret | 2 | 1,250 m | 30 mm shells | 19,200 | 6,400 |
-| Tetra Interior Defense Laser | 2 | 1,000 m | Energy beam | 28,800 | 100 |
+| Tetra Interior Defense Laser | 2 | 1,000 m | Energy beam | 100 | 100 |
 | Mark 15 Breakwater (3-barrel) | 2 | 5,500 m | Heavy railgun ammunition | 116,250 | 116,250 |
 | 203mm Gun Turret | 1 | 3,500 m | AP/HE shells | 4,000 | 3,333 |
-| T1 PDX Laser | 1 | 2,500 m | Energy beam | 6,000 | 600 |
+| T1 PDX Laser | 1 | 2,500 m | Energy beam | 600 | 600 |
 | M42 Archer Missile Pod | 1 | 10,000 m | Guided explosive missiles | — | — |
 | 11A2R1 Deckgun | 1 | 4,000 m | Coilgun ammunition | 2,100 | 2,100 |
 
@@ -179,13 +179,13 @@ Railguns, compact thrusters, and power are worthwhile salvage. It commonly scree
 
 **Specs:** Large-grid station, ~1,350 blocks; Shield system: yes—1 NPC-grade shield emitter and 1 controller.
 
-**Role / tier:** armed trade station, **D tier**, **Nominal: 46,000 · Sustained: 13,600 DPS**. It is static and defensive.
+**Role / tier:** armed trade station, **D tier**, **Nominal: 13,600 · Sustained: 13,600 DPS**. It is static and defensive.
 
 **Ordnance:** 4× M-8 provide up to ~224,000 per coordinated two-missile burst, ~15 s cycles; 4× M-1 provide up to ~4,000,000 per coordinated launch, ~30 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| T1 PDX Laser | 6 | 2,500 m | Energy beam | 36,000 | 3,600 |
+| T1 PDX Laser | 6 | 2,500 m | Energy beam | 3,600 | 3,600 |
 | M-1 Torpedo | 4 | 10,000 m | Guided torpedo | — | — |
 | M-8 Destroyer Launcher | 4 | 4,000 m | Guided missile | — | — |
 | 30mm CIWS Turret | 2 | 1,200 m | Point-defense ammunition | 10,000 | 10,000 |
@@ -198,14 +198,14 @@ Railguns, compact thrusters, and power are worthwhile salvage. It commonly scree
 
 **Specs:** Standard version: Large-grid station, ~750 blocks, Shield system: yes—1 NPC-grade shield emitter and 1 controller; trade version: Large-grid station, ~750 blocks, no shield system.
 
-**Role / tier:** trade station, **D tier**, **Nominal: 15,450 · Sustained: 9,383 DPS**. Both the ordinary Poseidon's Wrath station and the dedicated trade-station version are represented here; they share the same documented combat figure.
+**Role / tier:** trade station, **D tier**, **Nominal: 10,050 · Sustained: 9,383 DPS**. Both the ordinary Poseidon's Wrath station and the dedicated trade-station version are represented here; they share the same documented combat figure.
 
 **Ordnance:** Each version carries 2× M-8, providing up to ~112,000 per coordinated two-missile burst on ~15 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | M-8 Destroyer Launcher | 2 | 4,000 m | Guided missile | — | — |
-| T1 PDX Laser | 1 | 2,500 m | Energy beam | 6,000 | 600 |
+| T1 PDX Laser | 1 | 2,500 m | Energy beam | 600 | 600 |
 | 30mm CIWS Turret | 1 | 1,200 m | Point-defense ammunition | 5,000 | 5,000 |
 | 203mm Gun Turret | 1 | 3,500 m | AP/HE shells | 4,000 | 3,333 |
 | Interior Turret | 1 | 800 m | Rifle ammunition | 300 | 300 |
