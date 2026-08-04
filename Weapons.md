@@ -2,15 +2,40 @@
 
 # Weapons
 
-This index covers every weapon family named in the fleet loadouts, using the name each weapon actually shows in the in-game G-menu — not internal mod or framework names. Every figure comes directly from the weapon's own data: name, range, fire rate, damage, and shield interaction. See "Reading this page" at the bottom for how these figures were built and what their limits are.
+This index covers every weapon family named in the fleet loadouts, using the name shown in the in-game G-menu rather than an internal mod name. The figures are calculated from each weapon's definitions and describe its raw output before the target's armor, block resistance, grid size, range falloff, or server settings are applied.
 
 Rows marked *(not currently used)* are weapons the underlying mods provide that no current-generation Cali-NPC ship mounts yet. They're documented here in full so a future ship build can pull their real stats without re-deriving them from scratch.
 
+## What the numbers mean in a fight
+
+The tables compare **raw weapon output**, not guaranteed integrity loss. Space Engineers and WeaponCore apply the target's properties after a shot's base damage is calculated:
+
+| What is hit | How damage is handled |
+|---|---|
+| Vanilla light or heavy armor | The round's armor scaling applies. Heavy armor has much more integrity, but is not a universal fixed-percentage damage reduction. Slopes, corners, panels, and other shapes can have different integrity and deformation even when they share an armor class. |
+| Ordinary functional block | Treated as non-armor unless a mod explicitly registers it as armor. The round's non-armor scaling applies; reactors, batteries, thrusters, conveyors, doors, cargo, production blocks, cockpits, and most weapons fall into this group. |
+| AQD armored thruster or armored conveyor | Registered as light armor, with no additional energy or kinetic resistance. |
+| AQD reinforced window | Registered as heavy armor, with no additional energy or kinetic resistance. |
+| AQD extended light/heavy armor shapes | Follow their matching light/heavy armor class, with no additional resistance. |
+| Buster block family | All six Buster subtypes count as heavy armor. The Armor Block, Window, and Passage also have a `0.5` general damage multiplier; the Conveyor, Camera, and Passage Crossing do not. |
+| MA laser armor panels | Count as heavy armor and have a `0.5` general damage multiplier. Their custom resistance divisors (`0.95` energy, `0.82` kinetic) actually increase received damage slightly rather than reducing it. |
+| Durasteel / Beskar | Durasteel counts as heavy armor with the same `0.95` energy/`0.82` kinetic divisors. Beskar counts as light armor with a `0.96` kinetic divisor. These values are divisors, so values below `1` increase damage. |
+| XB3 Beam or Pulse Battery | The weapon block itself has a `0.5` general damage multiplier and therefore takes half normal integrity damage. Other weapon blocks use their normal definition unless listed above as armored. |
+| Rotor, hinge, piston, wheel, connector, or landing gear | No special universal weapon-damage resistance was found. Each block uses its own integrity and deformation values. Mechanical heads and attached subgrids are separate structures, so breaking the joint can matter more than exhausting the whole assembly's combined integrity. |
+| Other vanilla or dependency block | No non-default general weapon-damage multiplier was found. Its own integrity, the ammo's armor/non-armor and grid-size scaling, and any blast or fragment contact determine the result. |
+
+Observed output can differ further for four reasons:
+
+- **Grid size:** most small-grid weapons suffer an additional penalty against large-grid targets unless their ammunition overrides it.
+- **Range:** railguns and the Discoball Laser AMS lose damage over distance. Most other weapons do not.
+- **Impact pattern:** explosive, fragmenting, and penetrating rounds only reach their full payload when the relevant blast, fragments, or follow-up hits connect.
+- **Deformation:** block `DeformationRatio` and ammo deformation settings control bending and collateral deformation, not a simple integrity-damage multiplier. They must not be multiplied into DPS.
+
 ## Shields in combat
 
-A shield doesn't fail only when its health bar hits zero — as it takes sustained damage, it develops a real, escalating chance to be bypassed outright regardless of what's firing. See [Defense Shields](Defense-Shields) for the full mechanic, including capacity, recharge, and heat.
+A shield doesn't fail only when its health bar hits zero — as it takes sustained damage, it develops an escalating chance to be bypassed. This normally applies regardless of what is firing; the Guardian drone's ammunition is an explicit anti-penetration exception. See [Defense Shields](Defense-Shields) for the full mechanic, including capacity, recharge, and heat.
 
-On top of that condition-based chance, every weapon also has its own fixed multiplier for damage dealt to shields specifically, independent of its listed DPS — see the "vs Shields" column in each table below. A few weapons go further still, with damage that bypasses a shield outright regardless of its condition; those are called out in their own row notes.
+On top of that condition-based chance, WeaponCore ammunition can have a fixed shield-damage multiplier independent of listed DPS; vanilla weapons do not use this WeaponCore field. See the "vs Shields" column below. A few rounds also bypass shields directly, as noted in their rows.
 
 ## Beams
 
@@ -48,8 +73,8 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 | In-game weapon | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition | Practical counterplay |
 |---|---:|---:|---:|---:|---|---|
 | 100mm Gun Turret | 2,500 m | ~150 | ~150 | 4x | Shells plus short-range flak; flak's own contribution is not included in this figure | Maneuver against shells and expect flak near the ship. |
-| 203mm Gun Turret / 203mm Single Gun Turret *(not currently used)* / BD203mm Howitzer Turret *(not currently used)*‡ | 3,500 m (AP/HE ammo travels to 8,000 m) | 4,000 (AP) | ~3,333 | 1.5x (AP) / 4x (HE/flak) | AP shell (headline); HE flak-fuze and impact-fuze rounds also selectable | Spread critical systems against explosive splash; maneuver against AP fire. |
-| 203mm Howitzer (fixed) *(not currently used)* | 20,000 m (HE charge) / 3,500 m (flak charge) | Unresolved | TBD | 4x (HE) / 3x (flak) | Each charge level is a near-harmless 1-damage carrier shell that spawns a 10-damage sub-munition, which itself fragments into up to 50 more submunitions on top of that — real output depends on how much of that chain connects, not a stable per-shot figure; fixed mount, unguided | Its HE charge reaches further than almost anything else in the fleet — deny line of sight rather than trying to outrange it. |
+| 203mm Gun Turret / 203mm Single Gun Turret *(not currently used)* | 3,500 m (AP/HE ammo travels to 8,000 m) | 4,000 (AP) | ~3,333 | 1.5x (AP) / 4x (HE/flak) | AP shell (headline); HE flak-fuze and impact-fuze rounds also selectable | Spread critical systems against explosive splash; maneuver against AP fire. |
+| 203mm Howitzer (fixed) / BD203mm Howitzer Turret *(both not currently used)* | Fixed: ammo travels up to 20,000 m (HE) / 3,500 m (flak); turret AI targets to 5,000 m | Unresolved | TBD | 4x (HE) / 3x (flak) | Variable-charge, unguided carrier shells spawn staged submunitions and up to 50 fragments; actual damage depends on how much of the chain connects | Deny line of sight. The fixed mount can lob HE far beyond normal weapon range; the turret itself only acquires targets within 5 km. |
 | 300mm Gun Turret | 4,000 m | 17,000 | 17,000 | 1.5x (AP) / 6x (HE) | AP shell | Avoid steady straight-line approaches. |
 | 400mm Gun Turret | 5,000 m | 55,000 | 55,000 | baseline–6x (round-dependent) | AP shell | Use mobility and cover; prioritize the turret on capital hulls. |
 | 500mm Gun Turret (main gun + 2 point-defense gatlings) | 5,000 m main gun; 1,200 m gatlings | 166,000 | 8,857 | 1.5x–10x (round-dependent)¹ | AP shell | Never approach a boss on a constant vector. |
@@ -71,7 +96,6 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 
 ¹ The 500mm Gun Turret's rare nuclear-tipped Casaba round itself doesn't bypass shields on impact, but the moment it lands it triggers a chain of sub-munitions that do — including a real EMP field in the chain's final stage. Its standard AP and HE fire has no such effect.
 ² Paladin Cannon also carries a small, ~2% chance per hit to bypass a shield outright on top of everything above.
-‡ 203mm Gun Turret, 203mm Single Gun Turret, and BD203mm Howitzer Turret are three separate turret models (SubtypeIds C200mmTurret / C203mmSingleTurret / H203mmSingleTurret) that all fire the exact same ammo. The Howitzer's own variable-charge behavior (matching the separate 203mm Howitzer row below) never actually runs — a binding issue in the source mod points its block at the Single Gun Turret's weapon definition instead of its own. Sustained DPS is approximate: this weapon's reload cycle runs through a placeholder ammo type with no stated magazine size, so the exact reload-gate timing can't be derived from the source.
 
 ## Railguns, Coilguns & MACs
 
@@ -81,9 +105,9 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 | Mark 40 Spitfire *(not currently used)* | 4,500 m (ammo travels to 8,500 m) | 7,500 | 6,000 | 1.5x (AP) | AP/HE/Guided-selectable coilgun ammunition; 6-round magazine then a 1.5 s reload; HE and Guided rounds trade direct damage for blast/fragment payload | Avoid predictable vectors; use cover where available. |
 | M66 Sentry *(not currently used)* | 3,500 m (ammo travels to 6,000 m) | 3,000 | 643 | baseline | AP coilgun ammunition, 6-round bursts with a 3.7 s reload pause; also carries a semi-smart anti-fighter/missile flak round | Exploit its reload window; dumb AP fire is dodgeable and PD-interceptable. |
 | 11A2R1 Deckgun | 4,000 m | 2,100 | 2,100 | 1.5x–2.5x (round-dependent) | Coilgun ammunition | Use the same anti-railgun movement: no constant vector. |
-| Mark II MAC | Map-wide (sync-distance cap) | 42,750 | 42,750 | 4x–5x³ | 42,750-damage fixed MAC round | Force the hull to turn and spoil its bow-on solution. |
+| Mark II MAC | Map-wide (sync-distance cap) | 42,750 | ~2,036 | 4x–5x³ | 42,750-damage fixed MAC round; its one-round magazine produces a ~20 s reload after each shot | Force the hull to turn and spoil its bow-on solution. |
 | Mark IV MAC *(not currently used)* | Map-wide (sync-distance cap) | 42,750 | ~2,036 | 4x–5x³ | 42,750-damage fixed MAC round (Low Power); High Power selectable trades a slow charge for a ~256,700-effective fragment strike | Force the hull to turn and spoil its bow-on solution. |
-| Mark IX MAC | Map-wide (sync-distance cap) | 57,000 | ~2,330⁵ | 4x–5x³ | Fixed MAC ammunition; fires 3 rounds per magazine before a ~60 s reload, not a single shot — a small-grid duplicate block (MXA_M2MAC_S in the source mod) shares these exact stats | Move laterally and attack the firing axis; damage forward aim or thrust. |
+| Mark IX MAC | Map-wide (sync-distance cap) | 57,000 | ~934⁵ | 4x–5x³ | Fixed MAC ammunition; one shot followed by a ~60 s WeaponCore reload — the physical magazine contains three rounds, but it does not create a three-shot burst | Move laterally and attack the firing axis; damage forward aim or thrust. |
 | Series 8 MAC *(not currently used)* | Map-wide (sync-distance cap) | 400,000 | ~6,557 | 3x–4x⁴ | 400,000-damage fixed MAC round (Low Power) — the hardest-hitting weapon in the mod; High Power trades an even slower 61 s charge for a ~2,887,300-effective fragment strike | Force the hull to turn and spoil its bow-on solution; its charge cycle is long enough to punish any hesitation. |
 | Railgun250mm (fixed) | 10,000 m | 16,250 | 1,806 | 1.5x | 250 mm, 32,500-damage slug | Use lateral motion and distributed systems. |
 | 250mm Railgun Turret (4-hardpoint: 3 barrels + designator) | 5,000 m | 92,083 | 50,556 | 1.5x | 250 mm, 32,500-damage slug per barrel | Use lateral motion and distributed systems; this is the heaviest railgun mount in the fleet. |
@@ -98,7 +122,7 @@ On top of that condition-based chance, every weapon also has its own fixed multi
 
 ⁴ The Series 8 MAC breaks from the rest of the MAC family: its Low Power fire deals a flat 3x to shields directly, and its High Power fragment carries 4x — same mechanic as note 3, one multiplier tier lower.
 
-⁵ Mark IX MAC's magazine holds 3 rounds (its ammo container is named "1000mm MAC Round x 3") — Mark II and Mark IV MAC's magazines are single-round, so this doesn't apply to them. The Sustained figure is approximate; treat the Nominal figure (57,000) as the reliable one.
+⁵ Mark IX MAC's physical magazine holds three rounds, but its WeaponCore definition sets `ShotsInBurst=1` and reloads for about 60 seconds after each shot. Its sustained figure is therefore approximately 57,000 damage per 61-second fire/reload cycle.
 
 ## Guided missiles & torpedoes
 
@@ -123,7 +147,7 @@ These launchers are rated by payload and real launch cycle, not by continuous-fi
 
 | In-game weapon | Maximum range | DPS each | vs Shields | Damage / ammunition | Practical counterplay |
 |---|---:|---:|---:|---|---|
-| EMP Turret | 750 m | ~0 | n/a | Short-range ion discharge beam; despite the name, the weapon's own data has EWAR disabled — no shield/power disruption effect exists. (Genuine EMP fields do exist elsewhere in the fleet — see Shiva Missile Pod above and the 500mm Gun Turret's Casaba round — this weapon just isn't one of them.) | Stay outside its very short range. |
+| EMP Turret | 750 m | negligible | 50x | Short-range ion beam. Its EWAR effect is disabled, so it does not disrupt shields or power as an EMP; it still deals a tiny amount of ordinary ion damage with a 50x shield multiplier. Genuine EMP fields exist on the Shiva missile and the 500mm Casaba chain. | Stay outside its very short range. |
 | Armed warhead | Contact / proximity | Not rated | n/a | Area explosion | Do not linger beside crippled warhead-carrying hulls. |
 | "-Classified- Point Defense" (EXOD Point Defense) *(not currently used; likely non-functional)* | n/a | Not rated | n/a | The block exists in its source mod but has no matching WeaponCore definition bound to it — every other weapon in that mod has one, this one doesn't. Likely inert/WIP. | Don't mount it expecting it to fire; verify in-game before relying on it. |
 
@@ -137,11 +161,11 @@ These launchers are rated by payload and real launch cycle, not by continuous-fi
 
 ## Reading this page
 
-Weapon names are the ones shown in the in-game G-menu, not the mod's internal names. Ranges and damage are maximum definition values, checked directly against each weapon's own data. Mount arcs, target motion, projectile travel, and ammunition can reduce practical output.
+Weapon names are the ones shown in the in-game G-menu. Range, fire rate, and raw damage come from the weapon, ammo, and WeaponCore definitions. Mount arcs, aim, movement, falloff, target armor, block resistance, grid size, and incomplete fragment or blast contact can all reduce observed output.
 
 **Nominal DPS** is a continuous-fire weapon's raw damage rate while actively firing; **Sustained DPS** is what it actually keeps dishing out over a real fight once heat or burst-and-reload throttling is accounted for. Where only one figure is shown, the weapon has no such throttle. Multi-barrel mounts have every firing point added together. Guided ordnance instead lists its real terminal payload and launch cycle, while drone bays describe deployment cadence and the deployed craft separately. See [WeaponCore](WeaponCore) for the mechanics behind range, DPS throttling, and how a weapon's real primary ammo is told apart from its impact effects, and [Ammo](Ammo) for what the ammunition types themselves mean.
 
-A handful of weapons are marked **Unresolved** or **TBD** rather than guessed at — their damage can't be reliably determined, usually because the weapon's own data is incomplete or it comes from a third-party source that isn't fully documented. A few vanilla and other-mod weapons use estimated figures where the underlying data isn't accessible; those are labeled **estimated**.
+A handful of weapons are marked **Unresolved** or **TBD** rather than guessed at because their source data does not support a reliable calculation. Vanilla Gatling, Interior Turret, and Rocket Launcher figures are estimates; the unresolved vanilla Autocannon is left as TBD.
 
 **A note on range.** The railgun family in particular — Railgun250mm/150mm/75mm and their turreted versions — actually loses damage the further its shot has to travel, dropping to about half by the time it reaches its listed maximum range. Discoball Laser AMS falls off even sooner, down to less than a third of its close-range damage at long range. The heavy gun turrets (300/400/500mm) and Heavy Bolter don't have this problem — their damage holds steady across their whole range. So a ship built around heavy railguns hits hardest up close; don't expect the same punch from it at the far edge of its range.
 
