@@ -29,4 +29,4 @@ Every round is fundamentally either kinetic or energy in nature, which matters m
 
 ## Grid size
 
-By default, a small-grid weapon hitting a large-grid target takes an additional penalty beyond its listed damage unless its ammunition explicitly compensates for the size difference — small ships genuinely punch below their raw numbers against capital hulls, on top of anything else working against them.
+By default, a small-grid weapon hitting a large-grid target takes an additional penalty beyond its listed damage unless its ammunition explicitly compensates for the size difference — small ships genuinely punch below their raw numbers against capital hulls, on top of anything else working against them. A few weapons (Heavy Bolter, Paladin Cannon, Nova Strike) switch grid-size and armor scaling off entirely, dealing their full listed damage regardless of target size or armor class — see [WeaponCore](WeaponCore).

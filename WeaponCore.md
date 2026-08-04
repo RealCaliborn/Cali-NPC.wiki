@@ -37,7 +37,13 @@ One consequence worth flagging directly: a round can carry a shield multiplier o
 
 ## Damage scaling
 
-Beyond raw damage, every weapon's ammunition carries its own multipliers for how effective it is against different kinds of targets — grid size, armor type, and shields specifically all scale independently of a weapon's base damage number. The shield-specific piece of this is significant enough to have its own page: see [Defense Shields](Defense-Shields) for how shields work, and the "vs Shields" column on the [Weapons](Weapons) page for what each weapon actually does to one.
+Beyond raw damage, several independent multipliers decide how much integrity a shot actually removes from the block it lands on:
+
+- **Grid size and armor type.** Most ammunition scales its damage by the target's grid size (small-grid weapons usually hit large-grid targets for less) and by armor class (light armor, heavy armor, or non-armor). A few weapons opt out entirely — Heavy Bolter, Paladin Cannon, and Nova Strike deal their base damage to every block class and grid size alike, so the usual armor-class and small-grid rules don't apply to them.
+- **Weapon-block hardening.** WeaponCore makes weapon blocks themselves far tougher than ordinary blocks: it overrides each mounted weapon's own damage multiplier at the start of a session, so most weapon blocks take only a fraction of normal damage (commonly a quarter — four times as durable). This is why grinding down a turret takes longer than its size suggests, and it overrides whatever the block's own definition claimed. The per-weapon values and the exceptions — the Ion Cannon takes full damage; the ordnance launchers are only lightly hardened — are laid out in the block-defense table on the [Weapons](Weapons) page.
+- **Shields.** Damage to a shield is scaled separately again, by a per-round shield multiplier. This is significant enough to have its own page: see [Defense Shields](Defense-Shields) for how shields work, and the "vs Shields" column on the [Weapons](Weapons) page for what each weapon does to one.
+
+These multipliers stack, so a shot's real effect depends on what it hits as much as on its listed damage.
 
 ## Range falloff
 
