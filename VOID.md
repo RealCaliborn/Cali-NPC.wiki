@@ -16,7 +16,7 @@ VOID is hostile by default. Its encounters are combat problems rather than a tra
 | [ThunderKraken / Kraken](VOID-Fleet#kraken-and-thunderkraken) | A | Armed-warhead brawler / long-range variant |
 | [Chordata](VOID-Fleet#chordata) | A | Heavy long-range hunter |
 | [Lamprey](VOID-Fleet#lamprey) | A | MAC standoff ship |
-| [Stingray](VOID-Fleet#stingray) | A | Heavy gunship |
+| [Stingray](VOID-Fleet#stingray) | B | Heavy gunship |
 | [Lamprey B](VOID-Fleet#lamprey-b) | B | Torpedo/MAC standoff ship |
 | [StingBro](VOID-Fleet#stingbro) | B | Beam-saturation rack |
 | [Urchin S](VOID-Fleet#urchin-s) | C | Railgun/ion skirmisher |

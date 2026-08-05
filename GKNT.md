@@ -18,6 +18,6 @@ At the top of the reputation ladder (**+1500**), grateful Golden Knights can sen
 |---|---:|---|
 | [Saber Heavy Fighter](GKNT-Fleet#saber-heavy-fighter) | D | Close fighter / responder |
 | [Swallow Light Fighter](GKNT-Fleet#swallow-light-fighter) | D | Light fighter / helper |
-| [The Sword of Justice - made by madeliefjejsaw](GKNT-Fleet#the-sword-of-justice) | B (rare boss) | Capital flagship |
+| [The Sword of Justice](GKNT-Fleet#the-sword-of-justice) | C (rare boss) | Capital flagship |
 
 See the [GKNT Fleet](GKNT-Fleet) for complete loadouts and encounter notes.

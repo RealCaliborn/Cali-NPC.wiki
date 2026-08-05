@@ -78,6 +78,6 @@ Beyond ordinary block salvage, a large share of this mod's ships are built from 
 
 ## Risk and ownership
 
-Salvage is not reputation-neutral. Damaging or grinding neutral ECHO property reduces ECHO standing and can also harm Golden Knight relations; Poseidon's Wrath's relationship likewise responds to player conduct. A disabled grid may still have live turrets, armed warheads, nuclear torpedoes, drones, or arriving reinforcements. Kraken contains **8 armed warheads**; Hoplon, Lamprey B, Kraken, and MRC07 carry Shiva nuclear weapons. Boss cores can explode on death.
+Salvage is not reputation-neutral. Damaging or grinding neutral ECHO property reduces ECHO standing and can also harm Golden Knight relations; Poseidon's Wrath's relationship likewise responds to player conduct. A disabled grid may still have live turrets, armed warheads, nuclear torpedoes, drones, or arriving reinforcements. Kraken contains **8 armed warheads**; Leviathan, MRC07, Kraken, ThunderKraken, Trident, Chordata, Lamprey, Lamprey B, and Hoplon carry Shiva nuclear weapons. Boss cores can explode on death.
 
 NPC weapons replenish while the encounter is active. That is a combat rule, not a loot guarantee. Plan salvage around blocks and legitimate container rewards rather than assuming a particular ammunition quantity.

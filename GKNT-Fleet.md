@@ -46,14 +46,14 @@ The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in
 
 **Specs:** Large-grid ship, 2,194 blocks, single Remote Control; shield fitted at spawn (no built-in shields). Carries a jump drive, the only Golden Knights ship that does.
 
-**Role / tier:** capital flagship, **C tier** by measured firepower (**59,812 known DPS, several mounts still unverified**), but treated by the encounter itself as boss-tier — it has its own encounter-spacing rule, separate from the shared one Poseidon's Wrath's Trident and Void Walkers' Kraken/Leviathan use. That means a second Sword of Justice won't spawn nearby, but it doesn't coordinate with the other factions' bosses at all — a Trident or Kraken encounter can still turn up independently, at the same time. Its autopilot is modeled on Poseidon's Wrath's standoff-capital pattern, so expect it to hold range and lean on railguns and guided weapons rather than closing to brawl; exact engagement distances are unverified. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
+**Role / tier:** capital flagship, **C tier** by measured firepower (**96,480 known DPS, several mounts still unverified**), but treated by the encounter itself as boss-tier — it has its own encounter-spacing rule, separate from the shared one Poseidon's Wrath's Trident and Void Walkers' Kraken/Leviathan use. That means a second Sword of Justice won't spawn nearby, but it doesn't coordinate with the other factions' bosses at all — a Trident or Kraken encounter can still turn up independently, at the same time. Its autopilot is modeled on Poseidon's Wrath's standoff-capital pattern, so expect it to hold range and lean on railguns and guided weapons rather than closing to brawl; exact engagement distances are unverified. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
 
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|
 | T1 PDX Laser | 16 | 2,500 m | Energy beam | 9,600 |
 | Discoball Laser AMS | 4 | 1,500 m | Energy beam | 1,680 |
-| 150mm Railgun Turret | 4 | 4,000 m | Railgun turret | 24,000 |
-| Nova Strike Turret (3-barrel) | 4 | 4,500 m, will not engage inside 500 m | Plasma | 18,332 |
+| 150mm Railgun Turret | 4 | 4,000 m | Railgun ammunition | 24,000 |
+| Nova Strike Turret (3-barrel) | 4 | 4,500 m, will not engage inside 500 m | Plasma | 55,000 |
 | 75mm Railgun Turret | 2 | 3,000 m | Railgun | 6,200 |
 | T1 Gimbal Laser Armored | 8 | Unverified | Energy beam (unverified variant) | Unverified |
 | Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | Unverified |

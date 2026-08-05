@@ -33,7 +33,7 @@ Many weapons don't fire a single fixed round — they draw from a pool of severa
 
 The framework's own data marks every ammo type as one or the other, which is what makes it possible to tell a weapon's real primary loadout apart from its impact effects rather than guessing from naming alone — though a round also has to avoid being reached only as another round's fragment for it to actually count as independently fireable, so this is a combination of two flags rather than a single switch. Where a weapon's real, independently-fireable rounds differ meaningfully from each other (in range, damage, or shield behavior), the [Weapons](Weapons) page notes that explicitly rather than collapsing them into one misleading average.
 
-One consequence worth flagging directly: a round can carry a shield multiplier or bypass value on its own definition while contributing almost none of a weapon's actual damage, if the real damage is delivered by a secondary payload it triggers rather than by the round itself. The Mark II and Mark IX MAC's "High Power" mode and the 500mm Gun Turret's Casaba round both work this way — see their notes on the [Weapons](Weapons) page.
+One consequence worth flagging directly: a round can carry a shield multiplier or bypass value on its own definition while contributing almost none of a weapon's actual damage, if the real damage is delivered by a secondary payload it triggers rather than by the round itself. The Mark IV and Series 8 MAC's "High Power" mode and the 500mm Gun Turret's Casaba round both work this way — see their notes on the [Weapons](Weapons) page.
 
 ## Damage scaling
 

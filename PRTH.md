@@ -12,14 +12,14 @@ Poseidon's Wrath begins hostile, but players can repair that relationship by def
 
 | Hull | Tier | Role |
 |---|---:|---|
-| [Trident](PRTH-Fleet#trident) | A | Heavy command combatant |
-| [Hoplon](PRTH-Fleet#hoplon) | B | Long-range torpedo ship |
+| [Trident](PRTH-Fleet#trident) | B | Heavy command combatant |
+| [Hoplon](PRTH-Fleet#hoplon) | D | Long-range torpedo ship |
 | [Thunderbolt](PRTH-Fleet#thunderbolt) | B | Bolter gunship |
 | [Speartip](PRTH-Fleet#speartip) | B | Brawling escort |
-| [Cargo Hauler](PRTH-Fleet#cargo-hauler) | B | Heavily armed cargo ship |
+| [Cargo Hauler](PRTH-Fleet#cargo-hauler) | C | Heavily armed cargo ship |
 | [Bulk Freighter](PRTH-Fleet#bulk-freighter) | C | Railgun freighter |
 | [Speartip-FG](PRTH-Fleet#speartip-fg) | C | Ballistic/railgun escort |
-| [The Crown](PRTH-Fleet#the-crown) | C | Armed trade station |
+| [The Crown](PRTH-Fleet#the-crown) | D | Armed trade station |
 | [Nymph](PRTH-Fleet#nymph) | D | Long-range fighter |
 | [Zenith Trade Hub](PRTH-Fleet#zenith-trade-hub) | D | Trade station |
 

@@ -18,7 +18,7 @@ Every BASS hull also carries a jetpack-suppression field: get close enough and y
 
 | Hull | Tier | Role |
 |---|---:|---|
-| [Sentinel-M](BASS-Fleet#sentinel-m) | B | Long-range missile sentinel |
-| [Sentinel-G](BASS-Fleet#sentinel-g) | C | Close beam/ion sentinel |
+| [Sentinel-M](BASS-Fleet#sentinel-m) | D | Long-range missile sentinel |
+| [Sentinel-G](BASS-Fleet#sentinel-g) | D | Close beam/ion sentinel |
 
 See the [BASS Fleet](BASS-Fleet) for complete loadouts and encounter notes.

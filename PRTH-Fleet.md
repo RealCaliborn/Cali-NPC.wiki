@@ -10,7 +10,7 @@ Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are c
 
 **Specs:** Large-grid ship, ~6,600 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy command combatant, **B tier**, **Nominal: 328,272 · Sustained: 178,640 DPS**. It holds roughly **2,000–2,250 m** once engaged, backed by torpedoes, laser beams, and MAC fire. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit. It coordinates a formation that can include Hoplons, Thunderbolts, Speartips, and Nymph fighters.
+**Role / tier:** heavy command combatant, **B tier**, **Nominal: 386,112 · Sustained: 197,840 DPS**. It holds roughly **2,000–2,250 m** once engaged, backed by torpedoes, laser beams, and MAC fire. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit. It coordinates a formation that can include Hoplons, Thunderbolts, Speartips, and Nymph fighters.
 
 **Ordnance:** 4× Derecho deliver ~16,000 per missile and about ~192,000/s combined while their unknown-size magazines hold, then ~8.67 s reload; 22× M-1 provide up to ~22,000,000 per coordinated launch, ~30 s cycles; 12× Shiva add up to ~9,900,000, ~120 s cycles; 1× Guardian deploys a drone about every ~6.67 s (720-damage grouped-burst beam; ~10,000/10 m self-destruct).
 
@@ -24,7 +24,7 @@ Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are c
 | T2 Gimbal Laser Armored | 8 | 2,500 m | Energy beam | 19,200 | 19,200 |
 | Paladin Cannon | 5 | 3,000 m | Heavy cannon ammunition | — | 13,940 |
 | MA Derecho Missile Storm | 4 | 4,500 m | Guided missile | — | — |
-| Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 19,232 |
+| Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | 57,840 | 38,432 |
 | PDX Laser T2 | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
 | T3 Fixed Laser | 4 | 2,500 m | Fixed energy beam | 28,800 | 19,200 |
 | Mark IX MAC | 2 | Map-wide (sync-distance cap) | MAC ammunition | 114,000 | 1,868 |

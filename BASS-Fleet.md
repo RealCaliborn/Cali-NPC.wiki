@@ -31,14 +31,14 @@ The mixed battery gives broad coverage rather than a safe rear quarter. Salvage 
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** close-range sentinel, **D tier**, **Nominal: 9,608 · Sustained: 9,608 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, the same close-brawler range used by Sentinel-M.
+**Role / tier:** close-range sentinel, **D tier**, **Nominal: 24,068 · Sustained: 14,408 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, the same close-brawler range used by Sentinel-M.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | PDT Point Defense Turret | 8 | 1,000 m, minimum 50 m | Energy beam | 2,400 | 2,400 |
 | EMP Turret | 4 | 750 m | Ion beam; negligible damage | 0 | 0 |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
-| Gladius Heavy Laser | 1 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 4,808 |
+| Gladius Heavy Laser | 1 | Laser 2,500 m; ion 750 m | Dual energy beams | 14,460 | 9,608 |
 
 The EMP Turret mounts are short-range discharge weapons with negligible damage. Strip intact beam, ion, power, and thrust components after the fight.
 

@@ -6,7 +6,7 @@
 - [ECHO — The Enclave](ECHO)
 - [GIRR — Gerry's Regiment](GIRR)
 - [GKNT — Golden Knights](GKNT)
-- [BASS — Blackmoon ASS](BASS)
+- [BASS — Blackmoon Allied Security Services](BASS)
 
 **Fleets**
 - [VOID Fleet](VOID-Fleet)

@@ -43,13 +43,13 @@ On top of that condition-based chance, WeaponCore ammunition can have a fixed sh
 
 | In-game weapon | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition | Practical counterplay |
 |---|---:|---:|---:|---:|---|---|
-| T1 PDX Laser / PDX Laser T2 / PDT Point Defense Turret family | 2,500 m (PDT: 1,000 m, minimum 50 m) | 6,000 | 600–1,000 (PDT: 300) | 10x | Hitscan laser beam; energy-fed | Use armor, angle, cover, and range; point defense cannot intercept a beam. |
-| Discoball Laser AMS | 1,500 m | 14,400 | 187 | baseline | Continuous energy beam | Break line of sight or stay outside its short envelope. |
-| T1 Gimbal Laser / T1 Gimbal Laser Armored | 2,500 m | 6,000 | 600 | 10x | Continuous energy beam | Use armor, angle, cover, and range. |
-| Guardian T4 Beam (5-barrel) | 2,500 m | 24,000 | 24,000 | 10x | Continuous energy beam | Use armor, angle, cover, and range; this is the heaviest beam mount in the fleet. |
-| Tetra Interior Defense Laser | 1,000 m | 14,400 | 50 | 10x | Energy beam | Stay outside its close defensive arc. |
+| T1 PDX Laser / T1 Gimbal Laser (+ Armored variant) | 2,500 m | 600 | 600 | 10x | Hitscan laser beam; energy-fed; point defense cannot intercept a beam | Use armor, angle, cover, and range. |
+| PDX Laser T2 / T2 Fixed Laser / T2 Gimbal Laser (+ Armored variant) | 2,500 m | 2,400 | 2,400 | 10x | Continuous energy beam | Deny a stable forward pass. |
+| PDT Point Defense Turret | 1,000 m (minimum 50 m) | 300 | 300 | 10x | Hitscan laser beam; short-range point defense | Stay outside its close defensive arc. |
 | T3 Fixed Laser | 2,500 m | 7,200 | 4,800 | 10x | Fixed energy beam | Move off the nose and damage attitude control. |
-| T2 Fixed Laser / T2 Gimbal Laser / T2 Gimbal Laser Armored | 2,500 m | 6,000 | 1,000 | 10x | Fixed energy beam | Deny a stable forward pass. |
+| Guardian T4 Beam (5-barrel) | 2,500 m | 72,000 | 24,000 | 10x | Continuous energy beam; the heaviest beam mount in the fleet | Use armor, angle, cover, and range. |
+| Discoball Laser AMS | 1,500 m | 420 | 187 | baseline | Continuous energy beam | Break line of sight or stay outside its short envelope. |
+| Tetra Interior Defense Laser | 1,000 m | 50 | 50 | 10x | Energy beam | Stay outside its close defensive arc. |
 | Ion Cannon | 2,500 m | 2,400 | 2,400 | 8x | Ion beam | Use cover and do not linger in merchant defensive arcs. |
 | Gladius Heavy Laser | Laser 2,500 m; ion 750 m | 14,460 | 9,608 | 10x (laser) / 50x (ion) | Twin-muzzle laser beam (2 concurrent barrels) plus a single ion beam; burst-cycle combined figure | Use armor, cover, angle, and range. |
 | EX1 - Beam Cannon *(not currently used)* | 3,000 m | 7,200 | 3,600 | baseline | Continuous energy beam; 4 s firing window per 4 s reload (50% duty cycle) | Cannot track anything faster than ~70 m/s relative — trivially outrun or juke. |
@@ -80,7 +80,7 @@ On top of that condition-based chance, WeaponCore ammunition can have a fixed sh
 | 300mm Gun Turret | 4,000 m | 17,000 | 17,000 | 1.5x (AP) / 6x (HE) | AP shell | Avoid steady straight-line approaches. |
 | 400mm Gun Turret | 5,000 m | 55,000 | 55,000 | baseline–6x (round-dependent) | AP shell | Use mobility and cover; prioritize the turret on capital hulls. |
 | 500mm Gun Turret (main gun + 2 point-defense gatlings) | 5,000 m main gun; 1,200 m gatlings | 166,000 | 8,857 | 1.5x–10x (round-dependent)¹ | AP shell | Never approach a boss on a constant vector. |
-| Slinger AC 150mm | 2,500 m | 40,000 | 40,000 | baseline | Autocannon ammunition | Do not trade sustained broadsides inside its range. |
+| Slinger AC 150mm | 2,500 m | 2,000 | 2,000 | baseline | Autocannon ammunition | Do not trade sustained broadsides inside its range. |
 | Tiger AC 150mm / Crouching Tiger AC 150mm | 2,500 m | — | 1,341 | baseline | Unguided 150 mm shells; four-round bursts with cooling/reload pauses — the burst-cycle figure is the real sustained rate | Dodge the unguided fire or stay outside its range. |
 | Tiger AC 30mm *(not currently used)* | 1,500 m (ammo travels to 2,000 m) | 16,000 | 561 | 1.5x | Unguided 30 mm shells; four-round bursts with cooling/reload pauses — the burst-cycle figure is the real sustained rate | Dodge the unguided fire or stay outside its range. |
 | MA Blister Turret family | 1,250 m | 9,600 | 3,200 | 1.5x | Unguided 30 mm shells | Dodge or outrange the short autocannon envelope. |

@@ -10,7 +10,7 @@ VOID grids replenish weapons during active encounters. Numeric totals are contin
 
 **Specs:** Large-grid ship, ~10,750 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** capital boss, **S tier**, **Nominal: 2,267,542 · Sustained: 699,796 DPS**. Its battery reaches across the encounter: torpedoes open at **10,000 m**, its 500mm Gun Turret out to **5,000 m**, while MACs and dense laser defense keep pressure on the approach — but the ship itself presses in close, closing to about **900 m** and breaking off beyond **1,000 m** so its short-range batteries add to that long-range fire rather than sitting idle. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit, and if its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — a rare but real hard-counter to shield tanking. Two independent carrier bays each relaunch a paired Stingray/Chordata wing (up to four wing launches per bay, activating near 3 km), and an armor breach triggers a one-time call for one Mahi and two Lamprey B. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
+**Role / tier:** capital boss, **S tier**, **Nominal: 2,729,302 · Sustained: 1,006,996 DPS**. Its battery reaches across the encounter: torpedoes open at **10,000 m**, its 500mm Gun Turret out to **5,000 m**, while MACs and dense laser defense keep pressure on the approach — but the ship itself presses in close, closing to about **900 m** and breaking off beyond **1,000 m** so its short-range batteries add to that long-range fire rather than sitting idle. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit, and if its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — a rare but real hard-counter to shield tanking. Two independent carrier bays each relaunch a paired Stingray/Chordata wing (up to four wing launches per bay, activating near 3 km), and an armor breach triggers a one-time call for one Mahi and two Lamprey B. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
 
 **Ordnance:** 46× M-1: up to ~46,000,000 per coordinated launch, ~30 s cycles; 8× M42: up to ~256,000 explosive or ~832,000 kinetic per coordinated salvo, then ~20 s reload; 20× Shiva: up to ~16,500,000, ~120 s cycles; 1× Guardian deploys a drone about every ~6.67 s (720-damage grouped-burst beam; ~10,000/10 m self-destruct).
 
@@ -19,10 +19,10 @@ VOID grids replenish weapons during active encounters. Numeric totals are contin
 | M-1 Torpedo | 46 | 10,000 m | Guided torpedo | — | — |
 | Discoball Laser AMS | 44 | 1,500 m | Energy beam | 18,480 | 8,228 |
 | Shiva Missile Pod | 20 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
-| Gladius Heavy Laser | 16 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 76,928 |
+| Gladius Heavy Laser | 16 | Laser 2,500 m; ion 750 m | Dual energy beams | 231,360 | 153,728 |
 | T1 PDX Laser | 16 | 2,500 m | Energy beam | 9,600 | 9,600 |
 | Interior Turret | 12 | 800 m | Rifle ammunition | 3,600 | 3,600 |
-| The Spicy Meatball Turret | 12 | 1,250 m | 30 mm shells | 115,200 | 115,200 |
+| The Spicy Meatball Turret | 12 | 1,250 m | 30 mm shells | 345,600 | 345,600 |
 | M42 Archer Missile Pod | 8 | 10,000 m | Guided explosive missiles | — | — |
 | Mark IX MAC | 8 | Map-wide (sync-distance cap) | MAC ammunition | 456,000 | 7,472 |
 | 500mm Gun Turret | 6 | 5,000 m main gun; 1,200 m gatlings | AP shells | 996,000 | 53,142 |
@@ -43,7 +43,7 @@ Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lase
 
 **Specs:** Large-grid ship, ~11,600 blocks; shield fitted at spawn (no built-in shields); 8 armed warheads.
 
-**Role / tier:** heavy boss combatant, **A tier**, **Nominal: 1,405,194 · Sustained: 699,500 DPS**. Both encounter names use the same Kraken hull and the same **2,000–2,250 m** engagement band. Kraken brawls at that range; ThunderKraken holds the same distance but keeps its bow toward the target for sustained MAC fire rather than turning broadside. Both run carrier bays and a post-armor-breach heavy call: the Kraken relaunches Stingbaby fighters and calls a Lamprey B; ThunderKraken runs two independent StingBro bays (activating near 3 km, up to six launches per bay) and calls two Lamprey B. The hull contains **8 armed warheads**. Keep distance from a crippled or dying Kraken.
+**Role / tier:** heavy boss combatant, **A tier**, **Nominal: 1,578,714 · Sustained: 594,244 DPS**. Both encounter names use the same Kraken hull and the same **2,000–2,250 m** engagement band. Kraken brawls at that range; ThunderKraken holds the same distance but keeps its bow toward the target for sustained MAC fire rather than turning broadside. Both run carrier bays and a post-armor-breach heavy call: the Kraken relaunches Stingbaby fighters and calls a Lamprey B; ThunderKraken runs two independent StingBro bays (activating near 3 km, up to six launches per bay) and calls two Lamprey B. The hull contains **8 armed warheads**. Keep distance from a crippled or dying Kraken.
 
 **Ordnance:** Each hull carries 20× M-1 (up to ~20,000,000 per coordinated launch, ~30 s cycles), 12× M42 (up to ~384,000 explosive or ~1,248,000 kinetic per coordinated salvo, then ~20 s reload), and 4× Shiva (up to ~3,300,000, ~120 s cycles).
 
@@ -55,12 +55,12 @@ Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lase
 | T2 Gimbal Laser Armored | 16 | 2,500 m | Energy beam | 38,400 | 38,400 |
 | 100mm Gun Turret | 12 | 2,500 m | HE shells plus short-range flak | ~1,800 | ~1,800 |
 | 203mm Gun Turret | 12 | 3,500 m | AP/HE shells | 48,000 | 39,996 |
-| Gladius Heavy Laser | 12 | Laser 2,500 m; ion 750 m | Dual energy beams | — | 57,696 |
+| Gladius Heavy Laser | 12 | Laser 2,500 m; ion 750 m | Dual energy beams | 173,520 | 115,296 |
 | M42 Archer Missile Pod | 12 | 10,000 m | Guided explosive missiles | — | — |
 | Mark IX MAC | 8 | Map-wide (sync-distance cap) | MAC ammunition | 456,000 | 7,472 |
 | 250mm Railgun Turret | 6 | 5,000 m | 250 mm, 32,500-damage slugs | 552,498 | 303,336 |
 | PDX Laser T2 | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
-| Mark II MAC | 4 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 171,000 | 171,000 |
+| Mark II MAC | 4 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 171,000 | 8,144 |
 | Guardian T4 Beam (5-barrel) | 2 | 2,500 m | 5-barrel laser beam | — | 48,000 |
 | Shiva Missile Pod | 4 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 
@@ -74,14 +74,14 @@ The enormous shared loadout has layered coverage. Salvage priorities are MACs, t
 
 **Specs:** Large-grid ship, ~2,100 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy hunter, **B tier**, **Nominal: 301,410 · Sustained: 189,278 DPS**. Standard, mayday, and boss-support variants close to about **900 m** and break off beyond **1,000 m**.
+**Role / tier:** heavy hunter, **A tier**, **Nominal: 647,010 · Sustained: 534,878 DPS**. Standard, mayday, and boss-support variants close to about **900 m** and break off beyond **1,000 m**.
 
 **Ordnance:** 18× M-8 provide up to ~1,008,000 per coordinated two-missile burst, ~15 s cycles; 16× M-1 provide up to ~16,000,000 per coordinated launch, ~30 s cycles; 1× Shiva adds ~825,000 on a ~120 s cycle.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | M-8 Destroyer Launcher | 18 | 4,000 m | Guided missile | — | — |
-| The Spicy Meatball Turret | 18 | 1,250 m | 30 mm shells | 172,800 | 172,800 |
+| The Spicy Meatball Turret | 18 | 1,250 m | 30 mm shells | 518,400 | 518,400 |
 | M-1 Torpedo | 16 | 10,000 m | Guided torpedo | — | — |
 | Crouching Tiger AC 150mm | 10 | 2,500 m | 150 mm shells | — | 13,410 |
 | Interior Turret | 4 | 800 m | Rifle ammunition | 1,200 | 1,200 |
@@ -98,7 +98,7 @@ Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 
 **Specs:** Large-grid ship, ~1,400 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff ship, **A tier**, **Nominal: 572,350 known + TBD · Sustained: 399,946 known + TBD DPS**. It holds **3,500–3,750 m** and actively uses its fixed guns.
+**Role / tier:** standoff ship, **A tier**, **Nominal: 572,350 known + TBD · Sustained: 33,520 known + TBD DPS**. It holds **3,500–3,750 m** and actively uses its fixed guns.
 
 **Ordnance:** 10× M-8 provide up to ~560,000 per coordinated burst, ~15 s cycles; 12× M-1 provide up to ~12,000,000 per coordinated launch, ~30 s cycles; 2× Shiva add up to ~1,650,000, ~120 s cycles.
 
@@ -107,7 +107,7 @@ Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 | Large-Calibre Cannon (vanilla Autocannon) | 12 | Unresolved | Large-calibre shells | TBD | TBD |
 | M-1 Torpedo | 12 | 10,000 m | Guided torpedo | — | — |
 | M-8 Destroyer Launcher | 10 | 4,000 m | Guided missile | — | — |
-| Mark II MAC | 9 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 384,750 | 384,750 |
+| Mark II MAC | 9 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 384,750 | 18,324 |
 | Railgun250mm (fixed) | 8 | 10,000 m | 250 mm, 32,500-damage slugs | 130,000 | 14,448 |
 | Discoball Laser AMS | 4 | 1,500 m | Energy beam | 1,680 | 748 |
 | Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
@@ -146,7 +146,7 @@ The autocannon bank, lasers, artillery, and large-grid systems are its salvage h
 
 **Specs:** Large-grid ship, ~1,300 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff combatant, **B tier**, **Nominal: 256,500 · Sustained: 256,500 DPS**. It holds **3,500–3,750 m** and uses fixed MACs. Two Shiva nuclear torpedoes make its practical threat higher than the total.
+**Role / tier:** standoff combatant, **B tier**, **Nominal: 256,500 · Sustained: 12,216 DPS**. It holds **3,500–3,750 m** and uses fixed MACs. Two Shiva nuclear torpedoes make its practical threat higher than the total.
 
 **Ordnance:** 2× Derecho deliver ~8,000 per missile and about ~96,000/s combined while their unknown-size magazines hold, then ~8.67 s reload; 12× M-8 provide up to ~672,000 per coordinated burst, ~15 s cycles; 12× M-1 provide up to ~12,000,000, ~30 s cycles; 2× Shiva add up to ~1,650,000, ~120 s cycles.
 
@@ -154,7 +154,7 @@ The autocannon bank, lasers, artillery, and large-grid systems are its salvage h
 |---|---:|---|---|---:|---:|
 | M-1 Torpedo | 12 | 10,000 m | Guided torpedo | — | — |
 | M-8 Destroyer Launcher | 12 | 4,000 m | Guided missile | — | — |
-| Mark II MAC | 6 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 256,500 | 256,500 |
+| Mark II MAC | 6 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 256,500 | 12,216 |
 | MA Derecho Missile Storm | 2 | 4,500 m | Guided missile | — | — |
 | Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 
