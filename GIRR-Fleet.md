@@ -10,7 +10,7 @@ GIRR weapon systems replenish during encounters. Numeric totals are continuous-f
 
 **Specs:** Large-grid ship, ~9,950 blocks; Shield system: yes—2 NPC-grade shield emitters and 1 controller.
 
-**Role / tier:** capital boss, **S tier**, **Nominal: 1,656,796 · Sustained: 699,290 DPS**. It holds roughly **2,000–2,250 m**, saturating the fight with heavy shells, autocannon fire, torpedoes, lasers, railguns, and a deployed drone. If its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — rare, but a real hard-counter to shield tanking. It is a boss encounter and can coordinate additional threats. Boss destruction may produce a severe final explosion; clear the hull when its core is failing.
+**Role / tier:** capital boss, **S tier**, **Nominal: 1,685,564 · Sustained: 699,290 DPS**. It holds roughly **2,000–2,250 m**, saturating the fight with heavy shells, autocannon fire, torpedoes, lasers, railguns, and a deployed drone. If its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — rare, but a real hard-counter to shield tanking. It is a boss encounter and can coordinate additional threats. Boss destruction may produce a severe final explosion; clear the hull when its core is failing.
 
 **Ordnance:** 10× M-1 provide up to ~10,000,000 per coordinated launch, ~30 s cycles; 2× Shiva add up to ~1,650,000, ~120 s cycles; 1× Guardian deploys a drone about every ~6.67 s (720-damage grouped-burst beam; ~10,000/10 m self-destruct).
 
@@ -34,7 +34,7 @@ GIRR weapon systems replenish during encounters. Numeric totals are continuous-f
 | 400mm Gun Turret | 3 | 5,000 m | AP shells | 165,000 | 165,000 |
 | Slinger AC 150mm | 2 | 2,500 m | Autocannon ammunition | 4,000 | 4,000 |
 | T2 Gimbal Laser | 2 | 2,500 m | Energy beam | 4,800 | 4,800 |
-| Guardian T4 Beam (5-barrel) | 1 | 2,500 m | 5-barrel laser beam | — | 24,000 |
+| Guardian T4 Beam (5-barrel) | 1 | 2,500 m | 5-barrel laser beam | 72,000 | 24,000 |
 | Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 | Guardian AI Launcher | 1 | — | Autonomous drone | — | — |
 
@@ -48,7 +48,7 @@ Exact armor distribution is unverified. Salvage priorities are the heavy artille
 
 **Specs:** Large-grid ship, ~3,800 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy brawler, **A tier**, **Nominal: 888,588 · Sustained: 398,436 DPS**. It closes with a large bolter/laser broadside and sixteen torpedoes; one variant can bring support. It closes to about **900 m** and breaks off beyond **1,000 m**. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit.
+**Role / tier:** heavy brawler, **A tier**, **Nominal: 926,972 · Sustained: 398,436 DPS**. It closes with a large bolter/laser broadside and sixteen torpedoes; one variant can bring support. It closes to about **900 m** and breaks off beyond **1,000 m**. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit.
 
 **Ordnance:** 16× M-1 provide up to ~16,000,000 per coordinated launch, ~30 s cycles; 2× M42 provide up to ~64,000 explosive or ~208,000 kinetic per coordinated salvo, then ~20 s reload.
 
@@ -66,7 +66,7 @@ Exact armor distribution is unverified. Salvage priorities are the heavy artille
 | Paladin Cannon | 4 | 3,000 m | Heavy cannon ammunition | — | 11,152 |
 | Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Dual energy beams | 28,920 | 19,216 |
 | M42 Archer Missile Pod | 2 | 10,000 m | Guided explosive missiles | — | — |
-| Guardian T4 Beam (5-barrel) | 1 | 2,500 m | 5-barrel laser beam | — | 24,000 |
+| Guardian T4 Beam (5-barrel) | 1 | 2,500 m | 5-barrel laser beam | 72,000 | 24,000 |
 
 Heavy weapons, torpedoes, power, and jump/propulsion components dominate salvage value.
 
@@ -78,7 +78,7 @@ Heavy weapons, torpedoes, power, and jump/propulsion components dominate salvage
 
 **Specs:** Large-grid ship, ~1,900 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff heavy combatant, **B tier**, **Nominal: 396,102 · Sustained: 213,417 DPS**, normally fighting around **2,000–2,250 m**.
+**Role / tier:** standoff heavy combatant, **B tier**, **Nominal: 386,486 · Sustained: 213,417 DPS**, normally fighting around **2,000–2,250 m**.
 
 **Ordnance:** 8× M-8 provide up to ~448,000 per coordinated two-missile burst, ~15 s cycles; 1× M-1 adds up to ~1,000,000 on a ~30 s cycle.
 

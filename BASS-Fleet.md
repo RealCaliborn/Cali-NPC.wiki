@@ -31,7 +31,7 @@ The mixed battery gives broad coverage rather than a safe rear quarter. Salvage 
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** close-range sentinel, **D tier**, **Nominal: 24,068 · Sustained: 14,408 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, the same close-brawler range used by Sentinel-M.
+**Role / tier:** close-range sentinel, **D tier**, **Nominal: 19,260 · Sustained: 14,408 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, the same close-brawler range used by Sentinel-M.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|

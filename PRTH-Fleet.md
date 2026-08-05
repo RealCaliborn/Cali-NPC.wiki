@@ -10,7 +10,7 @@ Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are c
 
 **Specs:** Large-grid ship, ~6,600 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy command combatant, **B tier**, **Nominal: 386,112 · Sustained: 197,840 DPS**. It holds roughly **2,000–2,250 m** once engaged, backed by torpedoes, laser beams, and MAC fire. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit. It coordinates a formation that can include Hoplons, Thunderbolts, Speartips, and Nymph fighters.
+**Role / tier:** heavy command combatant, **B tier**, **Nominal: 462,880 · Sustained: 197,840 DPS**. It holds roughly **2,000–2,250 m** once engaged, backed by torpedoes, laser beams, and MAC fire. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit. It coordinates a formation that can include Hoplons, Thunderbolts, Speartips, and Nymph fighters.
 
 **Ordnance:** 4× Derecho deliver ~16,000 per missile and about ~192,000/s combined while their unknown-size magazines hold, then ~8.67 s reload; 22× M-1 provide up to ~22,000,000 per coordinated launch, ~30 s cycles; 12× Shiva add up to ~9,900,000, ~120 s cycles; 1× Guardian deploys a drone about every ~6.67 s (720-damage grouped-burst beam; ~10,000/10 m self-destruct).
 
@@ -29,7 +29,7 @@ Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are c
 | T3 Fixed Laser | 4 | 2,500 m | Fixed energy beam | 28,800 | 19,200 |
 | Mark IX MAC | 2 | Map-wide (sync-distance cap) | MAC ammunition | 114,000 | 1,868 |
 | Nova Strike Turret (3-barrel) | 2 | 4,500 m, will not engage inside 500 m | Plasma projectile | 27,500 | 27,500 |
-| Guardian T4 Beam (5-barrel) | 2 | 2,500 m | 5-barrel laser beam | — | 48,000 |
+| Guardian T4 Beam (5-barrel) | 2 | 2,500 m | 5-barrel laser beam | 144,000 | 48,000 |
 | Guardian AI Launcher | 1 | — | Autonomous drone | — | — |
 
 High-value salvage includes torpedo systems, MACs, drone hardware, power, and control blocks.
