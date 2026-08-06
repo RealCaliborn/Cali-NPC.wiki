@@ -2,7 +2,7 @@
 
 # Ammo
 
-This page covers what the ammunition types named on the [Weapons](Weapons) page actually mean in practice. For how ranges, fire rates, and multi-ammo weapons work at the framework level, see [WeaponCore](WeaponCore).
+This page explains the ammunition types listed on the [Weapons](Weapons) page. For how ranges, fire rates, and multi-ammo weapons work at the framework level, see [WeaponCore](WeaponCore).
 
 ## Common ammunition types
 
@@ -25,8 +25,8 @@ A few weapon families — most notably the railgun family and the Discoball Lase
 
 ## Damage type
 
-Every round is fundamentally either kinetic or energy in nature, which matters most for how it interacts with a shield — see [Defense Shields](Defense-Shields) and the "vs Shields" column on the [Weapons](Weapons) page for the practical effect of that distinction on each weapon.
+Every round is either kinetic or energy, a distinction that matters most against shields. See [Defense Shields](Defense-Shields) and the "vs Shields" column on the [Weapons](Weapons) page for each weapon's practical effect.
 
 ## Grid size
 
-By default, a small-grid weapon hitting a large-grid target takes an additional penalty beyond its listed damage unless its ammunition explicitly compensates for the size difference — small ships genuinely punch below their raw numbers against capital hulls, on top of anything else working against them. A few weapons (Heavy Bolter, Paladin Cannon, Nova Strike) switch grid-size and armor scaling off entirely, dealing their full listed damage regardless of target size or armor class — see [WeaponCore](WeaponCore).
+By default, a small-grid weapon suffers an additional damage penalty against a large-grid target unless its ammunition explicitly compensates for the size difference. Small ships therefore underperform their raw numbers against capital hulls. A few weapons (Heavy Bolter, Paladin Cannon, Nova Strike) switch grid-size and armor scaling off entirely, dealing their full listed damage regardless of target size or armor class — see [WeaponCore](WeaponCore).

@@ -10,7 +10,7 @@ All BASS grids replenish their weapon systems during an encounter. Counts are in
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** sentinel, **D tier**, **Nominal: 6,000 · Sustained: 6,000 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, close enough that its PDT turrets, PDX lasers, and Gimbal Laser join its torpedoes in the fight instead of sitting unused at range. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
+**Role / tier:** sentinel, **D tier**, **Nominal: 6,000 · Sustained: 6,000 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, bringing its PDT turrets, PDX lasers, Gimbal Laser, and torpedoes into the fight. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
 
 **Ordnance:** 7× M-1 provide up to ~7,000,000 per coordinated launch on ~30 s cycles.
 
@@ -46,6 +46,6 @@ The EMP Turret mounts are short-range discharge weapons with negligible damage. 
 
 ## Formations and escalation
 
-Sentinel-M patrols appear alone, in groups of up to five, or mixed with Sentinel-G. Sentinel-M also has a "Watch Post" variant that keeps a Golden Knight fighter nearby as a liaison, even with no combat underway; this doesn't change the Sentinel-M itself, only the company it keeps.
+Sentinel-M patrols appear alone, in groups of up to five, or mixed with Sentinel-G. Sentinel-M also has a "Watch Post" variant that keeps a Golden Knight fighter nearby as a liaison outside combat; only its company changes.
 
-Attacking a Sentinel-M escalates the fight in stages: a first Sentinel-G reinforcement arrives, then — if you keep fighting — a second wave of two more Sentinel-G, and finally Golden Knights intervene against BASS. Backing off early avoids the later stages; a fight that runs long enough will draw all of it.
+Attacking a Sentinel-M triggers staged escalation: one Sentinel-G arrives, followed by two more if you keep fighting, and finally Golden Knights intervene against BASS. Backing off early avoids the later stages; a prolonged fight draws them all.

@@ -12,7 +12,7 @@ Multi-ship fights can begin with a lead grid and add escorts afterward. This is 
 
 ## What changes at spawn
 
-NPC grids can be renamed, recolored or tinted, and have selected armor blocks replaced with configured modules so repeated encounters are not visually identical. Cargo and loot containers can receive encounter-appropriate randomized contents. Trade encounters initialize their store blocks. These are spawn-time presentation and loadout changes, not evidence that a different hidden hull has appeared. Mobile combat and cargo ships also receive an NPC-grade shield system as part of this spawn-time outfitting; stations rely on their built-in defenses instead, and ships arriving as mid-fight reinforcements can occasionally arrive without the fitting.
+NPC grids can be renamed, recolored or tinted, and fitted with configured modules in place of selected armor blocks, making repeated encounters visually distinct. Cargo and loot containers can receive encounter-appropriate randomized contents. Trade encounters initialize their store blocks. These spawn-time presentation and loadout changes do not indicate a different hidden hull. Spawn-time outfitting also gives mobile combat and cargo ships an NPC-grade shield system. Stations instead use built-in defenses, and mid-fight reinforcement ships can occasionally arrive without the fitting.
 
 Most encounter grids are destructible. Editability varies by encounter role; that setting is not a promise that every surviving block can be used as a normal player-built grid.
 

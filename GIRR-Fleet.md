@@ -168,7 +168,7 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 | Mark IX MAC | 1 | Map-wide (sync-distance cap) | MAC ammunition | 57,000 | 934 |
 | 150mm Railgun Turret | 1 | 4,000 m | Railgun ammunition | 6,000 | 3,000 |
 
-1× capital MAC cannon (Mark IX MAC) on a hauler hull — flagged for review.
+The hauler hull carries 1× capital MAC cannon (Mark IX MAC), which is flagged for review.
 
 **Player intel:** Shield system: yes—2 NPC-grade shield emitters and 1 controller. Container layout: 2 additional cargo containers. Where you may meet it: space cargo lanes, alone or with encounter escorts.
 
@@ -187,7 +187,7 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 | PDT Point Defense Turret | 2 | 1,000 m, minimum 50 m | Energy beam | 600 | 600 |
 | T2 Gimbal Laser Armored | 1 | 2,500 m | Energy beam | 2,400 | 2,400 |
 
-This is a laser platform — AMS and fixed beam mounts — disguised as an object of interest. The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks. Laser and power components are the salvage highlights, but expect the encounter to expand before treating the field as secure.
+This laser platform, with AMS and fixed beam mounts, is disguised as an object of interest. The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks. Laser and power components are the salvage highlights, but expect the encounter to expand before treating the field as secure.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 additional cargo container. Where you may meet it: inner and outer deep-space probe traps.
 

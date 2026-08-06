@@ -8,7 +8,7 @@ The investment firm Parks and Gimbal owns both a controlling interest in BASS an
 
 BASS is hostile by default and offers no player-facing trade or redemption path. Sentinels appear in space cargo-style encounters and triggered groups, including formations of up to five Sentinel-M units or mixed Sentinel-M/Sentinel-G groups. Their strength is coordination: ranged torpedoes backed by laser-beam coverage.
 
-Provoking a Sentinel-M patrol doesn't end the fight where it started. A lone Sentinel-M under attack can call in one Sentinel-G, and if you're still pressing after that, a second pair of Sentinel-G follows — and if you keep going, Golden Knights show up against BASS. Some Sentinel-M patrols also keep a Golden Knight liaison fighter nearby even before any shooting starts, a sign BASS's aggression hasn't gone unnoticed by the law.
+Provoking a Sentinel-M patrol can expand the fight. A lone Sentinel-M under attack can call one Sentinel-G, followed by a second pair of Sentinel-G if you continue, and finally Golden Knights against BASS. Some Sentinel-M patrols also keep a Golden Knight liaison fighter nearby even before any shooting starts, a sign BASS's aggression hasn't gone unnoticed by the law.
 
 Every BASS hull also carries a jetpack-suppression field: get close enough and your jetpack stops working, so don't plan on flying past their guns to board or flank.
 

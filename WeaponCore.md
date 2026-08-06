@@ -2,7 +2,7 @@
 
 # WeaponCore
 
-Every weapon in this mod — every turret, cannon, railgun, missile launcher, and beam — runs on the same underlying combat framework, WeaponCore. This page explains the mechanics that framework applies across the board, so the per-weapon figures on the [Weapons](Weapons) page make sense in context. For what individual ammo types (AP, HE, guided, shrapnel, and so on) actually mean, see [Ammo](Ammo).
+Every turret, cannon, railgun, missile launcher, and beam in this mod uses WeaponCore. This page explains its shared mechanics so the figures on the [Weapons](Weapons) page make sense in context. For what individual ammo types (AP, HE, guided, shrapnel, and so on) actually mean, see [Ammo](Ammo).
 
 ## Range: two different numbers, and only one wins
 
@@ -17,12 +17,12 @@ Some weapons also have a **minimum** engagement range — a dead zone where they
 
 ## Nominal vs. Sustained DPS
 
-A weapon's raw fire rate — how fast it would deal damage if it could fire forever without stopping — is rarely what it actually delivers in a real fight. Most weapons have some kind of throttle:
+A weapon's raw fire rate—its damage rate without interruptions—rarely matches its output in a real fight. Most weapons have some kind of throttle:
 
 - **Heat.** Firing generates heat; once a weapon runs hot, it has to slow down or stop until it cools. A weapon like this hits hard in a short opening burst and noticeably less hard afterward.
 - **Burst-and-reload cycles.** Some weapons fire a fixed number of rounds in quick succession, then have a mandatory pause before the next burst. Averaged over that whole cycle, the real damage rate is much lower than the burst-only number suggests.
 
-The [Weapons](Weapons) page shows both: **Nominal DPS** is the uncapped rate, and **Sustained DPS** is the honest long-run average once the throttle is accounted for. A weapon with only one figure listed has no such throttle — its number is already the real, sustained rate.
+The [Weapons](Weapons) page shows both: **Nominal DPS** is the uncapped rate, and **Sustained DPS** is the real long-run average after accounting for throttling. A weapon with only one figure listed has no such throttle — its number is already the real, sustained rate.
 
 ## One weapon, several ammo types
 
@@ -31,9 +31,9 @@ Many weapons don't fire a single fixed round — they draw from a pool of severa
 - **A genuine selectable round.** Some weapons can choose between meaningfully different ammunition — an armor-piercing shell versus a high-explosive one, for example — as their actual primary fire.
 - **An impact-triggered fragment or sub-munition.** Many "extra" ammo entries attached to a weapon are never fired on their own at all. They're spawned automatically when the primary round hits something — a shrapnel burst, a follow-up detonation stage, a proximity-triggered secondary charge. These contribute to a weapon's total damage but aren't a separate choice a player or the AI makes.
 
-The framework's own data marks every ammo type as one or the other, which is what makes it possible to tell a weapon's real primary loadout apart from its impact effects rather than guessing from naming alone — though a round also has to avoid being reached only as another round's fragment for it to actually count as independently fireable, so this is a combination of two flags rather than a single switch. Where a weapon's real, independently-fireable rounds differ meaningfully from each other (in range, damage, or shield behavior), the [Weapons](Weapons) page notes that explicitly rather than collapsing them into one misleading average.
+WeaponCore data distinguishes the two, but a round must also not be reachable only as another round's fragment to count as independently fireable. This determination therefore combines two flags rather than relying on names. When independently fireable rounds differ meaningfully in range, damage, or shield behavior, the [Weapons](Weapons) page lists those differences instead of a misleading average.
 
-One consequence worth flagging directly: a round can carry a shield multiplier or bypass value on its own definition while contributing almost none of a weapon's actual damage, if the real damage is delivered by a secondary payload it triggers rather than by the round itself. The Mark IV and Series 8 MAC's "High Power" mode and the 500mm Gun Turret's Casaba round both work this way — see their notes on the [Weapons](Weapons) page.
+A round can have its own shield multiplier or bypass value yet contribute almost no damage if its triggered secondary payload delivers the actual damage. The Mark IV and Series 8 MAC's "High Power" mode and the 500mm Gun Turret's Casaba round both work this way — see their notes on the [Weapons](Weapons) page.
 
 ## Damage scaling
 
@@ -47,4 +47,4 @@ These multipliers stack, so a shot's real effect depends on what it hits as much
 
 ## Range falloff
 
-A handful of weapon families lose damage the farther their shot has to travel, dropping toward a fraction of their close-range damage by the time they reach maximum range. This is called out directly on any weapon where it applies — most weapons hold their full damage across their entire range and have no such penalty.
+A few weapon families lose damage with distance, dropping toward a fraction of their close-range damage at maximum range. The affected weapons are identified directly; most maintain full damage throughout their range.

@@ -10,7 +10,7 @@ VOID grids replenish weapons during active encounters. Numeric totals are contin
 
 **Specs:** Large-grid ship, ~10,750 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** capital boss, **S tier**, **Nominal: 2,844,374 · Sustained: 1,006,996 DPS**. Its battery reaches across the encounter: torpedoes open at **10,000 m**, its 500mm Gun Turret out to **5,000 m**, while MACs and dense laser defense keep pressure on the approach — but the ship itself presses in close, closing to about **900 m** and breaking off beyond **1,000 m** so its short-range batteries add to that long-range fire rather than sitting idle. Its Paladin Cannons carry a small constant chance to bypass a shield outright on every hit, and if its 500mm Gun Turret ever lands a nuclear-tipped Casaba round, that shot's sub-munitions ignore shields entirely — a rare but real hard-counter to shield tanking. Two independent carrier bays each relaunch a paired Stingray/Chordata wing (up to four wing launches per bay, activating near 3 km), and an armor breach triggers a one-time call for one Mahi and two Lamprey B. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
+**Role / tier:** capital boss, **S tier**, **Nominal: 2,844,374 · Sustained: 1,006,996 DPS**. Its battery spans the encounter: torpedoes open at **10,000 m**, the 500mm Gun Turret reaches **5,000 m**, and MACs and dense laser defense pressure the approach. The ship nevertheless closes to about **900 m** and breaks off beyond **1,000 m**, bringing its short-range batteries into the long-range fire. Each hit from its Paladin Cannons has a small constant chance to bypass a shield outright. A nuclear-tipped Casaba round from its 500mm Gun Turret releases shield-ignoring sub-munitions, making this rare round a real hard-counter to shield tanking. Two independent carrier bays each relaunch a paired Stingray/Chordata wing (up to four wing launches per bay, activating near 3 km), and an armor breach triggers a one-time call for one Mahi and two Lamprey B. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
 
 **Ordnance:** 46× M-1: up to ~46,000,000 per coordinated launch, ~30 s cycles; 8× M42: up to ~256,000 explosive or ~832,000 kinetic per coordinated salvo, then ~20 s reload; 20× Shiva: up to ~16,500,000, ~120 s cycles; 1× Guardian deploys a drone about every ~6.67 s (720-damage grouped-burst beam; ~10,000/10 m self-destruct).
 
@@ -179,7 +179,7 @@ MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable 
 | M-2 Destroyer Launcher | 4 | 2,000 m | Guided missile | — | — |
 | Railgun75mm (fixed) | 4 | 8,000 m | 75 mm railgun ammunition | 12,400 | 2,324 |
 
-Beam mounts, railguns, thrust, and power are the salvage priorities. The 4× M-12 Swarmer mounts use a third-party WeaponCore definition (workshop mod 1919062467) with no established DPS yet — left as TBD rather than guessed.
+Beam mounts, railguns, thrust, and power are the salvage priorities. The 4× M-12 Swarmer mounts use a third-party WeaponCore definition (workshop mod 1919062467) with no established DPS, so their contribution remains TBD rather than guessed.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 4 smaller cargo containers. Where you may meet it: ECHO or Poseidon's Wrath mayday waves and small deep-space groups with Stingbaby escorts.
 

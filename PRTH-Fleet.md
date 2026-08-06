@@ -42,7 +42,7 @@ High-value salvage includes torpedo systems, MACs, drone hardware, power, and co
 
 **Specs:** Large-grid ship, ~900 blocks; Shield system: yes—1 NPC-grade shield emitter and 2 controllers.
 
-**Role / tier:** heavy escort, **D tier**, **Nominal: 25,092 · Sustained: 25,092 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**, near enough that its PDX lasers and Crouching Tiger cannons fire alongside its torpedoes instead of sitting unused. Its four Shiva nuclear torpedoes are area weapons whose danger is not captured by conventional DPS.
+**Role / tier:** heavy escort, **D tier**, **Nominal: 25,092 · Sustained: 25,092 DPS**. It closes to about **2,000 m** and breaks off beyond **2,250 m**, bringing its PDX lasers and Crouching Tiger cannons into the fight alongside its torpedoes. Its four Shiva nuclear torpedoes are area weapons whose danger is not captured by conventional DPS.
 
 **Ordnance:** 12× M-1 provide up to ~12,000,000 per coordinated launch, ~30 s cycles; 4× M42 provide up to ~128,000 explosive or ~416,000 kinetic per coordinated salvo, then ~20 s reload; 4× Shiva add up to ~3,300,000, ~120 s cycles.
 
@@ -198,7 +198,7 @@ Railguns, compact thrusters, and power are worthwhile salvage. It commonly scree
 
 **Specs:** Standard version: Large-grid station, ~750 blocks, Shield system: yes—1 NPC-grade shield emitter and 1 controller; trade version: Large-grid station, ~750 blocks, no shield system.
 
-**Role / tier:** trade station, **D tier**, **Nominal: 10,050 · Sustained: 9,383 DPS**. Both the ordinary Poseidon's Wrath station and the dedicated trade-station version are represented here; they share the same documented combat figure.
+**Role / tier:** trade station, **D tier**, **Nominal: 10,050 · Sustained: 9,383 DPS**. This covers both the ordinary Poseidon's Wrath station and the dedicated trade-station version, which share the same documented combat figure.
 
 **Ordnance:** Each version carries 2× M-8, providing up to ~112,000 per coordinated two-missile burst on ~15 s cycles.
 

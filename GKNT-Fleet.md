@@ -19,7 +19,7 @@ Golden Knight fighters replenish their weapons during active encounters. They ar
 | 30mm Rotary Cannon | 1 | 2,200 m | Gatling ammunition | 2,500 |
 | Rocket Launcher | 2 | 1,000 m | 200 mm missiles | 400 |
 
-This small-grid fighter relies on speed and attack geometry rather than capital armor. Useful salvage is concentrated in compact weapons, thrusters, power, and control systems. The 4× Fixed 10MJ Plasma Cannon mounts collide with a same-named WeaponDefinition in the same dependency mod that has RateOfFire=1/ShotsInBurst=1 — it looks non-functional or a placeholder, so no reliable DPS is derived for it yet; treat fighter passes as dangerous until it's verified in play.
+This small-grid fighter relies on speed and attack geometry rather than capital armor. Useful salvage is concentrated in compact weapons, thrusters, power, and control systems. The 4× Fixed 10MJ Plasma Cannon mounts conflict with a same-named WeaponDefinition in the same dependency mod. That definition has RateOfFire=1/ShotsInBurst=1 and appears non-functional or placeholder, so no reliable DPS is derived yet; treat fighter passes as dangerous until verified in play.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 2 smaller cargo containers. Where you may meet it: space patrols, mayday jumps, reputation-based helper encounters, and merchant protection responses.
 
@@ -46,7 +46,7 @@ The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in
 
 **Specs:** Large-grid ship, 2,194 blocks, single Remote Control; shield fitted at spawn (no built-in shields). Carries a jump drive, the only Golden Knights ship that does.
 
-**Role / tier:** capital flagship, **C tier** by measured firepower (**96,480 known DPS, several mounts still unverified**), but the encounter treats it as boss-tier. It has its own spacing rule, separate from the shared one used by Poseidon's Wrath's Trident and Void Walkers' Kraken/Leviathan: a second Sword of Justice won't spawn nearby, yet it doesn't coordinate with the other factions' bosses at all, so a Trident or Kraken encounter can still turn up independently at the same time. Its autopilot is modeled on Poseidon's Wrath's standoff-capital pattern, so expect it to hold range and lean on railguns and guided weapons rather than closing to brawl; exact engagement distances are unverified. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
+**Role / tier:** capital flagship, **C tier** by measured firepower (**96,480 known DPS, several mounts still unverified**), but the encounter treats it as boss-tier. It has its own spacing rule, separate from the shared one used by Poseidon's Wrath's Trident and Void Walkers' Kraken/Leviathan: a second Sword of Justice won't spawn nearby, yet it doesn't coordinate with the other factions' bosses at all, so a Trident or Kraken encounter can still turn up independently at the same time. Its Poseidon's Wrath-style standoff-capital autopilot favors railguns and guided weapons over close-range brawling; exact engagement distances are unverified. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
 
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|

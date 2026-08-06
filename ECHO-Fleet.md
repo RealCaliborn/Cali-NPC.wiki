@@ -116,7 +116,7 @@ Store blocks are initialized for trade use.
 
 **Specs:** Large-grid ship, ~150 blocks; no shield system.
 
-**Role / tier:** passive reward object; no confirmed weapons or DPS. Easy and medium ECHO or Poseidon's Wrath mayday outcomes can spawn this pod. It is a reward container, not an escort or target, and has no active combat behavior. Its exact randomized contents are intentionally not represented as guaranteed quantities.
+**Role / tier:** passive reward object; no confirmed weapons or DPS. Easy and medium ECHO or Poseidon's Wrath mayday outcomes can spawn this passive reward container. It is neither an escort nor a target, has no active combat behavior, and has no guaranteed quantities of randomized contents.
 
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|

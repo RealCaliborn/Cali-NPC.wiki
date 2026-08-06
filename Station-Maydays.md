@@ -2,7 +2,7 @@
 
 # Station Maydays
 
-Some PRTH and ECHO stations broadcast a mayday when a hostile faction moves in to assault them. Answering it means travelling to the station and holding off a series of attack waves; clear them all and the station pays out. A defended station can be assaulted by several factions, with Easy, Medium, and Hard variants.
+Some PRTH and ECHO stations broadcast a mayday during a hostile assault. Answering means travelling to the station and defeating every attack wave for a payout. A defended station can be assaulted by several factions, with Easy, Medium, and Hard variants.
 
 For where the ships in these waves sit on the firepower ladder, see [Danger Scale](Danger-Scale). For the broader set of reinforcement mechanics the waves lean on, see [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters). For the base encounter types, see [Encounters](Encounters).
 
@@ -13,7 +13,7 @@ For where the ships in these waves sit on the firepower ladder, see [Danger Scal
   - **PRTH-defended stations** can be assaulted by **VOID, ECHO, GIRR, or BASS**.
   - **ECHO-defended stations** can be assaulted by **VOID, PRTH, GIRR, or BASS**.
   - GKNT never assaults a station (see [GKNT below](#a-note-on-gknt)).
-- **Configured difficulty bands:** the definitions contain the following values, measured within 10 km, but their MES threat checks are disabled. These values currently do not restrict which variant can spawn:
+- **Configured difficulty bands:** the definitions contain the following values within 10 km, but disabled MES threat checks mean they do not currently restrict which variant can spawn:
 
 | Difficulty | Threat within 10 km | Waves |
 |---|---|---:|
@@ -23,7 +23,7 @@ For where the ships in these waves sit on the firepower ladder, see [Danger Scal
 
 MES selects among otherwise eligible variants using normal encounter selection and relative frequency weights. Do not infer the wave count from nearby threat alone.
 
-The tables below list the **initial ships in each wave**. Native ship mechanics — carrier fighter bays, distress calls, escort launches, boss reinforcements — fire on top of these, so a wave can field considerably more than its listed manifest.
+The tables below list the **initial ships in each wave**. Carrier fighter bays, distress calls, escort launches, and boss reinforcements can add considerably more ships.
 
 ## Void Walkers (VOID)
 
@@ -63,7 +63,7 @@ Converted industrial hulls give way to Captured Cruisers and, at the top, the MR
 
 ## Blackmoon Allied Security Services (BASS)
 
-Sentinel-M spawners seed the field with drones while Sentinel-G waves thicken. Against ECHO-defended stations, the assault's usual late GKNT-assistance stage is replaced by extra BASS Sentinel-G pressure, to keep the established ECHO/GKNT relationship intact.
+Sentinel-M spawners seed the field with drones while Sentinel-G waves thicken. Against ECHO-defended stations, extra BASS Sentinel-G pressure replaces the usual late GKNT-assistance stage, preserving the established ECHO/GKNT relationship.
 
 | Wave | Easy | Medium | Hard |
 |---:|---|---|---|
@@ -75,7 +75,7 @@ Sentinel-M spawners seed the field with drones while Sentinel-G waves thicken. A
 
 ## The Enclave (ECHO)
 
-*(Assaults PRTH-defended stations.)* Scarab-and-freighter formations build toward **static Mandir siege platforms** — stationary, heavily built emplacements dropped in as dedicated fixed spawns, with their Scarab and freighter escorts staying mobile around them.
+*(Assaults PRTH-defended stations.)* Scarab-and-freighter formations build toward **static Mandir siege platforms**: heavily built, dedicated fixed spawns surrounded by mobile Scarab and freighter escorts.
 
 ECHO assault ships target you for the duration of the encounter without changing ECHO's **global reputation**, which stays at its normal Neutral. Being jumped by an ECHO mayday assault does not, by itself, turn the faction hostile to you elsewhere.
 
@@ -93,11 +93,11 @@ Golden Knights do **not** field a station-mayday assault ladder, by design. GKNT
 
 ## Clearing waves and rewards
 
-- **A wave clears when the station stops detecting survivors from it.** The station polls for any surviving ship the wave brought — the listed manifest *and* anything its ships launched or called in (carrier fighters, distress backup, escorts). The next wave arrives after roughly 15 seconds with no response. Leaving a carrier or a called-in reinforcement alive keeps the wave open.
+- **A wave clears when the station stops detecting its survivors.** This includes the listed manifest and anything its ships launched or called in (carrier fighters, distress backup, escorts). After roughly 15 seconds with no response, the next wave arrives. A surviving carrier or called-in reinforcement keeps the wave open.
 - **Sensor chatter names the wave.** The station calls out the actual incoming ships and their exact counts for each wave, so you can read what's coming before it arrives.
 - **Encounters stay out of each other's way.** Nearby maydays are spaced apart, and any wave carrying a boss carrier keeps a wide buffer from other boss carriers, so overlapping fights don't confuse one another's wave checks.
 
-Rewards scale with difficulty. Easy keeps the station's existing Easy reward pool. Medium and Hard don't stack on that loot — they draw from their own reward pools, with the component ranges scaled up from the station's existing Medium ranges, plus credits and assistance kits:
+Rewards scale with difficulty. Easy uses the station's existing Easy reward pool. Medium and Hard use separate pools with component ranges scaled from the existing Medium ranges, plus credits and assistance kits:
 
 | Difficulty | Reward |
 |---|---|
@@ -107,7 +107,7 @@ Rewards scale with difficulty. Easy keeps the station's existing Easy reward poo
 
 ## Boss carriers in the hardest waves
 
-The heavy hulls that anchor Medium and Hard finales aren't one-shot spawns — they run active carrier and reserve systems that keep feeding the fight until the parent ship dies:
+The heavy hulls anchoring Medium and Hard finales use active carrier and reserve systems that continue feeding the fight until the parent ship dies:
 
 - **Kraken** — its standard two-bay Stingbaby carrier plus a one-time heavy call after its armor is breached.
 - **ThunderKraken** — two independent StingBro replacement bays (up to six launches per bay over the fight), then **2 Lamprey B** after an armor breach.

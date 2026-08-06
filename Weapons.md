@@ -2,9 +2,9 @@
 
 # Weapons
 
-This index covers every weapon family named in the fleet loadouts, using the name shown in the in-game G-menu rather than an internal mod name. The figures are calculated from each weapon's definitions and describe its raw output before the target's armor, block resistance, grid size, range falloff, or server settings are applied.
+This index covers every weapon family in the fleet loadouts under its in-game G-menu name rather than its internal mod name. The figures come from each weapon's definitions and show raw output before applying the target's armor, block resistance, grid size, range falloff, or server settings.
 
-Rows marked *(not currently used)* are weapons the underlying mods provide that no current-generation Cali-NPC ship mounts yet. They're documented here in full so a future ship build can pull their real stats without re-deriving them from scratch.
+Rows marked *(not currently used)* cover weapons provided by the underlying mods but not yet mounted on a current-generation Cali-NPC ship. They are documented so future ship builds can use their real stats without re-deriving them.
 
 ## What the numbers mean in a fight
 
@@ -35,7 +35,7 @@ Observed output can differ further for five reasons:
 
 ## Shields in combat
 
-A shield doesn't fail only when its health bar hits zero — as it takes sustained damage, it develops an escalating chance to be bypassed. This normally applies regardless of what is firing; the Guardian drone's ammunition is an explicit anti-penetration exception. See [Defense Shields](Defense-Shields) for the full mechanic, including capacity, recharge, and heat.
+A shield can fail before its health bar reaches zero: sustained damage creates an escalating chance for attacks to bypass it. This normally applies regardless of what is firing; the Guardian drone's ammunition is an explicit anti-penetration exception. See [Defense Shields](Defense-Shields) for the full mechanic, including capacity, recharge, and heat.
 
 On top of that condition-based chance, WeaponCore ammunition can have a fixed shield-damage multiplier independent of listed DPS; vanilla weapons do not use this WeaponCore field. See the "vs Shields" column below. A few rounds also bypass shields directly, as noted in their rows.
 
@@ -165,10 +165,10 @@ These launchers are rated by payload and real launch cycle, not by continuous-fi
 
 Weapon names are the ones shown in the in-game G-menu. Range, fire rate, and raw damage come from the weapon, ammo, and WeaponCore definitions. Mount arcs, aim, movement, falloff, target armor, block resistance, grid size, and incomplete fragment or blast contact can all reduce observed output.
 
-**Nominal DPS** is a continuous-fire weapon's raw damage rate while actively firing; **Sustained DPS** is what it actually keeps dishing out over a real fight once heat or burst-and-reload throttling is accounted for. Where only one figure is shown, the weapon has no such throttle. Multi-barrel mounts have every firing point added together. Guided ordnance instead lists its real terminal payload and launch cycle, while drone bays describe deployment cadence and the deployed craft separately. See [WeaponCore](WeaponCore) for the mechanics behind range, DPS throttling, and how a weapon's real primary ammo is told apart from its impact effects, and [Ammo](Ammo) for what the ammunition types themselves mean.
+**Nominal DPS** is a continuous-fire weapon's raw damage rate while actively firing; **Sustained DPS** is the real average over a fight after accounting for heat or burst-and-reload throttling. Where only one figure is shown, the weapon has no such throttle. Multi-barrel mounts have every firing point added together. Guided ordnance instead lists its real terminal payload and launch cycle, while drone bays describe deployment cadence and the deployed craft separately. See [WeaponCore](WeaponCore) for the mechanics behind range, DPS throttling, and how a weapon's real primary ammo is told apart from its impact effects, and [Ammo](Ammo) for what the ammunition types themselves mean.
 
-A handful of weapons are marked **Unresolved** or **TBD** rather than guessed at because their source data does not support a reliable calculation. Vanilla Gatling, Interior Turret, and Rocket Launcher figures are estimates; the unresolved vanilla Autocannon is left as TBD.
+Some weapons are marked **Unresolved** or **TBD** because their source data does not support a reliable calculation. Vanilla Gatling, Interior Turret, and Rocket Launcher figures are estimates; the unresolved vanilla Autocannon is left as TBD.
 
-**A note on range.** The railgun family in particular — Railgun250mm/150mm/75mm and their turreted versions — actually loses damage the further its shot has to travel, dropping to about half by the time it reaches its listed maximum range. Discoball Laser AMS falls off even sooner, down to less than a third of its close-range damage at long range. The heavy gun turrets (300/400/500mm) and Heavy Bolter don't have this problem — their damage holds steady across their whole range. So a ship built around heavy railguns hits hardest up close; don't expect the same punch from it at the far edge of its range.
+**A note on range.** The railgun family—Railgun250mm/150mm/75mm and their turreted versions—loses damage with distance, dropping to about half at maximum range. Discoball Laser AMS falls off even sooner, down to less than a third of its close-range damage at long range. The heavy gun turrets (300/400/500mm) and Heavy Bolter instead maintain their damage across their whole range. A heavy-railgun ship therefore hits hardest up close and delivers less damage at maximum range.
 
-**A note on shields.** The "vs Shields" figures and the shield-condition mechanic described above both reflect this mod's default settings — see [Defense Shields](Defense-Shields) for the full mechanic. The underlying weapon and shield systems both support server-side override files that can change these values on a per-world basis, but those files live in a world's own save data, not in any mod's content — Cali-NPC ships no such override, so what's documented here is what any unmodified world will see.
+**A note on shields.** The "vs Shields" figures and the shield-condition mechanic described above both reflect this mod's default settings — see [Defense Shields](Defense-Shields) for the full mechanic. The underlying weapon and shield systems both support server-side override files that can change these values on a per-world basis, but those files live in a world's own save data, not in any mod's content — Cali-NPC ships provide no such override, so this page documents what an unmodified world will use.

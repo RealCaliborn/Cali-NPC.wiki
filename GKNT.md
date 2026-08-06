@@ -6,7 +6,7 @@ Founded by Ace Gold, the Golden Knights are a neutral police force dedicated to 
 
 GKNT begins neutral. Helping its protected traffic builds an ally track; at **+150 reputation**, helper encounters can treat the player as an ally. Attacking ECHO or protected assets erodes that relationship. Golden Knights appear as patrol fighters, ECHO support, mayday responders, and protection escorts rather than as a heavy independent fleet.
 
-Golden Knight patrols don't just sit there when you open fire on them. A damaged patrol can scramble nearby fighters — usually a Swallow, sometimes a pair, occasionally a Saber — and if you keep pressing the fight, GKNT will pull in backup from its allies: Enclave freighters answer with a Scarab or two, and Poseidon's Wrath answers with one of its strongest non-boss formations. Golden Knights also appear unprompted alongside their allies even without a fight — escorting Enclave cargo runs and flying joint patrols with Poseidon's Wrath — so a GKNT fighter nearby doesn't always mean a call for help already went out.
+Attacking a Golden Knight patrol can scramble nearby fighters—usually a Swallow, sometimes a pair, occasionally a Saber. Continued fighting can draw allied backup: a Scarab or two from Enclave freighters or one of Poseidon's Wrath's strongest non-boss formations. Golden Knights also escort Enclave cargo runs and patrol with Poseidon's Wrath outside combat, so a nearby GKNT fighter does not necessarily indicate a call for help.
 
 At the top of the reputation ladder (**+1500**), grateful Golden Knights can send more than a pair of fighters: a combined response of one Saber and one Swallow together, or — very rarely — their flagship.
 

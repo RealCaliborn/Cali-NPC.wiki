@@ -2,12 +2,12 @@
 
 # Reinforcements & Specialty Encounters
 
-Reinforcements are not always listed beside the original contact and may jump in at a new position. Destroying one wave does not mean every scheduled response has arrived. Timed and staged scenarios are indexed at [Special Encounters](Special-Encounters); this page explains broader reinforcement mechanics. For where these events sit on the threat ladder, see [Danger Scale](Danger-Scale); for the base encounter shapes they build on, see [Encounters](Encounters).
+Reinforcements may be absent from the original contact listing and jump in elsewhere. Destroying one wave does not mean every scheduled response has arrived. Timed and staged scenarios are indexed at [Special Encounters](Special-Encounters); this page explains broader reinforcement mechanics. For where these events sit on the threat ladder, see [Danger Scale](Danger-Scale); for the base encounter shapes they build on, see [Encounters](Encounters).
 
 ## Common Patterns
 
 - **Fighter bays / replace loops:** Carriers relaunch fighters as they die. Kill the carrier, not the endless fighters.
-- **Armor-breach reserves:** The first time a boss takes armor (deformation) damage, it calls in a one-time heavy reinforcement — the trigger is that first hull damage, not the shield dropping. Expect a fresh threat the instant you punch through to the armor.
+- **Armor-breach reserves:** A boss calls one heavy reinforcement when it first takes armor (deformation) damage. The trigger is initial hull damage, not shield loss, so expect a new threat as soon as you reach the armor.
 - **Call-for-support tiers:** Attacking cargo or station traffic summons scaled backup. Bigger targets produce heavier responses.
 - **Mayday sieges:** Approaching a PRTH or ECHO station under attack can drop you into a multi-wave assault from one of several factions, with a loot reward for clearing it. Easy, Medium, and Hard variants exist, but their configured threat gates are disabled. See [Station Maydays](Station-Maydays) for the attacker matrix, wave manifests, and rewards.
 - **Protection escorts:** Guardian fighters turn on you if you harm the grid they are escorting.
@@ -60,7 +60,7 @@ Blackmoon Allied Security Services (BASS) uses escalating drone responses and cl
 The Enclave (ECHO) relies on Golden Knight support and can host staged station sieges.
 
 - **Tiered support:** Attacking Enclave cargo or station traffic brings Golden Knight fighters: a Swallow at the lighter tier, or a Saber and Swallow at higher tiers. Expect GKNT contacts rather than an Enclave gunship response.
-- **Station mayday:** An Enclave station can broadcast a mayday when it comes under assault by VOID, PRTH, GIRR, or BASS. As with PRTH, the assault runs three or five waves scaled to your threat and pays out on completion. Full manifests and rewards are on [Station Maydays](Station-Maydays). (ECHO also *supplies* attackers against PRTH-defended stations, targeting you for the encounter without changing its global Neutral standing.)
+- **Station mayday:** An Enclave station under assault by VOID, PRTH, GIRR, or BASS can broadcast a mayday. As with PRTH, the assault runs three or five threat-scaled waves and pays out on completion. Full manifests and rewards are on [Station Maydays](Station-Maydays). ECHO also *supplies* attackers against PRTH-defended stations; they target you during the encounter without changing ECHO's global Neutral standing.
 
 ## Gerry's Regiment
 
@@ -76,7 +76,7 @@ Gerry's Regiment (GIRR) uses converted support ships, probe traps, explosives, a
 ## Reading the Situation
 
 - Watch for fighters being relaunched; repeated replacements usually mean a carrier is still active.
-- Watch for the moment you punch through a boss's shield into its armor — that first hull damage is what triggers its heavy reserve — and prepare for an immediate reinforcement.
+- When you punch through a boss's shield, the first hull damage triggers its heavy reserve; prepare for an immediate reinforcement.
 - Investigate mayday hails; some begin staged defense or siege encounters with rewards or an extraction objective.
 - Do not linger on or near boss wrecks; death explosions can still destroy you.
 - Do not park next to a lone probe.

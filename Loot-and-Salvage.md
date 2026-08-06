@@ -24,7 +24,7 @@ ECHO and Poseidon's Wrath station maydays create a passive **Salvage and Incenti
 
 ## Tech components
 
-Beyond ordinary block salvage, a large share of this mod's ships are built from tiered block variants that carry **Tech components** in their construction cost — grinding them down returns Common Tech (Tech2x), Rare Tech (Tech4x), or Exotic Tech (Tech8x) 1:1 with what the block cost to build. A handful of ships also carry vanilla **Prototech** blocks (frames, panels, gyros, thrusters, etc.) — those don't reduce to a simple Tech component count (see note below), so they're listed separately as raw block counts.
+Many ships use tiered block variants containing **Tech components**; grinding them returns Common Tech (Tech2x), Rare Tech (Tech4x), or Exotic Tech (Tech8x) 1:1 with the construction cost. Some ships also carry vanilla **Prototech** blocks (frames, panels, gyros, thrusters, etc.). Those blocks do not reduce to a simple Tech component count (see note below), so the table lists raw block counts separately.
 
 | Ship | Faction | Tech salvage | Prototech blocks |
 |---|---|---|---|
@@ -74,7 +74,7 @@ Beyond ordinary block salvage, a large share of this mod's ships are built from 
 | Mandir (Trade Station) | ECHO | — | — |
 | Port Royal (Trade Station) | ECHO | — | — |
 
-**About Prototech:** these vanilla blocks (found on The Sword of Justice, Kraken, Trident, Bulk Freighter, Speartip, and Speartip-FG) don't grind back into their own component — most of their build components convert to a **Prototech Scrap** ingot instead, and the blocks have a reduced disassembly yield. Treat the counts above as "this ship has Prototech-tier hardware worth stripping," not as a precise salvage total.
+**About Prototech:** these vanilla blocks—found on The Sword of Justice, Kraken, Trident, Bulk Freighter, Speartip, and Speartip-FG—do not grind back into their own component. Most build components instead convert to a **Prototech Scrap** ingot, and the blocks have a reduced disassembly yield. The counts identify ships with Prototech-tier hardware worth stripping, not precise salvage totals.
 
 ## Risk and ownership
 
