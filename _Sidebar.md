@@ -26,6 +26,7 @@
 - [Weapons](Weapons)
 - [Loot and Salvage](Loot-and-Salvage)
 - [Spawning and Despawn](Spawning-and-Despawn)
+- [Changelog](Changelog)
 
 **Mechanics**
 - [WeaponCore](WeaponCore)
