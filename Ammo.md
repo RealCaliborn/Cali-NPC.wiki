@@ -19,6 +19,18 @@ A weapon's "Damage / ammunition" description on the Weapons page describes its r
 
 A smaller number of weapons automatically cycle through more than one round as part of their own normal firing sequence — a mix of tracer, armor-piercing, and high-explosive shots fired in a repeating pattern, for example, rather than a single unchanging round. This is a real part of how those weapons fire, distinct from an impact effect, and is reflected in their listed damage as an average across the cycle.
 
+## Shooting down ordnance
+
+Guided ordnance is not guaranteed to reach you. Missiles, torpedoes, deployed drones, and even the heavier explosive gun shells carry hit points, so **point-defense weapons can destroy them in flight** before they detonate. This cuts both ways: an enemy formation's point-defense screen (PDT Point Defense Turrets, Discoball Laser AMS, and the dual-role autocannons/CIWS) will shoot down *your* torpedoes and missiles, and your own point defense will thin out theirs.
+
+How survivable a piece of ordnance is depends on its hit points:
+
+- **Trivially intercepted (1–3 HP):** M-2 Destroyer missiles (1), M-8 Destroyer missiles (3), Archer and Swarmer sub-missiles (1–2). A single point-defense mount clears these reliably.
+- **Need focused fire (10–40 HP):** M-1 Torpedoes (26), Shiva nuclear torpedoes (30), Moray mines (10), and the heavy HE/cluster shells from the 300–500 mm guns (10–18).
+- **Very tough (300 HP):** the Guardian AI drone — sustained point defense will eventually kill one, but a single mount will not.
+
+Energy beams (all the lasers and ion beams) are hitscan and have nothing to intercept — point defense does nothing against them. A beam-heavy attacker is therefore harder to screen against than a missile boat, and your own beams punch through an enemy point-defense screen that would eat your torpedoes.
+
 ## Falloff
 
 A few weapon families — most notably the railgun family and the Discoball Laser AMS — lose damage the farther their shot travels, down to a fraction of their close-range output by the time they reach maximum range. This is noted directly on the [Weapons](Weapons) page for any weapon it applies to. Most weapons hold their full listed damage across their entire range.

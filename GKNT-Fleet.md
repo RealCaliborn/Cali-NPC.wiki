@@ -46,12 +46,12 @@ The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in
 
 **Specs:** Large-grid ship, 2,194 blocks, single Remote Control; shield fitted at spawn (no built-in shields). Carries a jump drive, the only Golden Knights ship that does.
 
-**Role / tier:** capital flagship, **C tier** by measured firepower (**96,480 known DPS, several mounts still unverified**), but the encounter treats it as boss-tier. It has its own spacing rule, separate from the shared one used by Poseidon's Wrath's Trident and Void Walkers' Kraken/Leviathan: a second Sword of Justice won't spawn nearby, yet it doesn't coordinate with the other factions' bosses at all, so a Trident or Kraken encounter can still turn up independently at the same time. Its Poseidon's Wrath-style standoff-capital autopilot favors railguns and guided weapons over close-range brawling; exact engagement distances are unverified. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
+**Role / tier:** capital flagship, **C tier** by measured firepower (**94,800 known DPS, several mounts still unverified**), but the encounter treats it as boss-tier. Its 4 Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total. It has its own spacing rule, separate from the shared one used by Poseidon's Wrath's Trident and Void Walkers' Kraken/Leviathan: a second Sword of Justice won't spawn nearby, yet it doesn't coordinate with the other factions' bosses at all, so a Trident or Kraken encounter can still turn up independently at the same time. Its Poseidon's Wrath-style standoff-capital autopilot favors railguns and guided weapons over close-range brawling; exact engagement distances are unverified. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
 
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|
 | T1 PDX Laser | 16 | 2,500 m | Energy beam | 9,600 |
-| Discoball Laser AMS | 4 | 1,500 m | Energy beam | 1,680 |
+| Discoball Laser AMS *(point defense — missiles only, not counted)* | 4 | 1,500 m | Energy beam | — |
 | 150mm Railgun Turret | 4 | 4,000 m | Railgun ammunition | 24,000 |
 | Nova Strike Turret (3-barrel) | 4 | 4,500 m, will not engage inside 500 m | Plasma | 55,000 |
 | 75mm Railgun Turret | 2 | 3,000 m | Railgun | 6,200 |

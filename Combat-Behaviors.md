@@ -6,7 +6,7 @@ NPC ships do not all fly the same way. Their hull, weapons, and assigned encount
 
 ## Standoff gunships
 
-Standoff ships try to preserve a firing band instead of orbiting at point-blank range. Common bands are **2,000–2,250 m** and **3,500–3,750 m**. Lampreys point fixed MACs into the fight at 3.5–3.75 km; ThunderKraken and Hoplon hold at 2–2.25 km, close enough that their whole battery — not just their longest-ranged guns — can actually fire. Closing the range does not switch off their turrets—it changes which parts of the battery can join in.
+Standoff ships try to preserve a firing band instead of orbiting at point-blank range. Common bands are **2,000–2,250 m** and **3,500–3,750 m**. Lampreys point fixed MACs into the fight at 3.5–3.75 km; ThunderKraken and Hoplon hold at 2–2.25 km, close enough that their whole battery — not just their longest-ranged guns — can actually fire. Closing the range does not switch off their turrets—it changes which parts of the battery can join in. A ship's chosen band is set by its **ship-targeting** weapons; its point-defense mounts (PDT, Discoball AMS, Tetra) don't factor into the band because they never fire on ships in the first place — a short-ranged point-defense turret does not pull a ship into a closer brawl.
 
 ## Brawlers
 
@@ -22,7 +22,7 @@ Cargo traffic follows its route and generally treats combat as an interruption. 
 
 ## Target selection
 
-Combat ships acquire valid hostile player grids and characters, with weapon activation and line of sight able to begin an engagement. Turrets choose targets according to their own capabilities; large artillery, point defense, and fixed guns therefore contribute differently. Escorts can inherit the lead ship's attacker, so firing on the center of a formation may cause the entire group to commit.
+Combat ships acquire valid hostile player grids and characters, with weapon activation and line of sight able to begin an engagement. Turrets choose targets according to their own capabilities; large artillery, point defense, and fixed guns therefore contribute differently. In particular, dedicated point-defense mounts (the PDT Point Defense Turret, Discoball Laser AMS, and Tetra Interior Defense Laser) are configured to engage only incoming missiles, meteors, or boarders — they never fire on your ship, so they add nothing to a hull's anti-ship output regardless of their raw stats. Escorts can inherit the lead ship's attacker, so firing on the center of a formation may cause the entire group to commit.
 
 ## Retreat, jump, and coordination
 

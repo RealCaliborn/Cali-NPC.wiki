@@ -10,13 +10,13 @@ All BASS grids replenish their weapon systems during an encounter. Counts are in
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** sentinel, **D tier**, **Nominal: 6,000 · Sustained: 6,000 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, bringing its PDT turrets, PDX lasers, Gimbal Laser, and torpedoes into the fight. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
+**Role / tier:** sentinel, **D tier**, **Nominal: 3,600 · Sustained: 3,600 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, bringing its PDX lasers, Gimbal Laser, and torpedoes to bear. Its eight PDT turrets are point defense — they engage incoming missiles only and never fire on ships, so they add nothing to the DPS above. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
 
 **Ordnance:** 7× M-1 provide up to ~7,000,000 per coordinated launch on ~30 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| PDT Point Defense Turret | 8 | 1,000 m, minimum 50 m | Energy beam | 2,400 | 2,400 |
+| PDT Point Defense Turret *(point defense — missiles only, not counted)* | 8 | 1,000 m, minimum 50 m | Energy beam | — | — |
 | M-1 Torpedo | 7 | 10,000 m | Guided torpedo | — | — |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
 | T1 Gimbal Laser | 2 | 2,500 m | Energy beam | 1,200 | 1,200 |
@@ -31,11 +31,11 @@ The mixed battery gives broad coverage rather than a safe rear quarter. Salvage 
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** close-range sentinel, **D tier**, **Nominal: 19,260 · Sustained: 14,408 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, the same close-brawler range used by Sentinel-M.
+**Role / tier:** close-range sentinel, **D tier**, **Nominal: 16,860 · Sustained: 12,008 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, the same close-brawler range used by Sentinel-M. Its firepower is the Gladius Heavy Laser plus its PDX lasers; its eight PDT turrets are point defense (missiles only) and are not counted.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| PDT Point Defense Turret | 8 | 1,000 m, minimum 50 m | Energy beam | 2,400 | 2,400 |
+| PDT Point Defense Turret *(point defense — missiles only, not counted)* | 8 | 1,000 m, minimum 50 m | Energy beam | — | — |
 | EMP Turret | 4 | 750 m | Ion beam; negligible damage | 0 | 0 |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
 | Gladius Heavy Laser | 1 | Laser 2,500 m; ion 750 m | Dual energy beams | 14,460 | 9,608 |

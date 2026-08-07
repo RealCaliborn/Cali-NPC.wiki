@@ -10,14 +10,14 @@ VOID grids replenish weapons during active encounters. Numeric totals are contin
 
 **Specs:** Large-grid ship, ~10,750 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** capital boss, **S tier**, **Nominal: 2,844,374 · Sustained: 1,006,996 DPS**. Its battery spans the encounter: torpedoes open at **10,000 m**, the 500mm Gun Turret reaches **5,000 m**, and MACs and dense laser defense pressure the approach. The ship nevertheless closes to about **900 m** and breaks off beyond **1,000 m**, bringing its short-range batteries into the long-range fire. Each hit from its Paladin Cannons has a small constant chance to bypass a shield outright. A nuclear-tipped Casaba round from its 500mm Gun Turret releases shield-ignoring sub-munitions, making this rare round a real hard-counter to shield tanking. Two independent carrier bays each relaunch a paired Stingray/Chordata wing (up to four wing launches per bay, activating near 3 km), and an armor breach triggers a one-time call for one Mahi and two Lamprey B. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
+**Role / tier:** capital boss, **S tier**, **Nominal: 2,825,894 · Sustained: 998,768 DPS**. Its battery spans the encounter: torpedoes open at **10,000 m**, the 500mm Gun Turret reaches **5,000 m**, and MACs and dense laser fire pressure the approach. Its 44 Discoball Laser AMS mounts are point defense — they intercept incoming missiles, not ships, and are excluded from the total. The ship nevertheless closes to about **900 m** and breaks off beyond **1,000 m**, bringing its short-range batteries into the long-range fire. Each hit from its Paladin Cannons has a small constant chance to bypass a shield outright. A nuclear-tipped Casaba round from its 500mm Gun Turret releases shield-ignoring sub-munitions, making this rare round a real hard-counter to shield tanking. Two independent carrier bays each relaunch a paired Stingray/Chordata wing (up to four wing launches per bay, activating near 3 km), and an armor breach triggers a one-time call for one Mahi and two Lamprey B. Boss destruction may end in a large death explosion; disengage from the hull when it begins to fail.
 
 **Ordnance:** 46× M-1: up to ~46,000,000 per coordinated launch, ~30 s cycles; 8× M42: up to ~256,000 explosive or ~832,000 kinetic per coordinated salvo, then ~20 s reload; 20× Shiva: up to ~16,500,000, ~120 s cycles; 1× Guardian deploys a drone about every ~6.67 s (720-damage grouped-burst beam; ~10,000/10 m self-destruct).
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | M-1 Torpedo | 46 | 10,000 m | Guided torpedo | — | — |
-| Discoball Laser AMS | 44 | 1,500 m | Energy beam | 18,480 | 8,228 |
+| Discoball Laser AMS *(point defense — missiles only, not counted)* | 44 | 1,500 m | Energy beam | — | — |
 | Shiva Missile Pod | 20 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 | Gladius Heavy Laser | 16 | Laser 2,500 m; ion 750 m | Dual energy beams | 231,360 | 153,728 |
 | T1 PDX Laser | 16 | 2,500 m | Energy beam | 9,600 | 9,600 |
@@ -98,7 +98,7 @@ Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 
 **Specs:** Large-grid ship, ~1,400 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff ship, **A tier**, **Nominal: 516,430 known + TBD · Sustained: 33,520 known + TBD DPS**. It holds **3,500–3,750 m** and actively uses its fixed guns.
+**Role / tier:** standoff ship, **A tier**, **Nominal: 514,750 known + TBD · Sustained: 32,772 known + TBD DPS**. It holds **3,500–3,750 m** and actively uses its fixed guns. Its 4 Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total.
 
 **Ordnance:** 10× M-8 provide up to ~560,000 per coordinated burst, ~15 s cycles; 12× M-1 provide up to ~12,000,000 per coordinated launch, ~30 s cycles; 2× Shiva add up to ~1,650,000, ~120 s cycles.
 
@@ -109,7 +109,7 @@ Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 | M-8 Destroyer Launcher | 10 | 4,000 m | Guided missile | — | — |
 | Mark II MAC | 9 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 384,750 | 18,324 |
 | Railgun250mm (fixed) | 8 | 10,000 m | 250 mm, 32,500-damage slugs | 130,000 | 14,448 |
-| Discoball Laser AMS | 4 | 1,500 m | Energy beam | 1,680 | 748 |
+| Discoball Laser AMS *(point defense — missiles only, not counted)* | 4 | 1,500 m | Energy beam | — | — |
 | Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 
 Its bow-on fixed battery defines the threat. The 12× vanilla Large-Calibre Cannon mounts have a known fire rate (80/min, 12 s reload) but unsourced ammo damage, so their contribution stays TBD rather than guessed. MACs, torpedoes, railguns, power, and forward propulsion are valuable salvage.
@@ -122,7 +122,7 @@ Its bow-on fixed battery defines the threat. The 12× vanilla Large-Calibre Cann
 
 **Specs:** Large-grid ship, ~2,400 blocks; Shield system: yes—1 NPC-grade shield emitter and 2 controllers.
 
-**Role / tier:** heavy gunship, **B tier**, **Nominal: 276,606 · Sustained: 190,756 DPS**. Most variants hold about **2,000–2,250 m**; its solitary mayday variant closes to **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** heavy gunship, **B tier**, **Nominal: 271,566 · Sustained: 188,512 DPS**. Most variants hold about **2,000–2,250 m**; its solitary mayday variant closes to **900 m** and breaks off beyond **1,000 m**. Its 12 Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total.
 
 **Ordnance:** 8× M42 provide up to ~256,000 explosive or ~832,000 kinetic per coordinated 10-shot salvo, then ~20 s reload.
 
@@ -130,7 +130,7 @@ Its bow-on fixed battery defines the threat. The 12× vanilla Large-Calibre Cann
 |---|---:|---|---|---:|---:|
 | Interior Turret | 18 | 800 m | Rifle ammunition | 5,400 | 5,400 |
 | T2 Gimbal Laser Armored | 15 | 2,500 m | Energy beam | 36,000 | 36,000 |
-| Discoball Laser AMS | 12 | 1,500 m | Energy beam | 5,040 | 2,244 |
+| Discoball Laser AMS *(point defense — missiles only, not counted)* | 12 | 1,500 m | Energy beam | — | — |
 | M42 Archer Missile Pod | 8 | 10,000 m | Guided explosive missiles | — | — |
 | Slinger AC 150mm | 6 | 2,500 m | Autocannon ammunition | 12,000 | 12,000 |
 | 300mm Gun Turret | 2 | 4,000 m | AP shells | 34,000 | 34,000 |
@@ -164,17 +164,17 @@ MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable 
 
 ## StingBro
 
-*A beam rack with an organism wrapped around it.*
+*A point-defense picket with an organism wrapped around it.*
 
 **Specs:** Small-grid ship, ~1,350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** beam-saturation attacker, **D tier**, **Nominal: 22,000 known + TBD · Sustained: 11,924 known + TBD DPS**. Its thirty-two beam mounts create saturation rather than single-shot artillery pressure. Most variants close to about **400 m** and break off beyond **700 m**; one mayday-wave variant closes to **900 m** and breaks off beyond **1,000 m**.
+**Role / tier:** point-defense escort, **D tier**, **Nominal: 12,400 known + TBD · Sustained: 2,324 known + TBD DPS**. Its thirty-two beam mounts are **PDT point-defense turrets** — they engage incoming missiles and meteors only and never fire on ships, so they contribute nothing to its anti-ship damage. Its actual anti-ship armament is just four fixed 75 mm railguns; it functions as a missile-screening escort more than a direct attacker. It holds a **1,500–2,000 m** standoff band (engaging around 1,750 m), where its 75 mm railguns fire freely and it stays close enough to screen missiles for the ship it escorts. Note that this band is deliberately set above its PDT turrets' own 1,000 m reach — the standoff is keyed to its railguns and escort role, not to the point-defense mounts.
 
 **Ordnance:** 4× M-2 provide up to ~36,000 per coordinated launch, ~7 s cycles; 4× M-12 provide up to ~9,600 per coordinated two-shot burst, then ~6 s reload.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| PDT Point Defense Turret | 32 | 1,000 m, minimum 50 m | Energy beam | 9,600 | 9,600 |
+| PDT Point Defense Turret *(point defense — missiles only, not counted)* | 32 | 1,000 m, minimum 50 m | Energy beam | — | — |
 | M-12 Swarmer | 4 | Unresolved | Guided swarm missiles | — | — |
 | M-2 Destroyer Launcher | 4 | 2,000 m | Guided missile | — | — |
 | Railgun75mm (fixed) | 4 | 8,000 m | 75 mm railgun ammunition | 12,400 | 2,324 |
