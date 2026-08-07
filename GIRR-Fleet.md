@@ -25,7 +25,7 @@ GIRR weapon systems replenish during encounters. Numeric totals are continuous-f
 | Slinger AC 150mm | 6 | 2,500 m | Autocannon ammunition | 12,000 | 12,000 |
 | Tiger AC 150mm | 6 | 2,500 m | 150 mm shells | — | 8,046 |
 | 250mm Railgun Turret | 6 | 5,000 m | 250 mm, 32,500-damage slugs | 552,498 | 303,336 |
-| Discoball Laser AMS *(point defense — missiles only, not counted)* | 4 | 1,500 m | Energy beam | — | — |
+| Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — | — |
 | 500mm Gun Turret | 4 | 5,000 m main gun; 1,200 m gatlings | AP shells | 664,000 | 35,428 |
 | Slinger AC 150mm | 4 | 2,500 m | Autocannon ammunition | 8,000 | 8,000 |
 | Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | 57,840 | 38,432 |
@@ -54,7 +54,7 @@ Exact armor distribution is unverified. Salvage priorities are the heavy artille
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Discoball Laser AMS *(point defense — missiles only, not counted)* | 20 | 1,500 m | Energy beam | — | — |
+| Discoball Laser AMS *(point defense)* | 20 | 1,500 m | Energy beam | — | — |
 | Heavy Bolter | 20 | 3,000 m | Bolter ammunition | 412,500 | 61,880 |
 | M-1 Torpedo | 16 | 10,000 m | Guided torpedo | — | — |
 | Railgun250mm (fixed) | 8 | 10,000 m | 250 mm, 32,500-damage slugs | 130,000 | 14,448 |
@@ -88,7 +88,7 @@ Heavy weapons, torpedoes, power, and jump/propulsion components dominate salvage
 | T3 Fixed Laser | 8 | 2,500 m | Fixed energy beam | 57,600 | 38,400 |
 | Interior Turret | 6 | 800 m | Rifle ammunition | 1,800 | 1,800 |
 | 203mm Gun Turret | 5 | 3,500 m | AP/HE shells | 20,000 | 16,665 |
-| Tetra Interior Defense Laser *(point defense/anti-personnel — not counted)* | 4 | 1,000 m | Energy beam | — | — |
+| Tetra Interior Defense Laser *(point defense)* | 4 | 1,000 m | Energy beam | — | — |
 | Railgun250mm (fixed) | 4 | 10,000 m | 250 mm, 32,500-damage slugs | 65,000 | 7,224 |
 | Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Dual energy beams | 28,920 | 19,216 |
 | 250mm Railgun Turret | 2 | 5,000 m | 250 mm, 32,500-damage slugs | 184,166 | 101,112 |
@@ -113,7 +113,7 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 |---|---:|---|---|---:|---:|
 | Heavy Bolter | 7 | 3,000 m | Bolter ammunition | 144,375 | 21,658 |
 | Interior Turret | 6 | 800 m | Rifle ammunition | 1,800 | 1,800 |
-| PDT Point Defense Turret *(point defense — missiles only, not counted)* | 6 | 1,000 m, minimum 50 m | Energy beam | — | — |
+| PDT Point Defense Turret *(point defense)* | 6 | 1,000 m, minimum 50 m | Energy beam | — | — |
 | T2 Gimbal Laser Armored | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
 | 203mm Gun Turret | 2 | 3,500 m | AP/HE shells | 8,000 | 6,666 |
 | Mark 15 Breakwater (3-barrel) | 2 | 5,500 m | Heavy railgun ammunition | 116,250 | 116,250 |
@@ -134,12 +134,12 @@ The railguns, MACs, bolters, and large-grid utility blocks make strong salvage t
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Discoball Laser AMS *(point defense — missiles only, not counted)* | 8 | 1,500 m | Energy beam | — | — |
+| Discoball Laser AMS *(point defense)* | 8 | 1,500 m | Energy beam | — | — |
 | Tiger AC 150mm | 8 | 2,500 m | 150 mm shells | — | 10,728 |
 | T3 Fixed Laser | 4 | 2,500 m | Fixed energy beam | 28,800 | 19,200 |
 | Crouching Tiger AC 150mm | 4 | 2,500 m | 150 mm shells | — | 5,364 |
 | 300mm Gun Turret | 2 | 4,000 m | AP shells | 34,000 | 34,000 |
-| Tetra Interior Defense Laser *(point defense/anti-personnel — not counted)* | 2 | 1,000 m | Energy beam | — | — |
+| Tetra Interior Defense Laser *(point defense)* | 2 | 1,000 m | Energy beam | — | — |
 
 The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks.
 
@@ -182,9 +182,9 @@ The hauler hull carries 1× capital MAC cannon (Mark IX MAC), which is flagged f
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Discoball Laser AMS *(point defense — missiles only, not counted)* | 4 | 1,500 m | Energy beam | — | — |
+| Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — | — |
 | T2 Fixed Laser | 6 | 2,500 m | Energy beam | 14,400 | 14,400 |
-| PDT Point Defense Turret *(point defense — missiles only, not counted)* | 2 | 1,000 m, minimum 50 m | Energy beam | — | — |
+| PDT Point Defense Turret *(point defense)* | 2 | 1,000 m, minimum 50 m | Energy beam | — | — |
 | T2 Gimbal Laser Armored | 1 | 2,500 m | Energy beam | 2,400 | 2,400 |
 
 This laser platform, with AMS and fixed beam mounts, is disguised as an object of interest. The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks. Laser and power components are the salvage highlights, but expect the encounter to expand before treating the field as secure.
@@ -244,7 +244,7 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| PDT Point Defense Turret *(point defense — missiles only, not counted)* | 4 | 1,000 m, minimum 50 m | Energy beam | — | — |
+| PDT Point Defense Turret *(point defense)* | 4 | 1,000 m, minimum 50 m | Energy beam | — | — |
 | Railgun250mm (fixed) | 4 | 10,000 m | 250 mm, 32,500-damage slugs | 65,000 | 7,224 |
 
 The hull carries laser-resistant heavy armor plating, with about 95% energy and 82% kinetic damage reduction on those blocks. Beam weapons, railguns, and power are its limited salvage value.

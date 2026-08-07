@@ -51,7 +51,7 @@ The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in
 | Weapon | Count | Maximum range | Ammunition | DPS contribution |
 |---|---:|---|---|---:|
 | T1 PDX Laser | 16 | 2,500 m | Energy beam | 9,600 |
-| Discoball Laser AMS *(point defense — missiles only, not counted)* | 4 | 1,500 m | Energy beam | — |
+| Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — |
 | 150mm Railgun Turret | 4 | 4,000 m | Railgun ammunition | 24,000 |
 | Nova Strike Turret (3-barrel) | 4 | 4,500 m, will not engage inside 500 m | Plasma | 55,000 |
 | 75mm Railgun Turret | 2 | 3,000 m | Railgun | 6,200 |

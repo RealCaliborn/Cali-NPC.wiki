@@ -17,7 +17,7 @@ VOID grids replenish weapons during active encounters. Numeric totals are contin
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | M-1 Torpedo | 46 | 10,000 m | Guided torpedo | — | — |
-| Discoball Laser AMS *(point defense — missiles only, not counted)* | 44 | 1,500 m | Energy beam | — | — |
+| Discoball Laser AMS *(point defense)* | 44 | 1,500 m | Energy beam | — | — |
 | Shiva Missile Pod | 20 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 | Gladius Heavy Laser | 16 | Laser 2,500 m; ion 750 m | Dual energy beams | 231,360 | 153,728 |
 | T1 PDX Laser | 16 | 2,500 m | Energy beam | 9,600 | 9,600 |
@@ -109,7 +109,7 @@ Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 | M-8 Destroyer Launcher | 10 | 4,000 m | Guided missile | — | — |
 | Mark II MAC | 9 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 384,750 | 18,324 |
 | Railgun250mm (fixed) | 8 | 10,000 m | 250 mm, 32,500-damage slugs | 130,000 | 14,448 |
-| Discoball Laser AMS *(point defense — missiles only, not counted)* | 4 | 1,500 m | Energy beam | — | — |
+| Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — | — |
 | Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 
 Its bow-on fixed battery defines the threat. The 12× vanilla Large-Calibre Cannon mounts have a known fire rate (80/min, 12 s reload) but unsourced ammo damage, so their contribution stays TBD rather than guessed. MACs, torpedoes, railguns, power, and forward propulsion are valuable salvage.
@@ -130,7 +130,7 @@ Its bow-on fixed battery defines the threat. The 12× vanilla Large-Calibre Cann
 |---|---:|---|---|---:|---:|
 | Interior Turret | 18 | 800 m | Rifle ammunition | 5,400 | 5,400 |
 | T2 Gimbal Laser Armored | 15 | 2,500 m | Energy beam | 36,000 | 36,000 |
-| Discoball Laser AMS *(point defense — missiles only, not counted)* | 12 | 1,500 m | Energy beam | — | — |
+| Discoball Laser AMS *(point defense)* | 12 | 1,500 m | Energy beam | — | — |
 | M42 Archer Missile Pod | 8 | 10,000 m | Guided explosive missiles | — | — |
 | Slinger AC 150mm | 6 | 2,500 m | Autocannon ammunition | 12,000 | 12,000 |
 | 300mm Gun Turret | 2 | 4,000 m | AP shells | 34,000 | 34,000 |
@@ -174,7 +174,7 @@ MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable 
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| PDT Point Defense Turret *(point defense — missiles only, not counted)* | 32 | 1,000 m, minimum 50 m | Energy beam | — | — |
+| PDT Point Defense Turret *(point defense)* | 32 | 1,000 m, minimum 50 m | Energy beam | — | — |
 | M-12 Swarmer | 4 | Unresolved | Guided swarm missiles | — | — |
 | M-2 Destroyer Launcher | 4 | 2,000 m | Guided missile | — | — |
 | Railgun75mm (fixed) | 4 | 8,000 m | 75 mm railgun ammunition | 12,400 | 2,324 |

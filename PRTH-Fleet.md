@@ -121,7 +121,7 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 **Role / tier:** armed freighter, **C tier**, **Nominal: 148,414 · Sustained: 134,947 DPS**. Its 2 Tetra Interior Defense Laser mounts are point defense/anti-personnel (never fire on ships) and are excluded from the total.
 
-**Ordnance:** 6× M58 provide full-size salvos up to ~72,000 explosive or ~144,000 kinetic (small-grid `_S` equivalents: ~42,000/~67,200), and 1× M42 provides up to ~32,000 explosive or ~104,000 kinetic; each uses a 10-shot salvo followed by ~20 s reload.
+**Ordnance:** 6× M58 provide full-size salvos up to ~72,000 explosive or ~144,000 kinetic (small-grid equivalents: ~42,000/~67,200), and 1× M42 provides up to ~32,000 explosive or ~104,000 kinetic; each uses a 10-shot salvo followed by ~20 s reload.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -129,7 +129,7 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 | Crouching Tiger AC 150mm | 4 | 2,500 m | 150 mm shells | — | 5,364 |
 | Interior Turret | 3 | 800 m | Rifle ammunition | 900 | 900 |
 | MA Blister Turret | 2 | 1,250 m | 30 mm shells | 19,200 | 6,400 |
-| Tetra Interior Defense Laser *(point defense/anti-personnel — not counted)* | 2 | 1,000 m | Energy beam | — | — |
+| Tetra Interior Defense Laser *(point defense)* | 2 | 1,000 m | Energy beam | — | — |
 | Mark 15 Breakwater (3-barrel) | 2 | 5,500 m | Heavy railgun ammunition | 116,250 | 116,250 |
 | 203mm Gun Turret | 1 | 3,500 m | AP/HE shells | 4,000 | 3,333 |
 | T1 PDX Laser | 1 | 2,500 m | Energy beam | 600 | 600 |

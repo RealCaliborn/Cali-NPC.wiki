@@ -16,7 +16,7 @@ All BASS grids replenish their weapon systems during an encounter. Counts are in
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| PDT Point Defense Turret *(point defense — missiles only, not counted)* | 8 | 1,000 m, minimum 50 m | Energy beam | — | — |
+| PDT Point Defense Turret *(point defense)* | 8 | 1,000 m, minimum 50 m | Energy beam | — | — |
 | M-1 Torpedo | 7 | 10,000 m | Guided torpedo | — | — |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
 | T1 Gimbal Laser | 2 | 2,500 m | Energy beam | 1,200 | 1,200 |
@@ -35,7 +35,7 @@ The mixed battery gives broad coverage rather than a safe rear quarter. Salvage 
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| PDT Point Defense Turret *(point defense — missiles only, not counted)* | 8 | 1,000 m, minimum 50 m | Energy beam | — | — |
+| PDT Point Defense Turret *(point defense)* | 8 | 1,000 m, minimum 50 m | Energy beam | — | — |
 | EMP Turret | 4 | 750 m | Ion beam; negligible damage | 0 | 0 |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
 | Gladius Heavy Laser | 1 | Laser 2,500 m; ion 750 m | Dual energy beams | 14,460 | 9,608 |
