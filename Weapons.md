@@ -51,82 +51,82 @@ On top of that condition-based chance, WeaponCore ammunition can have a fixed sh
 
 ## Beams
 
-| In-game weapon | Targets | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition | Practical counterplay |
-|---|---|---:|---:|---:|---:|---|---|
-| T1 PDX Laser / T1 Gimbal Laser (+ Armored variant) | Ships + point defense | 2,500 m | 600 | 600 | 10x | Hitscan laser beam; energy-fed; also intercepts missiles/meteors, but does fire on ships | Use armor, angle, cover, and range. |
-| PDX Laser T2 / T2 Fixed Laser / T2 Gimbal Laser (+ Armored variant) | Ships | 2,500 m | 2,400 | 2,400 | 10x | Continuous energy beam | Deny a stable forward pass. |
-| PDT Point Defense Turret | **Point defense only** | 1,000 m (min 50 m) | 300 | 300 | 10x (moot) | Hitscan laser; targets projectiles/meteors only — never fires on ships. | Shoots down your missiles/torpedoes; no threat to your hull. Use guns or beams. |
-| T3 Fixed Laser | Ships | 2,500 m | 7,200 | 4,800 | 10x | Fixed energy beam | Move off the nose and damage attitude control. |
-| Guardian T4 Beam (5-barrel) | Ships | 2,500 m | 72,000 | 24,000 | 10x | Continuous energy beam; the heaviest beam mount in the fleet | Use armor, angle, cover, and range. |
-| Discoball Laser AMS | **Point defense only** | 1,500 m | 420 | 187 | baseline | Continuous energy beam; "AMS" is literal — targets projectiles/meteors only, never ships. | Screens the ship against your guided ordnance; no threat to your hull. Use guns or beams. |
-| Tetra Interior Defense Laser | **Point defense / anti-personnel** | 1,000 m | 50 | 50 | 10x (moot) | Energy beam; targets projectiles/meteors/characters only — never fires on ships. | No threat to your hull; intercepts missiles and is a boarding hazard. |
-| Ion Cannon | Ships | 2,500 m | 2,400 | 2,400 | 8x | Ion beam | Use cover and do not linger in merchant defensive arcs. |
-| Gladius Heavy Laser | Ships | Laser 2,500 m; ion 750 m | 14,460 | 9,608 | 10x (laser) / 50x (ion) | Twin-muzzle laser beam (2 concurrent barrels) plus a single ion beam; burst-cycle combined figure | Use armor, cover, angle, and range. |
-| EX1 - Beam Cannon *(not currently used)* | Ships | 3,000 m | 7,200 | 3,600 | baseline | Continuous energy beam; 4 s firing window per 4 s reload (50% duty cycle) | Cannot track anything faster than ~70 m/s relative — trivially outrun or juke. |
-| XB1 - Beam Battery *(not currently used)* | Ships | 2,500 m | 3,600 | 1,800 | baseline | Continuous energy beam; 5 s firing window per 5 s reload (50% duty cycle) | Its reload window is a safe re-engage point; also targets exposed crew directly. |
-| XB3 - Beam Battery *(not currently used)* | Ships | 4,000 m | 21,600 | 10,800 | baseline | Continuous energy beam, 3 concurrent muzzles; 10 s firing window per 10 s reload (50% duty cycle) | Ignores targets under 10 m in size (fighters, missiles, most small-grid craft) entirely. |
-| EX1 - Point Defense *(not currently used)* | **Point defense only** | 800 m | 600 | 600 | baseline | Continuous energy beam; targets projectiles/meteors only, cannot engage grids or characters | Irrelevant to direct ship-to-ship combat; a pure missile/meteor point-defense picket. |
+| In-game weapon | Targets | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition |
+|---|---|---:|---:|---:|---:|---|
+| T1 PDX Laser / T1 Gimbal Laser (+ Armored variant) | Ships + point defense | 2,500 m | 600 | 600 | 10x | Hitscan laser beam; energy-fed; also intercepts missiles/meteors, but does fire on ships |
+| PDX Laser T2 / T2 Fixed Laser / T2 Gimbal Laser (+ Armored variant) | Ships | 2,500 m | 2,400 | 2,400 | 10x | Continuous energy beam |
+| PDT Point Defense Turret | **Point defense only** | 1,000 m (min 50 m) | 300 | 300 | 10x (moot) | Hitscan laser; targets projectiles/meteors only — never fires on ships. |
+| T3 Fixed Laser | Ships | 2,500 m | 7,200 | 4,800 | 10x | Fixed energy beam |
+| Guardian T4 Beam (5-barrel) | Ships | 2,500 m | 72,000 | 24,000 | 10x | Continuous energy beam; the heaviest beam mount in the fleet |
+| Discoball Laser AMS | **Point defense only** | 1,500 m | 420 | 187 | baseline | Continuous energy beam; "AMS" is literal — targets projectiles/meteors only, never ships. |
+| Tetra Interior Defense Laser | **Point defense / anti-personnel** | 1,000 m | 50 | 50 | 10x (moot) | Energy beam; targets projectiles/meteors/characters only — never fires on ships. |
+| Ion Cannon | Ships | 2,500 m | 2,400 | 2,400 | 8x | Ion beam |
+| Gladius Heavy Laser | Ships | Laser 2,500 m; ion 750 m | 14,460 | 9,608 | 10x (laser) / 50x (ion) | Twin-muzzle laser beam (2 concurrent barrels) plus a single ion beam; burst-cycle combined figure |
+| EX1 - Beam Cannon *(not currently used)* | Ships | 3,000 m | 7,200 | 3,600 | baseline | Continuous energy beam; 4 s firing window per 4 s reload (50% duty cycle) |
+| XB1 - Beam Battery *(not currently used)* | Ships | 2,500 m | 3,600 | 1,800 | baseline | Continuous energy beam; 5 s firing window per 5 s reload (50% duty cycle) |
+| XB3 - Beam Battery *(not currently used)* | Ships | 4,000 m | 21,600 | 10,800 | baseline | Continuous energy beam, 3 concurrent muzzles; 10 s firing window per 10 s reload (50% duty cycle) |
+| EX1 - Point Defense *(not currently used)* | **Point defense only** | 800 m | 600 | 600 | baseline | Continuous energy beam; targets projectiles/meteors only, cannot engage grids or characters |
 
 ## Energy bolts
 
-| In-game weapon | Targets | Maximum range | DPS each | vs Shields | Damage / ammunition | Practical counterplay |
-|---|---|---:|---:|---:|---|---|
-| XP1 - Laser Turret | Ships | 800 m | 400 | baseline | Energy-bolt projectile; burst-cycle rate | Keep Stingbaby swarms outside their overlapping short arcs; dodge projectile fire. |
-| EX-Blaster | Ships | 1,200 m | 1,385† | baseline | Energy-bolt projectile; 250 damage per bolt (this is the anti-ship EX-Blaster, distinct from the point-defense-only "EX1 - Point Defense") | Change vector and deny close fighter passes. |
-| XB1 - Pulse Battery *(not currently used)* | Ships | 2,500 m | 1,500† | baseline | Energy-bolt projectile; 3,000-damage bolt + 500 splash (2 m); two-shot magazine then a 3 s reload | Only fires twice before a passive window — press the advantage during its downtime. |
-| XB3 - Pulse Battery *(not currently used)* | Ships | 4,000 m | 2,609† | baseline | Energy-bolt projectile; 10,000-damage bolt (5 m spread); three-shot magazine then a 10 s reload | Brutal duty cycle — fully idle for 10 s after every 3-shot burst; ignores targets under 10 m. |
-| Nova Strike Turret (3-barrel) | Ships | 4,500 m, will not engage inside 500 m | 13,750 | 9x | Plasma projectile | Get inside its 500 m minimum range and it cannot fire back; otherwise maneuver and avoid clustering armor around critical blocks. |
-| Fixed 10MJ Plasma Cannon | Ships | Unresolved | TBD | 3x | Plasma ammunition; its fire-rate/burst configuration produces no stable DPS value | Treat fighter passes as dangerous regardless. |
+| In-game weapon | Targets | Maximum range | DPS each | vs Shields | Damage / ammunition |
+|---|---|---:|---:|---:|---|
+| XP1 - Laser Turret | Ships | 800 m | 400 | baseline | Energy-bolt projectile; burst-cycle rate |
+| EX-Blaster | Ships | 1,200 m | 1,385† | baseline | Energy-bolt projectile; 250 damage per bolt (this is the anti-ship EX-Blaster, distinct from the point-defense-only "EX1 - Point Defense") |
+| XB1 - Pulse Battery *(not currently used)* | Ships | 2,500 m | 1,500† | baseline | Energy-bolt projectile; 3,000-damage bolt + 500 splash (2 m); two-shot magazine then a 3 s reload |
+| XB3 - Pulse Battery *(not currently used)* | Ships | 4,000 m | 2,609† | baseline | Energy-bolt projectile; 10,000-damage bolt (5 m spread); three-shot magazine then a 10 s reload |
+| Nova Strike Turret (3-barrel) | Ships | 4,500 m, will not engage inside 500 m | 13,750 | 9x | Plasma projectile |
+| Fixed 10MJ Plasma Cannon | Ships | Unresolved | TBD | 3x | Plasma ammunition; its fire-rate/burst configuration produces no stable DPS value |
 
 † These weapons cycle between a firing burst and a reload/recharge window; the figure shown is the sustained (real average) rate. Burst-only (nominal) DPS: EX-Blaster 2,000, XB1 Pulse Battery 6,000, XB3 Pulse Battery 20,000.
 
 ## Ballistic cannon
 
-| In-game weapon | Targets | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition | Practical counterplay |
-|---|---|---:|---:|---:|---:|---|---|
-| 100mm Gun Turret | Ships + point defense | 2,500 m | ~150 | ~150 | 4x | Shells plus short-range flak; flak's own contribution is not included in this figure | Maneuver against shells and expect flak near the ship. |
-| 203mm Gun Turret / 203mm Single Gun Turret *(not currently used)* | Ships + point defense | 3,500 m (AP/HE ammo travels to 8,000 m) | 4,000 (AP) | ~3,333 | 1.5x (AP) / 4x (HE/flak) | AP shell (headline); HE flak-fuze and impact-fuze rounds also selectable | Spread critical systems against explosive splash; maneuver against AP fire. |
-| 203mm Howitzer (fixed) / BD203mm Howitzer Turret *(both not currently used)* | Ships | Fixed: ammo travels up to 20,000 m (HE) / 3,500 m (flak); turret AI targets to 5,000 m | Unresolved | TBD | 4x (HE) / 3x (flak) | Variable-charge, unguided carrier shells spawn staged submunitions and up to 50 fragments; actual damage depends on how much of the chain connects | Deny line of sight. The fixed mount can lob HE far beyond normal weapon range; the turret itself only acquires targets within 5 km. |
-| 300mm Gun Turret | Ships | 4,000 m | 17,000 | 17,000 | 1.5x (AP) / 6x (HE) | AP shell | Avoid steady straight-line approaches. |
-| 400mm Gun Turret | Ships | 5,000 m | 55,000 | 55,000 | baseline–6x (round-dependent) | AP shell | Use mobility and cover; prioritize the turret on capital hulls. |
-| 500mm Gun Turret (main gun + 2 point-defense gatlings) | Ships + point defense | 5,000 m main gun; 1,200 m gatlings | 166,000 | 8,857 | 1.5x–10x (round-dependent)¹ | AP shell (main gun engages ships; its two gatling sub-turrets also intercept ordnance) | Never approach a boss on a constant vector. |
-| Slinger AC 150mm | Ships | 2,500 m | 2,000 | 2,000 | baseline | Autocannon ammunition | Do not trade sustained broadsides inside its range. |
-| Tiger AC 150mm / Crouching Tiger AC 150mm | Ships | 2,500 m | — | 1,341 | baseline | Unguided 150 mm shells; four-round bursts with cooling/reload pauses — the burst-cycle figure is the real sustained rate | Dodge the unguided fire or stay outside its range. |
-| Tiger AC 30mm *(not currently used)* | Ships | 1,500 m (ammo travels to 2,000 m) | 16,000 | 561 | 1.5x | Unguided 30 mm shells; four-round bursts with cooling/reload pauses — the burst-cycle figure is the real sustained rate | Dodge the unguided fire or stay outside its range. |
-| MA Blister Turret family | Ships + point defense | 1,250 m | 9,600 | 3,200 | 1.5x | Unguided 30 mm shells | Dodge or outrange the short autocannon envelope. |
-| The Spicy Meatball Turret | Ships + point defense | 1,250 m | 28,800 | 28,800 | 1.5x | Unguided 30 mm shells; three independent barrels fire concurrently, continuously (no burst-reload gap) | High continuous DPS at close range — use cover and avoid lingering within its envelope. |
-| Heavy Bolter | Ships | 3,000 m | 20,625 | 3,094 | 1.3x | Bolter ammunition; eight-round bursts | Range control or fast focus fire prevents the bank from accumulating damage. |
-| Paladin Cannon | Ships | 3,000 m | — | 2,788 | 7x² | Heavy cannon ammunition; burst-cycle figure | Stay beyond the brawler envelope or disable it early. |
-| 30mm AutoCannon Turret / 30mm AutoCannon (fixed) *(not currently used)* / 30mm AutoCannon Turret SG *(not currently used)* | Ships + point defense | 1,200 m | 500 | 500 | 0.5x–1.2x (round-dependent) | Light cannon ammunition; all three mounts (turreted, fixed, alternate-model turret) share identical stats | Stay outside its short envelope or suppress the mount. |
-| 30mm CIWS Turret | Ships + point defense | 1,200 m | 5,000 | 5,000 | 0.5x–1.2x (round-dependent) | Point-defense ammunition; despite the name it does engage ships, not just ordnance | It is short ranged but effective against light craft and incoming ordnance. |
-| M910 Rampart / M1024 ASW-AC 30mm (fixed fighter mount, encased variant) *(not currently used)* | Ships + point defense | 1,500 m (ammo travels to 3,000 m) | 1,080 | 1,080 | baseline | 180-damage HE rounds with a small 0.5 m splash; large-grid turret, small-grid turret, and fixed small-craft mount all share identical stats; engages ships as well as ordnance | Effective point-defense/anti-fighter gun; weak per-hit against armor. |
-| M870 Rampart *(not currently used)* | Ships + point defense | 1,250 m (ammo travels to 3,000 m) | 1,260 | 1,260 | baseline | Same 180-damage HE round as the M910 Rampart, in a higher-muzzle-count mount; engages ships as well as ordnance | Effective point-defense/anti-fighter gun; weak per-hit against armor. |
-| 30mm Rotary Cannon | Ships | 2,200 m | 2,500 | 2,500 | 1.2x | Fixed gatling mount; gatling ammunition | Move off the firing axis or remain outside its range. |
-| Gatling Gun / Turret | Ships | 800 m | 500 | 500 (fixed-gun figure; turret variant not separately modeled) | n/a (vanilla) | 25×184 mm NATO | Avoid hovering close to fighters or exposed station surfaces. |
-| Interior Turret | Ships + crew | 800 m | 300 | 300 | n/a (vanilla) | Rifle ammunition; vanilla interior turret, engages nearby grids and characters | A character and boarding hazard; remain behind cover. |
-| Large-Calibre Cannon (vanilla Autocannon) | Ships | Unresolved | TBD | TBD | n/a (vanilla) | Large-calibre shells; fire rate is 80 rounds/min with a 12 s reload, but ammo damage isn't in the available source data | Avoid a steady approach regardless. |
+| In-game weapon | Targets | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition |
+|---|---|---:|---:|---:|---:|---|
+| 100mm Gun Turret | Ships + point defense | 2,500 m | ~150 | ~150 | 4x | Shells plus short-range flak; flak's own contribution is not included in this figure |
+| 203mm Gun Turret / 203mm Single Gun Turret *(not currently used)* | Ships + point defense | 3,500 m (AP/HE ammo travels to 8,000 m) | 4,000 (AP) | ~3,333 | 1.5x (AP) / 4x (HE/flak) | AP shell (headline); HE flak-fuze and impact-fuze rounds also selectable |
+| 203mm Howitzer (fixed) / BD203mm Howitzer Turret *(both not currently used)* | Ships | Fixed: ammo travels up to 20,000 m (HE) / 3,500 m (flak); turret AI targets to 5,000 m | Unresolved | TBD | 4x (HE) / 3x (flak) | Variable-charge, unguided carrier shells spawn staged submunitions and up to 50 fragments; actual damage depends on how much of the chain connects |
+| 300mm Gun Turret | Ships | 4,000 m | 17,000 | 17,000 | 1.5x (AP) / 6x (HE) | AP shell |
+| 400mm Gun Turret | Ships | 5,000 m | 55,000 | 55,000 | baseline–6x (round-dependent) | AP shell |
+| 500mm Gun Turret (main gun + 2 point-defense gatlings) | Ships + point defense | 5,000 m main gun; 1,200 m gatlings | 166,000 | 8,857 | 1.5x–10x (round-dependent)¹ | AP shell (main gun engages ships; its two gatling sub-turrets also intercept ordnance) |
+| Slinger AC 150mm | Ships | 2,500 m | 2,000 | 2,000 | baseline | Autocannon ammunition |
+| Tiger AC 150mm / Crouching Tiger AC 150mm | Ships | 2,500 m | — | 1,341 | baseline | Unguided 150 mm shells; four-round bursts with cooling/reload pauses — the burst-cycle figure is the real sustained rate |
+| Tiger AC 30mm *(not currently used)* | Ships | 1,500 m (ammo travels to 2,000 m) | 16,000 | 561 | 1.5x | Unguided 30 mm shells; four-round bursts with cooling/reload pauses — the burst-cycle figure is the real sustained rate |
+| MA Blister Turret family | Ships + point defense | 1,250 m | 9,600 | 3,200 | 1.5x | Unguided 30 mm shells |
+| The Spicy Meatball Turret | Ships + point defense | 1,250 m | 28,800 | 28,800 | 1.5x | Unguided 30 mm shells; three independent barrels fire concurrently, continuously (no burst-reload gap) |
+| Heavy Bolter | Ships | 3,000 m | 20,625 | 3,094 | 1.3x | Bolter ammunition; eight-round bursts |
+| Paladin Cannon | Ships | 3,000 m | — | 2,788 | 7x² | Heavy cannon ammunition; burst-cycle figure |
+| 30mm AutoCannon Turret / 30mm AutoCannon (fixed) *(not currently used)* / 30mm AutoCannon Turret SG *(not currently used)* | Ships + point defense | 1,200 m | 500 | 500 | 0.5x–1.2x (round-dependent) | Light cannon ammunition; all three mounts (turreted, fixed, alternate-model turret) share identical stats |
+| 30mm CIWS Turret | Ships + point defense | 1,200 m | 5,000 | 5,000 | 0.5x–1.2x (round-dependent) | Point-defense ammunition; despite the name it does engage ships, not just ordnance |
+| M910 Rampart / M1024 ASW-AC 30mm (fixed fighter mount, encased variant) *(not currently used)* | Ships + point defense | 1,500 m (ammo travels to 3,000 m) | 1,080 | 1,080 | baseline | 180-damage HE rounds with a small 0.5 m splash; large-grid turret, small-grid turret, and fixed small-craft mount all share identical stats; engages ships as well as ordnance |
+| M870 Rampart *(not currently used)* | Ships + point defense | 1,250 m (ammo travels to 3,000 m) | 1,260 | 1,260 | baseline | Same 180-damage HE round as the M910 Rampart, in a higher-muzzle-count mount; engages ships as well as ordnance |
+| 30mm Rotary Cannon | Ships | 2,200 m | 2,500 | 2,500 | 1.2x | Fixed gatling mount; gatling ammunition |
+| Gatling Gun / Turret | Ships | 800 m | 500 | 500 (fixed-gun figure; turret variant not separately modeled) | n/a (vanilla) | 25×184 mm NATO |
+| Interior Turret | Ships + crew | 800 m | 300 | 300 | n/a (vanilla) | Rifle ammunition; vanilla interior turret, engages nearby grids and characters |
+| Large-Calibre Cannon (vanilla Autocannon) | Ships | Unresolved | TBD | TBD | n/a (vanilla) | Large-calibre shells; fire rate is 80 rounds/min with a 12 s reload, but ammo damage isn't in the available source data |
 
 ¹ The 500mm Gun Turret's rare nuclear-tipped Casaba round itself doesn't bypass shields on impact, but the moment it lands it triggers a chain of sub-munitions that do — including a real EMP field in the chain's final stage. Its standard AP and HE fire has no such effect.
 ² Paladin Cannon also carries a small, ~2% chance per hit to bypass a shield outright on top of everything above.
 
 ## Railguns, Coilguns & MACs
 
-| In-game weapon | Targets | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition | Practical counterplay |
-|---|---|---:|---:|---:|---:|---|---|
-| Mark 15 Breakwater (3-barrel) | Ships | 5,500 m | 58,125 | 58,125 | 1.5x–2.5x (round-dependent) | Heavy railgun ammunition | Avoid predictable vectors; use cover where available. |
-| Mark 40 Spitfire *(not currently used)* | Ships | 4,500 m (ammo travels to 8,500 m) | 7,500 | 6,000 | 1.5x (AP) | AP/HE/Guided-selectable coilgun ammunition; 6-round magazine then a 1.5 s reload; HE and Guided rounds trade direct damage for blast/fragment payload | Avoid predictable vectors; use cover where available. |
-| M66 Sentry *(not currently used)* | Ships + point defense | 3,500 m (ammo travels to 6,000 m) | 3,000 | 643 | baseline | AP coilgun ammunition, 6-round bursts with a 3.7 s reload pause; also carries a semi-smart anti-fighter/missile flak round | Exploit its reload window; dumb AP fire is dodgeable and PD-interceptable. |
-| 11A2R1 Deckgun | Ships | 4,000 m | 2,100 | 2,100 | 1.5x–2.5x (round-dependent) | Coilgun ammunition | Use the same anti-railgun movement: no constant vector. |
-| Mark II MAC | Ships | Map-wide (sync-distance cap) | 42,750 | ~2,036 | 4x–5x³ | 42,750-damage fixed MAC round; its one-round magazine produces a ~20 s reload after each shot | Force the hull to turn and spoil its bow-on solution. |
-| Mark IV MAC *(not currently used)* | Ships | Map-wide (sync-distance cap) | 42,750 | ~2,036 | 4x–5x³ | 42,750-damage fixed MAC round (Low Power); High Power selectable trades a slow charge for a ~256,700-effective fragment strike | Force the hull to turn and spoil its bow-on solution. |
-| Mark IX MAC | Ships | Map-wide (sync-distance cap) | 57,000 | ~934⁵ | 4x–5x³ | Fixed MAC ammunition; one shot followed by a ~60 s WeaponCore reload — the physical magazine contains three rounds, but it does not create a three-shot burst | Move laterally and attack the firing axis; damage forward aim or thrust. |
-| Series 8 MAC *(not currently used)* | Ships | Map-wide (sync-distance cap) | 400,000 | ~6,557 | 3x–4x⁴ | 400,000-damage fixed MAC round (Low Power) — the hardest-hitting weapon in the mod; High Power trades an even slower 61 s charge for a ~2,887,300-effective fragment strike | Force the hull to turn and spoil its bow-on solution; its charge cycle is long enough to punish any hesitation. |
-| Railgun250mm (fixed) | Ships | 10,000 m | 16,250 | 1,806 | 1.5x | 250 mm, 32,500-damage slug | Use lateral motion and distributed systems. |
-| 250mm Railgun Turret (4-hardpoint: 3 barrels + designator) | Ships | 5,000 m | 92,083 | 50,556 | 1.5x | 250 mm, 32,500-damage slug per barrel | Use lateral motion and distributed systems; this is the heaviest railgun mount in the fleet. |
-| Railgun150mm (fixed) | Ships | 10,000 m | 9,000 | 1,125 | 1.5x | Railgun ammunition | Nymph can snipe from far outside normal fighter range. |
-| 150mm Railgun Turret | Ships | 4,000 m | 6,000 | 3,000 | 1.5x | Railgun ammunition | Keep changing speed and heading. |
-| Railgun75mm (fixed) | Ships | 8,000 m | 3,100 | 581 | 1.5x | 75 mm railgun ammunition | Keep changing speed and heading. |
-| 75mm Railgun Turret | Ships | 3,000 m | 3,100 | 775 | 1.5x | 75 mm railgun ammunition | Keep changing speed and heading. |
+| In-game weapon | Targets | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition |
+|---|---|---:|---:|---:|---:|---|
+| Mark 15 Breakwater (3-barrel) | Ships | 5,500 m | 58,125 | 58,125 | 1.5x–2.5x (round-dependent) | Heavy railgun ammunition |
+| Mark 40 Spitfire *(not currently used)* | Ships | 4,500 m (ammo travels to 8,500 m) | 7,500 | 6,000 | 1.5x (AP) | AP/HE/Guided-selectable coilgun ammunition; 6-round magazine then a 1.5 s reload; HE and Guided rounds trade direct damage for blast/fragment payload |
+| M66 Sentry *(not currently used)* | Ships + point defense | 3,500 m (ammo travels to 6,000 m) | 3,000 | 643 | baseline | AP coilgun ammunition, 6-round bursts with a 3.7 s reload pause; also carries a semi-smart anti-fighter/missile flak round |
+| 11A2R1 Deckgun | Ships | 4,000 m | 2,100 | 2,100 | 1.5x–2.5x (round-dependent) | Coilgun ammunition |
+| Mark II MAC | Ships | Map-wide (sync-distance cap) | 42,750 | ~2,036 | 4x–5x³ | 42,750-damage fixed MAC round; its one-round magazine produces a ~20 s reload after each shot |
+| Mark IV MAC *(not currently used)* | Ships | Map-wide (sync-distance cap) | 42,750 | ~2,036 | 4x–5x³ | 42,750-damage fixed MAC round (Low Power); High Power selectable trades a slow charge for a ~256,700-effective fragment strike |
+| Mark IX MAC | Ships | Map-wide (sync-distance cap) | 57,000 | ~934⁵ | 4x–5x³ | Fixed MAC ammunition; one shot followed by a ~60 s WeaponCore reload — the physical magazine contains three rounds, but it does not create a three-shot burst |
+| Series 8 MAC *(not currently used)* | Ships | Map-wide (sync-distance cap) | 400,000 | ~6,557 | 3x–4x⁴ | 400,000-damage fixed MAC round (Low Power) — the hardest-hitting weapon in the mod; High Power trades an even slower 61 s charge for a ~2,887,300-effective fragment strike |
+| Railgun250mm (fixed) | Ships | 10,000 m | 16,250 | 1,806 | 1.5x | 250 mm, 32,500-damage slug |
+| 250mm Railgun Turret (4-hardpoint: 3 barrels + designator) | Ships | 5,000 m | 92,083 | 50,556 | 1.5x | 250 mm, 32,500-damage slug per barrel |
+| Railgun150mm (fixed) | Ships | 10,000 m | 9,000 | 1,125 | 1.5x | Railgun ammunition |
+| 150mm Railgun Turret | Ships | 4,000 m | 6,000 | 3,000 | 1.5x | Railgun ammunition |
+| Railgun75mm (fixed) | Ships | 8,000 m | 3,100 | 581 | 1.5x | 75 mm railgun ammunition |
+| 75mm Railgun Turret | Ships | 3,000 m | 3,100 | 775 | 1.5x | 75 mm railgun ammunition |
 
 *The 500mm Gun Turret is listed once, under Ballistic Cannon, since it's a conventional naval gun rather than a railgun or MAC, despite superficially similar naming.*
 
@@ -159,17 +159,17 @@ All ordnance below targets ships (guided at grids); none are point-defense mount
 
 ## Area & special
 
-| In-game weapon | Targets | Maximum range | DPS each | vs Shields | Damage / ammunition | Practical counterplay |
-|---|---|---:|---:|---:|---|---|
-| EMP Turret | Ships (ineffective) | 750 m | negligible | 50x | Short-range ion beam. Its EWAR effect is disabled, so it does not disrupt shields or power as an EMP; it still deals a tiny amount of ordinary ion damage with a 50x shield multiplier. Genuine EMP fields exist on the Shiva missile and the 500mm Casaba chain. | Stay outside its very short range. |
-| Armed warhead | Contact / proximity | Contact / proximity | Not rated | n/a | Area explosion | Do not linger beside crippled warhead-carrying hulls. |
-| "-Classified- Point Defense" (EXOD Point Defense) *(not currently used; likely non-functional)* | n/a | n/a | Not rated | n/a | The block exists in its source mod but has no matching WeaponCore definition bound to it — every other weapon in that mod has one, this one doesn't. Likely inert/WIP. | Don't mount it expecting it to fire; verify in-game before relying on it. |
+| In-game weapon | Targets | Maximum range | DPS each | vs Shields | Damage / ammunition |
+|---|---|---:|---:|---:|---|
+| EMP Turret | Ships (ineffective) | 750 m | negligible | 50x | Short-range ion beam. Its EWAR effect is disabled, so it does not disrupt shields or power as an EMP; it still deals a tiny amount of ordinary ion damage with a 50x shield multiplier. Genuine EMP fields exist on the Shiva missile and the 500mm Casaba chain. |
+| Armed warhead | Contact / proximity | Contact / proximity | Not rated | n/a | Area explosion |
+| "-Classified- Point Defense" (EXOD Point Defense) *(not currently used; likely non-functional)* | n/a | n/a | Not rated | n/a | The block exists in its source mod but has no matching WeaponCore definition bound to it — every other weapon in that mod has one, this one doesn't. Likely inert/WIP. |
 
 ## Drones
 
-| In-game weapon | Deployment cadence | Drone weapon | Drone firing pattern | Self-destruct hazard | Practical counterplay |
-|---|---|---|---|---|---|
-| Guardian AI Launcher | One persistent drone every ~6.67 s | 720-damage beam; vs Shields: 20x | Groups of up to 30 shots at up to 60/s, then ~5 s between groups; repeats while the drone lives | ~10,000 blast, 10 m radius, on death | Carrier/drone-bay mechanic, not launcher DPS. Each drone has 300 HP (shoot-down-able with sustained fire) and detonates on death — give it room. |
+| In-game weapon | Deployment cadence | Drone weapon | Drone firing pattern | Self-destruct hazard |
+|---|---|---|---|---|
+| Guardian AI Launcher | One persistent drone every ~6.67 s | 720-damage beam; vs Shields: 20x | Groups of up to 30 shots at up to 60/s, then ~5 s between groups; repeats while the drone lives | ~10,000 blast, 10 m radius, on death |
 
 ---
 
