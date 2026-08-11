@@ -27,3 +27,11 @@ Combat ships acquire valid hostile player grids and characters, with weapon acti
 ## Retreat, jump, and coordination
 
 Some encounter roles have jump-away or timed departure logic; merchant support and mayday responders may arrive or leave by jump. A ship opening distance is not always retreating—it may be restoring its firing band. Lead ships can call additional grids, and escorts share targeting information. ECHO calls can produce Golden Knight fighters; heavy Poseidon's Wrath and GIRR encounters can add combatants; Kraken coordinates nearby Stingbaby fighters. See [Spawning and Despawn](Spawning-and-Despawn) for persistence rules.
+
+## Disabled ships
+
+When a ship is knocked out of action — its control core destroyed, disabled, or cut off from power — it now goes still instead of flailing. Its gyros and thrusters cut out and its inertial dampeners switch on, so a dead hull settles in place rather than spinning at full speed or coasting off into deep space. This covers nearly every ship in the mod, from swarm fighters and cargo haulers to capital hulls; only a couple of single-purpose devices (such as GIRR's probe traps, which have their own scripted end) are excepted.
+
+A few of the heaviest combatants may instead detonate when disabled, taking their reactor and any warheads with them rather than leaving a pristine wreck. Most hulls simply stop and drift to rest, leaving a salvageable husk.
+
+This disabled-ship layer is self-contained and can be switched off mod-wide from a single value in the mod's files, in case a server ever encounters the rare Modular Encounters Systems crash tied to ships being destroyed. It is on by default.

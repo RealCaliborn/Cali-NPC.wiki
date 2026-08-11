@@ -4,6 +4,30 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.5.0 (2026-08-11)
+
+**Disabled ships behave, and station maydays no longer stall.**
+
+- **Disabled ships come to a stop.** When an NPC ship is knocked out of action, it now kills its spin and thrust and switches on dampeners instead of cartwheeling at full speed or drifting off into deep space. This now covers nearly every ship in the mod — swarm fighters, cargo haulers, patrols, and capital hulls — where before only a handful of heavy warships did it. See [Combat Behaviors](Combat-Behaviors#disabled-ships).
+- **Station mayday waves resolve faster.** A crippled attacker that has lost all of its weapons now stops counting toward a wave, so a disarmed straggler drifting out of reach no longer holds up the next wave. The time-based failsafe stays on as a backstop. See [Station Maydays](Station-Maydays#clearing-waves-and-rewards).
+- **Stuck-looking lulls are explained.** If a wave ever drags, the station now announces the time remaining until it auto-advances — matched to the encounter's difficulty — so a quiet moment reads as "hold the line," not "broken."
+- **Safety switch.** The whole disabled-ship system can be switched off mod-wide from a single value, in case a server ever hits a rare Modular Encounters Systems crash tied to ships being destroyed. On by default.
+
+## 3.4.1 (2026-08-10)
+
+**Station mayday fixes.**
+
+- Defended stations now spawn with working shields. A station calling for help was arriving effectively unshielded against fully shielded attackers and could be shredded almost immediately; it now holds the line long enough for the fight to matter.
+- Fixed mayday waves stalling on debris. Wreckage from a destroyed attacker could keep answering the station's "still fighting?" check and freeze wave progression; a per-encounter failsafe timer now forces the defense forward if a wave can't otherwise resolve.
+
+## 3.4.0 (2026-08-08)
+
+**Persistent boss escorts + a mod-wide fixed-weapon fix.**
+
+- Every capital boss — Void Walkers' Kraken, ThunderKraken, and Leviathan; Poseidon's Wrath's Trident; Gerry's Regiment's MRC07 — now maintains a live escort of two aggressive shield-breakers plus one anti-missile screen frigate, respawning indefinitely until the boss itself is destroyed. Expect a steady stream of replacements, with the boss calling out each one.
+- Fixed a mod-wide problem where many ships' fixed-mount weapons never fired. Hulls built around forward-facing MACs and railguns now actually bring them to bear.
+- Folded in the staged "3.3.2" tweaks: heavier boss reinforcement calls, and more variety in the Void Walkers' scream broadcasts.
+
 ## 3.3.2 (2026-08-06)
 
 **Heavier boss reinforcements.**
