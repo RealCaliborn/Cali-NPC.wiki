@@ -32,6 +32,9 @@ Both Workshop items are required:
 | [Weapons](Weapons) | Ranges, damage character, ammunition, and counterplay |
 | [Loot and Salvage](Loot-and-Salvage) | Reward objects, cargo, and practical salvage priorities |
 | [Spawning and Despawn](Spawning-and-Despawn) | Why encounters appear, change at arrival, replenish, persist, or leave |
+| [Faction Relations](Faction-Relations) | Who starts hostile or neutral, and how stances move |
+| [Reputation](Reputation) | How standing changes and what it gates |
+| [Trading](Trading) | Neutral-faction trade stations and how their stores work |
 | [Changelog](Changelog) | Version history |
 
 ## Under the hood
@@ -44,5 +47,6 @@ Technical reference for how the mod is built on Modular Encounters Systems and R
 | [Autopilot Profiles](Autopilot-Profiles) | The nine flight profiles and their engage, disengage, speed, and strafe values |
 | [Targeting and Detection](Targeting-and-Detection) | How ships detect and select targets, and why running dark does not hide you |
 | [Triggers and Actions](Triggers-and-Actions) | The event system behind chatter, maydays, reinforcements, reputation, and coordination |
+| [Spawn Manipulations](Spawn-Manipulations) | The on-spawn thrust, shield, and turret changes applied to every ship |
 
 Credits: Modular Encounters Systems by MeridiusIX.

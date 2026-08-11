@@ -25,6 +25,9 @@
 - [Danger Scale](Danger-Scale)
 - [Weapons](Weapons)
 - [Loot and Salvage](Loot-and-Salvage)
+- [Faction Relations](Faction-Relations)
+- [Reputation](Reputation)
+- [Trading](Trading)
 - [Spawning and Despawn](Spawning-and-Despawn)
 - [Changelog](Changelog)
 
@@ -38,3 +41,4 @@
 - [Autopilot Profiles](Autopilot-Profiles)
 - [Targeting and Detection](Targeting-and-Detection)
 - [Triggers and Actions](Triggers-and-Actions)
+- [Spawn Manipulations](Spawn-Manipulations)

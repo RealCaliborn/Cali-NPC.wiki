@@ -10,6 +10,17 @@ The mod supports space cargo, atmospheric cargo, lunar cargo, random space encou
 
 Multi-ship fights can begin with a lead grid and add escorts afterward. This is why the first radar contact may not show the full roster. Triggered arrivals are placed around the active encounter with safety checks; ECHO fighter support, for example, has confirmed arrival bands ranging from **500 to 2,500 m** depending on the response.
 
+## Threat scaling
+
+Most combat groups do not spawn blindly. Before a group is selected, the mod measures the total **threat score** of players within range and only offers the group if your strength falls inside its band. This is the spawn-side counterpart to the [Danger Scale](Danger-Scale): the Danger Scale describes how hard a ship hits once it arrives, while threat scaling decides which tier of ship you are eligible to face in the first place.
+
+The check is used on **215 spawn groups**, almost always measuring threat within **10,000 m** (`ThreatLevelCheckRange`). Each group sets a minimum and maximum threat score:
+
+- **Minimum threat** determines how strong you must be before a group appears. Common floors are `-1` (no floor, always eligible), then 250, 500, 750, 1,000, 2,000, 2,500, and 5,000 for the heaviest groups.
+- **Maximum threat** caps a group so it stops appearing once you outclass it. Common ceilings are `-1` (no ceiling), 249, 1,249, 1,999, 2,499, and 4,999.
+
+Because groups tile these bands, a lightly armed player sees light traffic and skirmishers, while a player fielding a strong combat fleet becomes eligible for progressively heavier encounters and eventually the top-tier groups. A few special encounters also weigh nearby **player count** on top of threat.
+
 ## What changes at spawn
 
 NPC grids can be renamed, recolored or tinted, and fitted with configured modules in place of selected armor blocks, making repeated encounters visually distinct. Cargo and loot containers can receive encounter-appropriate randomized contents. Trade encounters initialize their store blocks. These spawn-time presentation and loadout changes do not indicate a different hidden hull. Spawn-time outfitting also gives mobile combat and cargo ships an NPC-grade shield system. Stations instead use built-in defenses, and mid-fight reinforcement ships can occasionally arrive without the fitting.
