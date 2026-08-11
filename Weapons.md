@@ -51,7 +51,7 @@ On top of that condition-based chance, WeaponCore ammunition can have a fixed sh
 
 ## Beams
 
-**Every weapon in this section is hitscan.** A beam resolves instantly as a ray from the muzzle to whatever it is aimed at each tick — there is no travelling projectile, so it connects the moment it fires at any distance within its listed range, cannot be dodged, and gives point defense nothing to intercept in flight (see [Ammo](Ammo#common-ammunition-types)). This is what separates them from the travelling shots in [Energy bolts](#energy-bolts) and every ballistic, railgun/MAC, and missile weapon below, all of which have a real flight time. The trade-off is range and, on some mounts, a heat or duty-cycle throttle — reflected in the Sustained DPS column. Everything here is a `Beams.Enable=true` mount in its WeaponCore definition; see [WeaponCore](WeaponCore#hitscan-beams-vs-travelling-shots) for the underlying mechanic.
+**Every weapon in this section is hitscan.** A beam resolves instantly as a ray from the muzzle to whatever it is aimed at each tick — there is no travelling projectile, so it connects the moment it fires at any distance within its listed range, cannot be dodged, and gives point defense nothing to intercept in flight (see [Ammo](Ammo#common-ammunition-types)). This is what separates them from the travelling shots in [Energy bolts](#energy-bolts) and every ballistic, railgun/MAC, and missile weapon below, all of which have a real flight time. The trade-off is range and, on some mounts, a heat or duty-cycle throttle — reflected in the Sustained DPS column. Everything here is a `Beams.Enable=true` mount in its WeaponCore definition; see [WeaponCore](WeaponCore#hitscan-beams-vs-travelling-shots) for the underlying mechanic, and [Projectile speed](#projectile-speed) for the travel speeds of every non-hitscan weapon.
 
 | In-game weapon | Targets | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition |
 |---|---|---:|---:|---:|---:|---|
@@ -71,7 +71,7 @@ On top of that condition-based chance, WeaponCore ammunition can have a fixed sh
 
 ## Energy bolts
 
-Despite the energy-weapon look, **none of these are hitscan.** They fire a travelling bolt with a real flight time, so — unlike the [Beams](#beams) above — they can miss a manoeuvring target and can be shot down in flight. The XP1 Laser Turret, EX-Blaster, and the XB1/XB3 *Pulse* Batteries are all bolt weapons, not to be confused with the same mods' XB1/XB3 *Beam* Batteries in the Beams table.
+Despite the energy-weapon look, **none of these are hitscan.** They fire a travelling bolt with a real flight time, so — unlike the [Beams](#beams) above — they can miss a manoeuvring target and can be shot down in flight. The XP1 Laser Turret, EX-Blaster, and the XB1/XB3 *Pulse* Batteries are all bolt weapons, not to be confused with the same mods' XB1/XB3 *Beam* Batteries in the Beams table. Their bolt speeds are in [Projectile speed](#projectile-speed).
 
 | In-game weapon | Targets | Maximum range | DPS each | vs Shields | Damage / ammunition |
 |---|---|---:|---:|---:|---|
@@ -174,6 +174,83 @@ All ordnance below targets ships (guided at grids); none are point-defense mount
 | In-game weapon | Deployment cadence | Drone weapon | Drone firing pattern | Self-destruct hazard |
 |---|---|---|---|---|
 | Guardian AI Launcher | One persistent drone every ~6.67 s | 720-damage beam; vs Shields: 20x | Groups of up to 30 shots at up to 60/s, then ~5 s between groups; repeats while the drone lives | ~10,000 blast, 10 m radius, on death |
+
+---
+
+## Projectile speed
+
+This is the other half of the hitscan question. Everything in [Beams](#beams) (plus the EMP Turret's ion beam and the Guardian drone's beam) is **hitscan** — an instant ray with no travel time, so it has no projectile speed to list and cannot be led or dodged. Every weapon below instead launches a physical shot with a real travel speed, so it can miss a manoeuvring target, arrives later at longer range, and can be shot down in flight. See [WeaponCore](WeaponCore#hitscan-beams-vs-travelling-shots) for the mechanic.
+
+Figures are each round's own speed (`DesiredSpeed`) from its WeaponCore ammo definition — for vanilla weapons, from the base game's ammo definitions. A moving ship's own velocity can add to or subtract from this in flight. Guided rounds accelerate, so they are shown as *launch → cruise*; a fast slug is still a travelling projectile, not hitscan, no matter how quick.
+
+### Energy bolts
+
+| In-game weapon | Projectile speed | Notes |
+|---|---:|---|
+| XP1 - Laser Turret | 700 m/s | Energy bolt |
+| EX-Blaster | 700 m/s | Energy bolt |
+| XB1 - Pulse Battery *(not currently used)* | 700 m/s | Energy bolt |
+| XB3 - Pulse Battery *(not currently used)* | 800 m/s | Energy bolt |
+| Nova Strike Turret | up to ~800 m/s | Plasma bolt; accelerates (~250 m/s²) toward cruise |
+| Fixed 10MJ Plasma Cannon | 500 m/s | Plasma bolt |
+
+### Ballistic cannon
+
+| In-game weapon | Projectile speed | Notes |
+|---|---:|---|
+| 100mm Gun Turret | 800 m/s | |
+| 203mm Gun Turret / 203mm Single Gun Turret | 600 m/s (AP); 650 m/s (HE / flak) | |
+| 203mm Howitzer / BD203mm Howitzer Turret | 125 / 225 / 325 m/s | Low / medium / high variable charge |
+| 300mm Gun Turret | 500 m/s (AP); 550 m/s (HE) | |
+| 400mm Gun Turret | 400 m/s (AP); 450 m/s (HE) | |
+| 500mm Gun Turret | 400 m/s (AP main gun); 450 m/s (HE); 3,500 m/s (Casaba); 800 m/s (gatlings) | |
+| Slinger AC 150mm | 1,500 m/s | |
+| Tiger / Crouching Tiger AC 150mm | 1,500 m/s | |
+| Tiger AC 30mm | 1,500 m/s | |
+| MA Blister Turret family | 1,500 m/s | |
+| The Spicy Meatball Turret | 1,500 m/s | |
+| Heavy Bolter | 800 m/s | |
+| Paladin Cannon | 2,000 m/s | |
+| 30mm AutoCannon Turret / fixed / SG | 800 m/s | CRAM round 1,000 m/s |
+| 30mm CIWS Turret | 800 m/s | |
+| M910 / M1024 / M870 Rampart | 1,200 m/s | |
+| 30mm Rotary Cannon | 800 m/s | |
+| Gatling Gun / Turret | 800 m/s | Vanilla 25×184 mm |
+| Interior Turret | 600 m/s | Vanilla rifle ammunition |
+| Large-Calibre Cannon (vanilla Autocannon) | 500 m/s | Vanilla large-calibre shell |
+
+### Railguns, Coilguns & MACs
+
+| In-game weapon | Projectile speed | Notes |
+|---|---:|---|
+| Mark 15 Breakwater (3-barrel) | 1,000 m/s (AP); 940 m/s (HE) | |
+| Mark 40 Spitfire | 1,080 m/s (AP); 980 m/s (HE) | |
+| M66 Sentry | 1,100 m/s (AP); 900 m/s (flak) | |
+| 11A2R1 Deckgun | 1,025 m/s (AP); 1,000 m/s (HE) | |
+| Mark II / Mark IV / Mark IX MAC | 4,100 m/s | Low Power primary round |
+| Series 8 MAC | 5,000 m/s | Low Power primary round |
+| Railgun250mm (fixed) / 250mm Railgun Turret | 2,000 m/s | |
+| Railgun150mm (fixed) / 150mm Railgun Turret | 2,500 m/s | |
+| Railgun75mm (fixed) / 75mm Railgun Turret | 3,000 m/s | |
+
+*The MAC family's "High Power" mode is not a faster round — it is a slow-charge shot whose damage arrives through an impact-triggered fragment, so it has no meaningful travel-speed figure of its own; see its notes above.*
+
+### Guided missiles & torpedoes
+
+Guided rounds steer toward the target, so speed matters less for dodging and more for how long a point-defense screen has to shoot them down. They accelerate after launch — shown *launch → cruise*.
+
+| In-game weapon | Projectile speed | Notes |
+|---|---:|---|
+| M-1 Torpedo | ~80 → ~600 m/s | Boost stage after launch |
+| MA Derecho Missile Storm | ~350 → ~500 m/s | |
+| M-8 Destroyer Launcher | ~450 m/s | |
+| M-2 Destroyer Launcher | ~250 m/s | |
+| M-12 Swarmer | ~50 → ~200 m/s | |
+| M42 Archer Missile Pod | ~25 → ~275 m/s | Hard acceleration (~500 m/s²) |
+| M58 Archer Missile Pod | ~30 → ~300 m/s (full-size); ~35 → ~350 m/s (small-grid) | |
+| Shiva Missile Pod | ~25 → ~300 m/s | |
+| CBU-R68 Moray System *(not currently used)* | 5 m/s (Fixed mine); 50 m/s (Smart tracker) | |
+| Guardian AI drone | ~1,000 m/s | The drone airframe's flight speed; its beam weapon is hitscan |
 
 ---
 
