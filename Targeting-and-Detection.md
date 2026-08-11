@@ -59,17 +59,27 @@ Because escorts can share targeting information, firing into the middle of a for
 
 ## Full profile reference
 
-All values below are read directly from the mod's target profile definitions. "Refs" is how many behaviors reference the profile, out of 208 combat behaviors.
+All values below are read directly from the mod's target profile definitions. "Refs" is how many behaviors reference the profile, out of 208 combat behaviors. Every profile requires the target to be **Powered** and **outside a safezone**; the per-profile detail lists only what each one adds.
 
-| Profile | Role | Refs | Scan (m) | Selection | MatchAll | MatchAny | Notes |
-|---|---|---|---|---|---|---|---|
-| `TA-Common-Default-A` | Primary | 135 | 10,000 | Closest | Safezone, Owner, Relation, Powered | Broadcasting, MovementScore, LineOfSight | NonBroadcastVisualRange 7,000; MaxLineOfSight 10,000 |
-| `TA-Common-Default-B` | Override | 155 | 10,000 | Closest | Safezone, Owner, Relation, Powered | none | Bare override, no signal gate |
-| `TA-Common-8000-A` | Primary | 20 | 10,000 | Closest | Safezone, Owner, Relation, Powered | Broadcasting, MovementScore, LineOfSight | NonBroadcastVisualRange 9,000; MaxLineOfSight 10,000 |
-| `TA-GKNT-NPC-Protection-A` | Primary | 13 | 10,000 | Closest | Safezone, Owner, Relation, Powered | Broadcasting, MovementScore, LineOfSight | Owners Player and NPC; MatchNone Faction; NonBroadcastVisualRange 6,000; MaxLineOfSight 8,000 |
-| `TA-GKNT-NPC-Protection-B` | Override | 13 | 12,000 | Highest threat | Safezone, Powered | none | MatchNone Faction; targets by threat value, not distance |
-| `TA-PRTH-ECHO-Mayday-Player-A` | Primary | 2 | 10,000 | Closest | Safezone, Owner, Powered | Broadcasting, MovementScore, LineOfSight | Owners Player; NonBroadcastVisualRange 7,000; MaxLineOfSight 10,000 |
-| `TA-PRTH-ECHO-Mayday-Player-B` | Override | 2 | 10,000 | Closest | Safezone, Owner, Powered | none | Bare override |
+| Profile | Role | Refs | Scan | Selection |
+|---|---|---|---|---|
+| `TA-Common-Default-A` | Primary | 135 | 10,000 m | Closest |
+| `TA-Common-Default-B` | Override | 155 | 10,000 m | Closest |
+| `TA-Common-8000-A` | Primary | 20 | 10,000 m | Closest |
+| `TA-GKNT-NPC-Protection-A` | Primary | 13 | 10,000 m | Closest |
+| `TA-GKNT-NPC-Protection-B` | Override | 13 | 12,000 m | Highest threat |
+| `TA-PRTH-ECHO-Mayday-Player-A` | Primary | 2 | 10,000 m | Closest |
+| `TA-PRTH-ECHO-Mayday-Player-B` | Override | 2 | 10,000 m | Closest |
+
+Per-profile detail:
+
+- **`TA-Common-Default-A`** — MatchAll: Owner (Player), Relation (Enemy). MatchAny: Broadcasting, MovementScore, LineOfSight. NonBroadcastVisualRange 7,000; MaxLineOfSight 10,000.
+- **`TA-Common-Default-B`** — MatchAll: Owner (Player), Relation (Enemy). No MatchAny group; bare override with no signal gate.
+- **`TA-Common-8000-A`** — MatchAll: Owner (Player), Relation (Enemy). MatchAny: Broadcasting, MovementScore, LineOfSight. NonBroadcastVisualRange 9,000; MaxLineOfSight 10,000.
+- **`TA-GKNT-NPC-Protection-A`** — MatchAll: Owner (Player and NPC), Relation (Enemy). MatchAny: Broadcasting, MovementScore, LineOfSight. MatchNone: Faction. NonBroadcastVisualRange 6,000; MaxLineOfSight 8,000.
+- **`TA-GKNT-NPC-Protection-B`** — MatchAll: Powered only. MatchNone: Faction. Selects by threat value rather than distance.
+- **`TA-PRTH-ECHO-Mayday-Player-A`** — MatchAll: Owner (Player). MatchAny: Broadcasting, MovementScore, LineOfSight. NonBroadcastVisualRange 7,000; MaxLineOfSight 10,000.
+- **`TA-PRTH-ECHO-Mayday-Player-B`** — MatchAll: Owner (Player). No MatchAny group; bare override.
 
 The `TA-Common-8000-A` name refers to its intended engagement tier, not its scan radius; the actual `MaxDistance` in the file is 10,000 m.
 
