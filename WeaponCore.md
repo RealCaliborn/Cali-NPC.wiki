@@ -24,6 +24,15 @@ A weapon's raw fire rate—its damage rate without interruptions—rarely matche
 
 The [Weapons](Weapons) page shows both: **Nominal DPS** is the uncapped rate, and **Sustained DPS** is the real long-run average after accounting for throttling. A weapon with only one figure listed has no such throttle — its number is already the real, sustained rate.
 
+## Hitscan beams vs. travelling shots
+
+Every weapon in the mod fires one of two fundamentally different kinds of shot, and it changes how the weapon behaves in a fight:
+
+- **Hitscan beams.** A beam weapon (`Beams.Enable=true` in its WeaponCore ammo) has no projectile at all. Each tick it resolves as an instantaneous ray from the muzzle to its aim point, so it lands the instant it fires at any distance inside its range, cannot be dodged by a manoeuvring target, and offers point defense nothing to intercept mid-flight. Its range is the beam's own reach rather than a mount cap. Every laser and ion mount in the mod is hitscan — they are grouped together under [Beams](Weapons#beams) on the Weapons page.
+- **Travelling shots.** Everything else — ballistic shells, railgun and MAC slugs, energy *bolts* (blasters and pulse batteries), and guided missiles/torpedoes — launches a projectile with a real flight time. It can miss a moving target, arrives later at longer range, and (for anything with hit points) can be shot down in flight. A fast railgun or MAC slug still travels; "very fast" is not the same as hitscan.
+
+One caveat when reading the raw definitions: a handful of **ballistic and railgun rounds carry a beam-flagged *fragment*** (the shrapnel or sub-munition a shell spawns when it detonates), and the MAC family's "High Power" mode is likewise a fragment-delivery round. Those beam flags sit on the *secondary* payload, not on the weapon's primary shot, so the weapon itself is still a travelling-shot weapon — it is not hitscan. Only a weapon whose *primary, independently-fired* round is a beam counts, which is exactly the [Beams](Weapons#beams) list. See the next section for how the primary round is told apart from its fragments.
+
 ## One weapon, several ammo types
 
 Many weapons don't fire a single fixed round — they draw from a pool of several ammo definitions. Two very different things can be going on when that happens, and telling them apart matters:

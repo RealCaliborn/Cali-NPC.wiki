@@ -51,6 +51,8 @@ On top of that condition-based chance, WeaponCore ammunition can have a fixed sh
 
 ## Beams
 
+**Every weapon in this section is hitscan.** A beam resolves instantly as a ray from the muzzle to whatever it is aimed at each tick — there is no travelling projectile, so it connects the moment it fires at any distance within its listed range, cannot be dodged, and gives point defense nothing to intercept in flight (see [Ammo](Ammo#common-ammunition-types)). This is what separates them from the travelling shots in [Energy bolts](#energy-bolts) and every ballistic, railgun/MAC, and missile weapon below, all of which have a real flight time. The trade-off is range and, on some mounts, a heat or duty-cycle throttle — reflected in the Sustained DPS column. Everything here is a `Beams.Enable=true` mount in its WeaponCore definition; see [WeaponCore](WeaponCore#hitscan-beams-vs-travelling-shots) for the underlying mechanic.
+
 | In-game weapon | Targets | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition |
 |---|---|---:|---:|---:|---:|---|
 | T1 PDX Laser / T1 Gimbal Laser (+ Armored variant) | Ships + point defense | 2,500 m | 600 | 600 | 10x | Hitscan laser beam; energy-fed; also intercepts missiles/meteors, but does fire on ships |
@@ -68,6 +70,8 @@ On top of that condition-based chance, WeaponCore ammunition can have a fixed sh
 | EX1 - Point Defense *(not currently used)* | **Point defense only** | 800 m | 600 | 600 | baseline | Continuous energy beam; targets projectiles/meteors only, cannot engage grids or characters |
 
 ## Energy bolts
+
+Despite the energy-weapon look, **none of these are hitscan.** They fire a travelling bolt with a real flight time, so — unlike the [Beams](#beams) above — they can miss a manoeuvring target and can be shot down in flight. The XP1 Laser Turret, EX-Blaster, and the XB1/XB3 *Pulse* Batteries are all bolt weapons, not to be confused with the same mods' XB1/XB3 *Beam* Batteries in the Beams table.
 
 | In-game weapon | Targets | Maximum range | DPS each | vs Shields | Damage / ammunition |
 |---|---|---:|---:|---:|---|
@@ -161,7 +165,7 @@ All ordnance below targets ships (guided at grids); none are point-defense mount
 
 | In-game weapon | Targets | Maximum range | DPS each | vs Shields | Damage / ammunition |
 |---|---|---:|---:|---:|---|
-| EMP Turret | Ships (ineffective) | 750 m | negligible | 50x | Short-range ion beam. Its EWAR effect is disabled, so it does not disrupt shields or power as an EMP; it still deals a tiny amount of ordinary ion damage with a 50x shield multiplier. Genuine EMP fields exist on the Shiva missile and the 500mm Casaba chain. |
+| EMP Turret | Ships (ineffective) | 750 m | negligible | 50x | Short-range ion beam (hitscan, like the [Beams](#beams) above). Its EWAR effect is disabled, so it does not disrupt shields or power as an EMP; it still deals a tiny amount of ordinary ion damage with a 50x shield multiplier. Genuine EMP fields exist on the Shiva missile and the 500mm Casaba chain. |
 | Armed warhead | Contact / proximity | Contact / proximity | Not rated | n/a | Area explosion |
 | "-Classified- Point Defense" (EXOD Point Defense) *(not currently used; likely non-functional)* | n/a | n/a | Not rated | n/a | The block exists in its source mod but has no matching WeaponCore definition bound to it — every other weapon in that mod has one, this one doesn't. Likely inert/WIP. |
 
