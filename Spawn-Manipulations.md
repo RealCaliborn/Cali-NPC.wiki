@@ -10,15 +10,15 @@ A spawn group can name one or more manipulation profiles with `ManipulationProfi
 
 | Profile | Attach count |
 |---|---|
-| `MES-Manipulation-PropulsionVOID` | 111 |
+| `MES-Manipulation-PropulsionVOID` | 102 |
 | `MES-Manipulation-PropulsionPRTH` | 93 |
 | `MES-Manipulation-PropulsionGIRR` | 90 |
 | `MES-Manipulation-PropulsionECHO` | 76 |
 | `MES-Manipulation-PropulsionBASS` | 37 |
-| `MES-Manipulation-PropulsionGKNT` | 0 (defined but unused) |
+| `MES-Manipulation-PropulsionGKNT` | 24 |
 | `MES-Manipulation-Visual` | 2 |
 
-Golden Knight ships are the exception: their propulsion profile exists but is not attached to any spawn, so GKNT fighters fly on their built thrust and, unlike the other factions, do **not** receive an injected shield from this system. This fits their light fighter-police role.
+Every faction attaches its own propulsion profile to all of its spawn groups, including its triggered reinforcement, helper, and mayday groups. Golden Knight ships receive the same thrust, gyro, shield, and turret treatment as the rest of the fleet; their profile is identical in value to the Void Walker profile.
 
 ## What the propulsion profiles do
 
