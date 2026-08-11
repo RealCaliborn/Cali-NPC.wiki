@@ -22,6 +22,7 @@
 - [Station Maydays](Station-Maydays)
 - [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters)
 - [Combat Behaviors](Combat-Behaviors)
+- [Targeting and Detection](Targeting-and-Detection)
 - [Danger Scale](Danger-Scale)
 - [Weapons](Weapons)
 - [Loot and Salvage](Loot-and-Salvage)

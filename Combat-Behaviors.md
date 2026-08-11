@@ -22,7 +22,7 @@ Cargo traffic follows its route and generally treats combat as an interruption. 
 
 ## Target selection
 
-Combat ships acquire valid hostile player grids and characters, with weapon activation and line of sight able to begin an engagement. Turrets choose targets according to their own capabilities; large artillery, point defense, and fixed guns therefore contribute differently. In particular, dedicated point-defense mounts (the PDT Point Defense Turret, Discoball Laser AMS, and Tetra Interior Defense Laser) are configured to engage only incoming missiles, meteors, or boarders — they never fire on your ship, so they add nothing to a hull's anti-ship output regardless of their raw stats. Escorts can inherit the lead ship's attacker, so firing on the center of a formation may cause the entire group to commit.
+Combat ships acquire valid hostile player grids and characters, with weapon activation and line of sight able to begin an engagement. Turrets choose targets according to their own capabilities; large artillery, point defense, and fixed guns therefore contribute differently. In particular, dedicated point-defense mounts (the PDT Point Defense Turret, Discoball Laser AMS, and Tetra Interior Defense Laser) are configured to engage only incoming missiles, meteors, or boarders — they never fire on your ship, so they add nothing to a hull's anti-ship output regardless of their raw stats. Escorts can inherit the lead ship's attacker, so firing on the center of a formation may cause the entire group to commit. For the full detection and target-acquisition rules — including why running dark does not hide you — see [Targeting and Detection](Targeting-and-Detection).
 
 ## Retreat, jump, and coordination
 
