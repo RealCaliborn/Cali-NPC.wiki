@@ -22,7 +22,6 @@
 - [Station Maydays](Station-Maydays)
 - [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters)
 - [Combat Behaviors](Combat-Behaviors)
-- [Targeting and Detection](Targeting-and-Detection)
 - [Danger Scale](Danger-Scale)
 - [Weapons](Weapons)
 - [Loot and Salvage](Loot-and-Salvage)
@@ -33,3 +32,9 @@
 - [WeaponCore](WeaponCore)
 - [Ammo](Ammo)
 - [Defense Shields](Defense-Shields)
+
+**Under the Hood**
+- [Behavior Profiles](Behavior-Profiles)
+- [Autopilot Profiles](Autopilot-Profiles)
+- [Targeting and Detection](Targeting-and-Detection)
+- [Triggers and Actions](Triggers-and-Actions)
