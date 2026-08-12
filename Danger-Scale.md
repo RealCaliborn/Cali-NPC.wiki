@@ -20,8 +20,8 @@ A tier can crack serious large-grid armor and overwhelm casual shield/point-defe
 
 | Ship | Faction | Total DPS | Hazards |
 |---|---|---:|---|
-| [ThunderKraken](VOID-Fleet#kraken-and-thunderkraken) | VOID | Nominal: 1,617,018 · Sustained: 594,244 | Escalation: two StingBro bays launch up to 6 each, then 2 Lamprey B after armor breach; EMP: Shiva Missile Pod; Ordnance: 12× M42 Archer, 20× M-1, 4× Shiva |
-| [Kraken](VOID-Fleet#kraken-and-thunderkraken) | VOID | Nominal: 1,617,018 · Sustained: 594,244 | Escalation: launches up to 8 Stingbabies, then 1 Lamprey B after armor breach; EMP: Shiva Missile Pod; Ordnance: 12× M42 Archer, 20× M-1, 4× Shiva |
+| [Kraken](VOID-Fleet#kraken) | VOID | Nominal: 1,617,018 · Sustained: 594,244 | Escalation: launches up to 8 Stingbabies, then 1 Lamprey B after armor breach; EMP: Shiva Missile Pod; Ordnance: 12× M42 Archer, 20× M-1, 4× Shiva |
+| [ThunderKraken](VOID-Fleet#thunderkraken) | VOID | Nominal: 1,168,184 · Sustained: 677,742 | Escalation: two StingBro bays, then 2 Lamprey B after armor breach; Ordnance: 24× M-1, 12× M42 Archer |
 | [Captured Cruiser](GIRR-Fleet#captured-cruiser) | GIRR | Nominal: 918,572 · Sustained: 394,696 | Shield-bypass: Paladin Cannon; Ordnance: 2× M42 Archer, 16× M-1 |
 | [Chordata](VOID-Fleet#chordata) | VOID | Nominal: 647,010 · Sustained: 534,878 | EMP: Shiva Missile Pod; Ordnance: 18× M-8, 16× M-1, 1× Shiva |
 | [Lamprey](VOID-Fleet#lamprey) | VOID | Nominal: 514,750 known + TBD · Sustained: 32,772 known + TBD | EMP: Shiva Missile Pod; Ordnance: 10× M-8, 12× M-1, 2× Shiva |
@@ -33,6 +33,7 @@ B tier is warship-grade. It can tear apart light large grids, miners, freighters
 | Ship | Faction | Total DPS | Hazards |
 |---|---|---:|---|
 | [Trident](PRTH-Fleet#trident) | PRTH | Nominal: 462,880 · Sustained: 197,840 | Escalation: launches up to 4 Nymphs, then 1 Speartip and 1 Thunderbolt after armor breach; Shield-bypass: Paladin Cannon; EMP: Shiva Missile Pod; Ordnance: 4× Derecho, 22× M-1, 12× Shiva, 1× Guardian AI |
+| [The Sword of Justice](GKNT-Fleet#the-sword-of-justice) | GKNT | Nominal: 425,670 · Sustained: 51,666 | Own boss-spacing gate (independent of other faction bosses); EMP: Shiva Missile Pod; Ordnance: 4× Shiva, 4× M42 Archer |
 | [Modified Cargo Hauler](GIRR-Fleet#modified-cargo-hauler) | GIRR | Nominal: 396,200 · Sustained: 153,284 | Escalation: cargo variants call GIRR hauler, transport, miner, merchant, or cruiser support; Ordnance: 2× M-8 |
 | [Modified Transport](GIRR-Fleet#modified-transport) | GIRR | Nominal: 386,286 · Sustained: 213,217 | Ordnance: 8× M-8, 1× M-1 |
 | [Repurposed Passenger Transport](GIRR-Fleet#repurposed-passenger-transport) | GIRR | Nominal: 365,525 · Sustained: 160,046 | Ordnance: 1× Derecho |
@@ -50,12 +51,16 @@ C tier can shred small grids and work ships and can mission-kill an unprepared l
 | Ship | Faction | Total DPS | Hazards |
 |---|---|---:|---|
 | [Speartip-FG](PRTH-Fleet#speartip-fg) | PRTH | Nominal: 176,052 · Sustained: 46,056 | — |
+| [Horror](VOID-Fleet#horror) | VOID | Nominal: 175,320 · Sustained: 69,616 | — |
 | [Cargo Hauler](PRTH-Fleet#cargo-hauler) | PRTH | Nominal: 170,400 · Sustained: 30,152 | Escalation: cargo variants call Thunderbolt, Speartip, or Hoplon support |
 | [Urchin S](VOID-Fleet#urchin-s) | VOID | Nominal: 158,250 · Sustained: 28,254 | — |
+| [Eradicator](PRTH-Fleet#eradicator) | PRTH | Nominal: 148,614 · Sustained: 81,206 | Point defense: 8× Discoball (not counted) |
 | [Bulk Freighter](PRTH-Fleet#bulk-freighter) | PRTH | Nominal: 148,414 · Sustained: 134,947 | Escalation: cargo variants call Thunderbolt, Speartip, or Hoplon support; Ordnance: 6× M58 Archer, 1× M42 Archer |
-| [The Sword of Justice](GKNT-Fleet#the-sword-of-justice) | GKNT | 94,800 known + TBD | — |
+| [Bird Of Prey](PRTH-Fleet#bird-of-prey) | PRTH | Nominal: 129,356 · Sustained: 47,928 | — |
+| [Garbage Dump](GIRR-Fleet#garbage-dump) | GIRR | Nominal: 113,780 · Sustained: 98,557 | EMP: Shiva Missile Pod; Ordnance: 6× Shiva, 6× Derecho |
 | [Modified Merchant](GIRR-Fleet#modified-merchant) | GIRR | Nominal: 78,892 · Sustained: 69,292 | — |
 | [Class A Probe](GIRR-Fleet#class-a-probe) | GIRR | Nominal: 65,000 · Sustained: 7,224 | Escalation: trap variants call GIRR haulers, transports, miners, or merchants; Trap 2 can call up to 6 |
+| [Wraith](VOID-Fleet#wraith) | VOID | Nominal: 62,400 · Sustained: 62,400 | Escort screen; intercepts incoming missiles |
 | [Scarab](ECHO-Fleet#scarab) | ECHO | Nominal: 46,900 · Sustained: 18,012 | Ordnance: 2× M-8 |
 ## D tier — light/civilian-grade
 

@@ -97,6 +97,44 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 smaller cargo container. Where you may meet it: inner and outer space formations with Nymph, Thunderbolt, or Hoplon escorts.
 
+## Eradicator
+
+*Built to close and grind — autocannons up front, anti-missile fire stripping your ordnance before it lands.*
+
+**Specs:** Large-grid ship, ~1,427 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** gunship, **C tier**, **Nominal: 148,614 · Sustained: 81,206 DPS**. It fights as a close brawler (Horsefly), closing to about **900 m** and breaking off beyond **1,000 m**, leaning on a Guardian beam and four Gladius heavy lasers over a bank of Crouching Tiger autocannons. Its eight Discoball Laser AMS mounts are point defense — they intercept incoming missiles rather than firing on ships, and are excluded from the total.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| Crouching Tiger AC 150mm | 14 | 2,500 m | Unguided 150 mm shells | 18,774 | 18,774 |
+| Discoball Laser AMS *(point defense)* | 8 | 1,500 m | Energy beam | — | — |
+| Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | 57,840 | 38,432 |
+| Guardian T4 Beam (5-barrel) | 1 | 2,500 m | 5-barrel laser beam | 72,000 | 24,000 |
+
+Autocannons, beam weapons, ion blocks, power, and thrust are the salvage.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 3 cargo containers. Where you may meet it: mixed Poseidon's Wrath strike groups — with Nymphs, a Hoplon, a Speartip, a Thunderbolt, a Bird Of Prey, or a second Eradicator.
+
+## Bird Of Prey
+
+*It comes in hot — signature autocannons plus a heavy MAC — and rarely alone.*
+
+**Specs:** Large-grid ship, ~1,533 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** gunship, **C tier**, **Nominal: 129,356 · Sustained: 47,928 DPS**. It fights as a Fighter, closing to about **900 m** and breaking off beyond **1,000 m**. Two Mark II MACs drive its nominal spike; a bank of Crouching Tiger autocannons and four 30 mm CIWS turrets — which engage ships as well as ordnance — carry its sustained fire.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| Crouching Tiger AC 150mm | 16 | 2,500 m | Unguided 150 mm shells | 21,456 | 21,456 |
+| 30mm CIWS Turret | 4 | 1,200 m | Point-defense ammunition | 20,000 | 20,000 |
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| Mark II MAC | 2 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 85,500 | 4,072 |
+
+Autocannons, the MAC fixed guns, power, and thrust are the salvage.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 3 cargo containers. Where you may meet it: mixed Poseidon's Wrath strike groups — with Nymphs, a Hoplon, a Speartip, a Thunderbolt, an Eradicator, or a second Bird Of Prey.
+
 ## Cargo Hauler
 
 *The manifest says freight; the eight heavy bolters say military logistics.*

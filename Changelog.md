@@ -4,6 +4,16 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.6.0 (2026-08-12)
+
+**New ships across the factions, and the Thunder Kraken returns.**
+
+- **Two new hunters in Void Walker space.** The [Horror](VOID-Fleet#horror) is a cruiser-weight hunter that stands off and works you over with twin Guardian beams and paired Gladius lasers — distance is no escape. The [Wraith](VOID-Fleet#wraith) plays the opposite game: a fast, close-range screen bristling with point-defense lasers that swat your missiles out of the air while it swarms you, usually shielding a bigger Void hull or hunting in pairs.
+- **Two new Poseidon's Wrath gunships.** The [Bird Of Prey](PRTH-Fleet#bird-of-prey) comes in hot — signature autocannons plus a heavy MAC — and rarely alone. The [Eradicator](PRTH-Fleet#eradicator) is built to close and grind: autocannons backed by anti-missile fire that strips your ordnance before it lands. Both travel in mixed strike groups.
+- **A junk heavy for Gerry's Regiment.** The [Garbage Dump](GIRR-Fleet#garbage-dump) is a scavenged wreck welded into a warship, and it's tougher than it looks — it rides mid-convoy as a heavy, and for a junk hull it carries an outsized nuclear-torpedo battery.
+- **The Thunder Kraken is back on its own hull.** For a while the Void Walkers' [ThunderKraken](VOID-Fleet#thunderkraken) had been riding the standard Kraken's body; it's its own energy-and-railgun warship again, carrying twin long-range Guardian beams and heavy laser point-defense, and it now brawls at close-to-mid range instead of lurking at extreme distance. It turns up where it always did: as a Void boss wave, and as the Hard-difficulty finale of Enclave and Poseidon's Wrath station defenses.
+- **The Sword of Justice hits harder.** The Golden Knights' [flagship](GKNT-Fleet#the-sword-of-justice) got a heavier refit — more large-caliber turrets, railguns, and missile and ordnance mounts — moving it up to B tier. Earn enough Golden Knights standing to see it ride to your rescue.
+
 ## 3.5.0 (2026-08-11)
 
 **Disabled ships behave, and station maydays no longer stall.**

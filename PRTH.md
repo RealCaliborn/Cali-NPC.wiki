@@ -16,6 +16,8 @@ Poseidon's Wrath begins hostile, but players can repair that relationship by def
 | [Hoplon](PRTH-Fleet#hoplon) | D | Long-range torpedo ship |
 | [Thunderbolt](PRTH-Fleet#thunderbolt) | B | Bolter gunship |
 | [Speartip](PRTH-Fleet#speartip) | B | Brawling escort |
+| [Eradicator](PRTH-Fleet#eradicator) | C | Close-grind gunship |
+| [Bird Of Prey](PRTH-Fleet#bird-of-prey) | C | Autocannon/MAC gunship |
 | [Cargo Hauler](PRTH-Fleet#cargo-hauler) | C | Heavily armed cargo ship |
 | [Bulk Freighter](PRTH-Fleet#bulk-freighter) | C | Railgun freighter |
 | [Speartip-FG](PRTH-Fleet#speartip-fg) | C | Ballistic/railgun escort |

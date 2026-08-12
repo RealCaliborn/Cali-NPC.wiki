@@ -29,7 +29,7 @@ The tables below list the **initial ships in each wave**. Carrier fighter bays, 
 
 ## Void Walkers (VOID)
 
-Escalates from swarm fighters into standoff hulls and finally its heaviest carriers. Medium ends on a Kraken; Hard stacks Kraken, [ThunderKraken](VOID-Fleet#kraken-and-thunderkraken), and [Leviathan](VOID-Fleet#leviathan) onto its final three waves — each with its own fighter bays and armor-breach reserves.
+Escalates from swarm fighters into standoff hulls and finally its heaviest carriers. Medium ends on a [Kraken](VOID-Fleet#kraken); Hard stacks Kraken, [ThunderKraken](VOID-Fleet#thunderkraken), and [Leviathan](VOID-Fleet#leviathan) onto its final three waves — each with its own fighter bays and armor-breach reserves.
 
 | Wave | Easy | Medium | Hard |
 |---:|---|---|---|

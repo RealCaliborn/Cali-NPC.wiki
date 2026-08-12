@@ -39,15 +39,15 @@ Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lase
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 16 armory containers, 9 locker or weapon-rack containers, 7 large cargo holds. Where you may meet it: inner-space boss events, later boss waves with Stingray and Mahi support, and the final wave of a Hard [VOID station mayday](Station-Maydays#void-walkers-void).
 
-## Kraken and ThunderKraken
+## Kraken
 
-*The same armed organism expresses two instincts: charge, or hold the prey beneath the guns.*
+*When the Kraken commits it charges, trying to pin the prey inside the reach of every gun at once.*
 
 **Specs:** Large-grid ship, ~11,600 blocks; shield fitted at spawn (no built-in shields); 8 armed warheads.
 
-**Role / tier:** heavy boss combatant, **A tier**, **Nominal: 1,617,018 · Sustained: 594,244 DPS**. Both encounter names use the same Kraken hull and the same **2,000–2,250 m** engagement band. Kraken brawls there; ThunderKraken holds the range bow-on for sustained MAC fire rather than turning broadside. Both run carrier bays and a post-armor-breach heavy call: the Kraken relaunches Stingbaby fighters and calls a Lamprey B; ThunderKraken runs two independent StingBro bays (activating near 3 km, up to six launches per bay) and calls two Lamprey B. The hull contains **8 armed warheads**. Keep distance from a crippled or dying Kraken.
+**Role / tier:** heavy boss combatant, **A tier**, **Nominal: 1,617,018 · Sustained: 594,244 DPS**. The Kraken brawls in a **2,000–2,250 m** engagement band. It runs carrier bays and a post-armor-breach heavy call: it relaunches Stingbaby fighters and, once its armor is breached, calls a Lamprey B. The hull contains **8 armed warheads**. Keep distance from a crippled or dying Kraken.
 
-**Ordnance:** Each hull carries 20× M-1 (up to ~20,000,000 per coordinated launch, ~30 s cycles), 12× M42 (up to ~384,000 explosive or ~1,248,000 kinetic per coordinated salvo, then ~20 s reload), and 4× Shiva (up to ~3,300,000, ~120 s cycles).
+**Ordnance:** 20× M-1 (up to ~20,000,000 per coordinated launch, ~30 s cycles), 12× M42 (up to ~384,000 explosive or ~1,248,000 kinetic per coordinated salvo, then ~20 s reload), and 4× Shiva (up to ~3,300,000, ~120 s cycles).
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -66,9 +66,39 @@ Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lase
 | Guardian T4 Beam (5-barrel) | 2 | 2,500 m | 5-barrel laser beam | 144,000 | 48,000 |
 | Shiva Missile Pod | 4 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
 
-The enormous shared loadout has layered coverage. Salvage priorities are MACs, torpedoes, lasers, railguns, reactors, and propulsion, but the armed warheads and Shiva weapons make close work hazardous.
+This loadout has layered coverage at every range. Salvage priorities are MACs, torpedoes, lasers, railguns, reactors, and propulsion, but the armed warheads and Shiva weapons make close work hazardous.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 16 armory containers, 9 locker or weapon-rack containers, 7 large cargo holds, 1 smaller cargo container, several additional cargo containers. Where you may meet it: inner-space boss events and heavy waves, commonly with Lamprey or Urchin escorts, and as a [VOID station-mayday](Station-Maydays#void-walkers-void) finale (Kraken on Medium and Hard, ThunderKraken on Hard).
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 16 armory containers, 9 locker or weapon-rack containers, 7 large cargo holds, 1 smaller cargo container, several additional cargo containers. Where you may meet it: inner-space boss events and heavy waves, commonly with Lamprey or Urchin escorts, and among the Medium and Hard waves of a [VOID station-mayday](Station-Maydays#void-walkers-void).
+
+## ThunderKraken
+
+*The restored hull holds its prey beneath a wall of railgun and beam fire — close enough to never miss.*
+
+**Specs:** Large-grid ship, ~11,600 blocks; shield fitted at spawn (no built-in shields); no armed warheads.
+
+**Role / tier:** heavy boss combatant, **A tier**, **Nominal: 1,168,184 · Sustained: 677,742 DPS**. Once riding the standard Kraken's body, the ThunderKraken is its own energy-and-railgun hull again. It fights as a Hunter in a **2,000–2,250 m** band — close-to-mid, bow-on, rather than lurking at extreme range — leaning on twin long-range Guardian beams, eight 250 mm railgun turrets, and a dozen Gladius heavy lasers. It runs two independent StingBro carrier bays (Port and Starboard), and once its armor is breached it calls **two Lamprey B**.
+
+**Ordnance:** 24× M-1 (up to ~24,000,000 per coordinated launch, ~30 s cycles) and 12× M42 (up to ~384,000 explosive or ~1,248,000 kinetic per coordinated salvo, then ~20 s reload).
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| T1 PDX Laser | 30 | 2,500 m | Energy beam | 18,000 | 18,000 |
+| M-1 Torpedo | 24 | 10,000 m | Guided torpedo | — | — |
+| Discoball Laser AMS *(point defense)* | 20 | 1,500 m | Energy beam | — | — |
+| Interior Turret | 18 | 800 m | Rifle ammunition | 5,400 | 5,400 |
+| T2 Gimbal Laser Armored | 16 | 2,500 m | Energy beam | 38,400 | 38,400 |
+| Gladius Heavy Laser | 12 | Laser 2,500 m; ion 750 m | Dual energy beams | 173,520 | 115,296 |
+| 100mm Gun Turret | 12 | 2,500 m | HE shells plus short-range flak | 1,800 | 1,800 |
+| M42 Archer Missile Pod | 12 | 10,000 m | Guided explosive missiles | — | — |
+| 250mm Railgun Turret | 8 | 5,000 m | 250 mm, 32,500-damage slugs | 736,664 | 404,448 |
+| 203mm Gun Turret | 6 | 3,500 m | AP/HE shells | 24,000 | 19,998 |
+| PDX Laser T2 | 6 | 2,500 m | Energy beam | 14,400 | 14,400 |
+| Slinger AC 150mm | 6 | 2,500 m | Autocannon ammunition | 12,000 | 12,000 |
+| Guardian T4 Beam (5-barrel) | 2 | 2,500 m | 5-barrel laser beam | 144,000 | 48,000 |
+
+Its eight 250 mm railgun turrets carry most of the total; salvage priorities are the railguns, Guardian beams, Gladius lasers, torpedoes, reactors, and propulsion.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 16 armory containers, 7 locker or weapon-rack containers, 7 large cargo holds, 1 smaller cargo container. Where you may meet it: as a VOID boss wave (with a two-Lamprey escort), and as the Hard Wave 4 finale of an [Enclave or Poseidon's Wrath station-mayday](Station-Maydays).
 
 ## Chordata
 
@@ -184,6 +214,42 @@ MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable 
 Beam mounts, railguns, thrust, and power are the salvage priorities. The 4× M-12 Swarmer mounts use a third-party WeaponCore definition (workshop mod 1919062467) with no established DPS, so their contribution remains TBD rather than guessed.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 4 smaller cargo containers. Where you may meet it: ECHO or Poseidon's Wrath mayday waves and small deep-space groups with Stingbaby escorts.
+
+## Horror
+
+*A cruiser-weight hunter that stands off and works you over with twin Guardian beams — distance is no escape.*
+
+**Specs:** Large-grid ship, ~2,387 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** heavy hunter, **C tier**, **Nominal: 175,320 · Sustained: 69,616 DPS**. It fights as a Hunter, closing to about **2,000 m** and breaking off beyond **2,250 m** while its two Guardian T4 beams and pair of Gladius heavy lasers reach across the gap. Its raw output is dominated by the Guardian beams' high nominal rate.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| Guardian T4 Beam (5-barrel) | 2 | 2,500 m | 5-barrel laser beam | 144,000 | 48,000 |
+| Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Dual energy beams | 28,920 | 19,216 |
+
+Beam weapons, ion blocks, power, and thrust are the useful salvage.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 3 cargo containers. Where you may meet it: inner-space VOID formations, alone or leading a wing of two Stingrays or two Wraiths.
+
+## Wraith
+
+*A fast close-range screen bristling with point-defense lasers — it swats your missiles from the air while it swarms you.*
+
+**Specs:** Large-grid ship, ~1,193 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** escort screen, **C tier**, **Nominal: 62,400 · Sustained: 62,400 DPS**. It fights as a close brawler (Horsefly), closing to about **400 m** and breaking off beyond **700 m**. Its dense laser fit both engages ships and intercepts incoming missiles and meteors, so it screens larger Void hulls as well as attacking directly.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| PDX Laser T2 | 16 | 2,500 m | Energy beam | 38,400 | 38,400 |
+| T2 Gimbal Laser Armored | 8 | 2,500 m | Energy beam | 19,200 | 19,200 |
+| T1 PDX Laser | 8 | 2,500 m | Energy beam | 4,800 | 4,800 |
+
+Beam weapons, power, and thrust are the salvage.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 9 cargo containers. Where you may meet it: inner and outer VOID formations, usually screening a larger hull or hunting in pairs, sometimes escorting a Horror or a Stingray.
 
 ## Urchin S
 

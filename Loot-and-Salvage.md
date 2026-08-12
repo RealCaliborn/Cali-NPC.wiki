@@ -28,6 +28,7 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 
 | Ship | Faction | Tech salvage | Prototech blocks |
 |---|---|---|---|
+| ThunderKraken | VOID | 11,586 Tech8x | — |
 | MRC07 | GIRR | 4,457 Tech8x | — |
 | Captured Cruiser | GIRR | 141 Tech2x; 4,030 Tech8x | — |
 | Modified Merchant | GIRR | 2,632 Tech8x | — |
@@ -39,16 +40,21 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 | Bulk Freighter | PRTH | 1,338 Tech8x | LargePrototechJumpDrive x1 |
 | Modified Transport | GIRR | 1,214 Tech8x | — |
 | Repurposed Passenger Transport | GIRR | 1,124 Tech8x | — |
+| Garbage Dump | GIRR | 632 Tech2x; 720 Tech4x; 930 Tech8x | LargeBlockPrototechBattery x2, LargeBlockPrototechGyro x12 |
 | Hoplon | PRTH | 880 Tech8x | — |
 | Sentinel-M | BASS | 877 Tech2x | — |
 | Modified Cargo Hauler | GIRR | 850 Tech8x | — |
 | Lamprey | VOID | 838 Tech8x | — |
 | Lamprey B | VOID | 822 Tech8x | — |
+| The Sword of Justice | GKNT | 480 Tech2x; 592 Tech4x; 808 Tech8x | LargeBlockPrototechGyro x8 |
 | Scarab | ECHO | 465 Tech2x; 248 Tech8x | — |
 | Thunderbolt | PRTH | 608 Tech8x | — |
-| The Sword of Justice | GKNT | 600 Tech8x | LargeBlockPrototechGyro x8 |
 | Stingray | VOID | 150 Tech2x; 390 Tech8x | — |
 | Chordata | VOID | 520 Tech8x | — |
+| Horror | VOID | 2,596 Tech2x; 336 Tech4x; 520 Tech8x | — |
+| Eradicator | PRTH | 876 Tech2x; 907 Tech4x; 520 Tech8x | — |
+| Wraith | VOID | 1,076 Tech2x; 320 Tech4x; 260 Tech8x | — |
+| Bird Of Prey | PRTH | 740 Tech2x; 424 Tech4x; 224 Tech8x | — |
 | Mahi | VOID | 80 Tech2x; 402 Tech8x | — |
 | Speartip | PRTH | 328 Tech8x | LargeBlockPrototechGyro x2 |
 | Class B Probe | GIRR | 183 Tech8x | — |
@@ -74,11 +80,11 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 | Mandir (Trade Station) | ECHO | — | — |
 | Port Royal (Trade Station) | ECHO | — | — |
 
-**About Prototech:** these vanilla blocks—found on The Sword of Justice, Kraken, Trident, Bulk Freighter, Speartip, and Speartip-FG—do not grind back into their own component. Most build components instead convert to a **Prototech Scrap** ingot, and the blocks have a reduced disassembly yield. The counts identify ships with Prototech-tier hardware worth stripping, not precise salvage totals.
+**About Prototech:** these vanilla blocks—found on The Sword of Justice, Garbage Dump, Kraken, Trident, Bulk Freighter, Speartip, and Speartip-FG—do not grind back into their own component. Most build components instead convert to a **Prototech Scrap** ingot, and the blocks have a reduced disassembly yield. The counts identify ships with Prototech-tier hardware worth stripping, not precise salvage totals.
 
 ## Risk and ownership
 
-Salvage is not reputation-neutral. Damaging or grinding neutral ECHO property reduces ECHO standing and can also harm Golden Knight relations; Poseidon's Wrath's relationship likewise responds to player conduct. A disabled grid may still have live turrets, armed warheads, nuclear torpedoes, drones, or arriving reinforcements. Kraken contains **8 armed warheads**; Leviathan, MRC07, Kraken, ThunderKraken, Trident, Chordata, Lamprey, Lamprey B, and Hoplon carry Shiva nuclear weapons. Boss cores can explode on death.
+Salvage is not reputation-neutral. Damaging or grinding neutral ECHO property reduces ECHO standing and can also harm Golden Knight relations; Poseidon's Wrath's relationship likewise responds to player conduct. A disabled grid may still have live turrets, armed warheads, nuclear torpedoes, drones, or arriving reinforcements. Kraken contains **8 armed warheads**; Leviathan, MRC07, Kraken, Trident, Chordata, Lamprey, Lamprey B, Hoplon, Garbage Dump, and The Sword of Justice carry Shiva nuclear weapons. Boss cores can explode on death.
 
 NPC weapons replenish while the encounter is active. That is a combat rule, not a loot guarantee. Plan salvage around blocks and legitimate container rewards rather than assuming a particular ammunition quantity.
 

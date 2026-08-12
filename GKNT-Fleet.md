@@ -44,20 +44,24 @@ The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in
 
 *A heavily armored capital ship flying Golden Knights colors — this is the law showing up in force.*
 
-**Specs:** Large-grid ship, 2,194 blocks, single Remote Control; shield fitted at spawn (no built-in shields). Carries a jump drive, the only Golden Knights ship that does.
+**Specs:** Large-grid ship, ~2,278 blocks; shield fitted at spawn (no built-in shields). Carries jump drives, the only Golden Knights ship that does.
 
-**Role / tier:** capital flagship, **C tier** by measured firepower (**94,800 known DPS, several mounts still unverified**), but the encounter treats it as boss-tier. Its 4 Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total. It has its own spacing rule, separate from the shared one used by Poseidon's Wrath's Trident and Void Walkers' Kraken/Leviathan: a second Sword of Justice won't spawn nearby, yet it doesn't coordinate with the other factions' bosses at all, so a Trident or Kraken encounter can still turn up independently at the same time. Its Poseidon's Wrath-style standoff-capital autopilot favors railguns and guided weapons over close-range brawling; exact engagement distances are unverified. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
+**Role / tier:** capital flagship, **B tier**, **Nominal: 425,670 · Sustained: 51,666 DPS**. A heavier refit stacked more large-caliber and railgun turrets and a full missile/ordnance battery onto what the hull already carried, and the encounter treats it as boss-tier. Its nominal figure is driven by two 500 mm gun turrets; its 4 Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total. It has its own spacing rule, separate from the shared one used by Poseidon's Wrath's Trident and Void Walkers' Kraken/Leviathan: a second Sword of Justice won't spawn nearby, yet it doesn't coordinate with the other factions' bosses at all, so a Trident or Kraken encounter can still turn up independently at the same time. Its standoff-capital autopilot (Horsefly) holds a **2,000–2,250 m** band, favoring heavy guns and guided ordnance over close-range brawling. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
 
-| Weapon | Count | Maximum range | Ammunition | DPS contribution |
-|---|---:|---|---|---:|
-| T1 PDX Laser | 16 | 2,500 m | Energy beam | 9,600 |
-| Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — |
-| 150mm Railgun Turret | 4 | 4,000 m | Railgun ammunition | 24,000 |
-| Nova Strike Turret (3-barrel) | 4 | 4,500 m, will not engage inside 500 m | Plasma | 55,000 |
-| 75mm Railgun Turret | 2 | 3,000 m | Railgun | 6,200 |
-| T1 Gimbal Laser Armored | 8 | Unverified | Energy beam (unverified variant) | Unverified |
-| Gladius Heavy Laser | 4 | Laser 2,500 m; ion 750 m | Dual energy beams | Unverified |
+**Ordnance:** 4× Shiva (up to ~3,300,000, ~120 s cycles) and 4× M42 (up to ~128,000 explosive or ~416,000 kinetic per coordinated salvo, then ~20 s reload).
 
-Heavily plated for a Golden Knights hull — hundreds of heavy armor blocks make this the toughest thing the faction fields, not a fast interceptor. Salvage priorities are the railgun and plasma turrets, the jump drive, and intact power/thrust systems. The measured DPS total excludes the T1 Gimbal Laser Armored and Gladius Heavy Laser mounts because their output remains unverified for this specific hull.
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| T1 PDX Laser | 8 | 2,500 m | Energy beam | 4,800 | 4,800 |
+| T1 Gimbal Laser Armored | 8 | 2,500 m | Energy beam | 4,800 | 4,800 |
+| 75mm Railgun Turret | 4 | 3,000 m | 75 mm railgun ammunition | 12,400 | 3,100 |
+| Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — | — |
+| Shiva Missile Pod | 4 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
+| M42 Archer Missile Pod | 4 | 10,000 m | Guided explosive missiles | — | — |
+| 500mm Gun Turret | 2 | 5,000 m main gun; 1,200 m gatlings | AP shells | 332,000 | 17,714 |
+| Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Dual energy beams | 28,920 | 19,216 |
+| Mark II MAC | 1 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 42,750 | 2,036 |
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Where you may meet it: an extremely rare natural encounter in deep space, or an extremely rare reward for the highest Golden Knights reputation standing.
+Heavily plated for a Golden Knights hull — hundreds of heavy armor blocks make this the toughest thing the faction fields, not a fast interceptor. Salvage priorities are the 500 mm gun turrets, the MAC and railguns, the missile racks, the jump drives, and intact power/thrust systems. The Shiva warheads make close work hazardous.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 13 cargo containers. Where you may meet it: an extremely rare natural encounter in deep space, or an extremely rare reward for the highest Golden Knights reputation standing.

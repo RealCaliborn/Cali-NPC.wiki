@@ -72,6 +72,31 @@ Heavy weapons, torpedoes, power, and jump/propulsion components dominate salvage
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 additional cargo container. Where you may meet it: inner-space pirate formations, sometimes with Modified Miner and Modified Merchant escorts.
 
+## Garbage Dump
+
+*A scavenged wreck welded into a warship — and it's tougher than it looks.*
+
+**Specs:** Large-grid ship, ~3,169 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** convoy heavy, **C tier**, **Nominal: 113,780 · Sustained: 98,557 DPS**. It fights as a HorseFighter, closing to about **2,000 m** and breaking off beyond **2,250 m** behind a pair of 300 mm gun turrets, three Gladius heavy lasers, and layered laser mounts. Its real threat is its ordnance: for a junk hull it carries an outsized nuclear-torpedo battery.
+
+**Ordnance:** 6× Shiva (up to ~4,950,000, each ~825,000 with a ~50 m blast and a genuine EMP field, ~120 s cycles) and 6× MA Derecho Missile Storm (~4,000 per missile, ~48,000/s while firing, then ~8.67 s reload).
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| T1 PDX Laser | 18 | 2,500 m | Energy beam | 10,800 | 10,800 |
+| T1 Gimbal Laser Armored | 12 | 2,500 m | Energy beam | 7,200 | 7,200 |
+| MA Derecho Missile Storm | 6 | 4,500 m | Guided missile | — | — |
+| Shiva Missile Pod | 6 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
+| T2 Gimbal Laser Armored | 6 | 2,500 m | Energy beam | 14,400 | 14,400 |
+| Gladius Heavy Laser | 3 | Laser 2,500 m; ion 750 m | Dual energy beams | 43,380 | 28,824 |
+| 300mm Gun Turret | 2 | 4,000 m | AP shells | 34,000 | 34,000 |
+| 203mm Gun Turret | 1 | 3,500 m | AP/HE shells | 4,000 | 3,333 |
+
+Heavy gun turrets, missile racks, lasers, power, and thrust are the salvage — but the Shiva warheads make close work hazardous.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 22 cargo containers. Where you may meet it: mid-convoy as a heavy — alone, escorting a hauler, or riding with a miner and merchant.
+
 ## Modified Transport
 
 *A transport hull rebuilt as a heavily armored gun ship.*

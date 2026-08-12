@@ -13,13 +13,16 @@ VOID is hostile by default. Its encounters are combat problems rather than a tra
 | Hull | Tier | Role |
 |---|---:|---|
 | [Leviathan](VOID-Fleet#leviathan) | S | Capital boss |
-| [ThunderKraken / Kraken](VOID-Fleet#kraken-and-thunderkraken) | A | Armed-warhead brawler / long-range variant |
+| [Kraken](VOID-Fleet#kraken) | A | Armed-warhead carrier brawler |
+| [ThunderKraken](VOID-Fleet#thunderkraken) | A | Railgun/beam carrier boss |
 | [Chordata](VOID-Fleet#chordata) | A | Heavy long-range hunter |
+| [Horror](VOID-Fleet#horror) | C | Standoff beam hunter |
 | [Lamprey](VOID-Fleet#lamprey) | A | MAC standoff ship |
 | [Stingray](VOID-Fleet#stingray) | B | Heavy gunship |
 | [Lamprey B](VOID-Fleet#lamprey-b) | B | Torpedo/MAC standoff ship |
 | [StingBro](VOID-Fleet#stingbro) | D | Beam-saturation rack |
 | [Urchin S](VOID-Fleet#urchin-s) | C | Railgun/ion skirmisher |
+| [Wraith](VOID-Fleet#wraith) | C | Close-range escort screen |
 | [Urchin B](VOID-Fleet#urchin-b) | D | Light laser/missile attacker |
 | [Stingbaby](VOID-Fleet#stingbaby) | D | Swarm fighter |
 | [Hunter](VOID-Fleet#hunter) | D | Close-range gun platform |
