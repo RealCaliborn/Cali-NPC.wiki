@@ -29,7 +29,7 @@ Most encounter grids are destructible. Editability varies by encounter role; tha
 
 ## Replenishment
 
-Nearly all encounter groups—**197 of 201**—enable system replenishment. The four exceptions are the unarmed reward pods for easy and medium ECHO and Poseidon's Wrath maydays. In gameplay terms, active combat grids restock their weapon systems so a long fight does not make them harmless merely by waiting out their first magazines. This applies to their operation as NPC encounters; the wiki does not treat their ammunition as a player reward.
+Nearly all encounter groups—**422 of 430**—enable system replenishment. The eight exceptions are the unarmed mayday reward pods for ECHO and Poseidon's Wrath (the easy, medium, and expanded medium/hard reward pods for each). In gameplay terms, active combat grids restock their weapon systems so a long fight does not make them harmless merely by waiting out their first magazines. This applies to their operation as NPC encounters; the wiki does not treat their ammunition as a player reward.
 
 ## Departure and cleanup
 

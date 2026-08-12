@@ -10,7 +10,7 @@ All BASS grids replenish their weapon systems during an encounter. Counts are in
 
 **Specs:** Large-grid ship, ~350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** sentinel, **D tier**, **Nominal: 3,600 · Sustained: 3,600 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, bringing its PDX lasers, Gimbal Laser, and torpedoes to bear. Its eight PDT turrets are point defense — they engage incoming missiles only and never fire on ships, so they add nothing to the DPS above. One variant can call additional sentinels; encounters field one to three Sentinel-M hulls and may add Sentinel-G support.
+**Role / tier:** sentinel, **D tier**, **Nominal: 3,600 · Sustained: 3,600 DPS**. It closes to about **400 m** and breaks off beyond **700 m**, bringing its PDX lasers, Gimbal Laser, and torpedoes to bear. Its eight PDT turrets are point defense — they engage incoming missiles only and never fire on ships, so they add nothing to the DPS above. One variant can call additional sentinels; encounters field one to five Sentinel-M hulls and may add Sentinel-G support.
 
 **Ordnance:** 7× M-1 provide up to ~7,000,000 per coordinated launch on ~30 s cycles.
 
@@ -23,7 +23,7 @@ All BASS grids replenish their weapon systems during an encounter. Counts are in
 
 The mixed battery gives broad coverage rather than a safe rear quarter. Salvage priorities are the torpedo and beam systems plus intact propulsion and power components.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several additional cargo containers. Where you may meet it: space sentinel formations, alone or with up to two more Sentinel-M ships and Sentinel-G support.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several additional cargo containers. Where you may meet it: space sentinel formations, alone or with up to four more Sentinel-M ships and Sentinel-G support.
 
 ## Sentinel-G
 

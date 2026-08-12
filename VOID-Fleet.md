@@ -4,6 +4,8 @@
 
 VOID grids replenish weapons during active encounters. Numeric totals are continuous-fire gunnery only; guided ordnance and drone hazards are listed separately because their payload/cycle mechanics are not comparable to gun DPS. Their largest hulls layer long-range ordnance over aggressive movement. Nuclear or armed conventional warheads make some kills dangerous at point-blank range. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
 
+Most of the VOID combat fleet also spawns carrying a **jetpack-suppression field** — get close and your jetpack cuts out, so you cannot simply fly past their guns to board or flank. This is the same field the BASS sentinels use, and VOID carries it more widely than any other faction; see [Spawn Manipulations](Spawn-Manipulations#suppressor-fields-armor-block-replacement).
+
 ## Leviathan
 
 *The largest VOID presence does not enter a battle so much as become its horizon.*

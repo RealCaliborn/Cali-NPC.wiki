@@ -52,6 +52,18 @@ Every turret on the ship is reset to a common configuration:
 - **Shifts block colour hue** by a random amount.
 - Carries a block-build-state reduction setting that is **disabled** (`ReduceBlockBuildStates:false`), so ships do not spawn pre-damaged from this profile.
 
+## Suppressor fields (armor-block replacement)
+
+Separately from the manipulation profiles above, some spawn groups set `ReplaceArmorBlocksWithModules`, which swaps a designated armor block on the grid for a functional module as the ship spawns. Cali-NPC uses this to inject **suppressor fields** — area-effect blocks from Modular Encounters Systems itself that disable a player capability while you are inside their range:
+
+| Suppressor | Effect (from the block definition) | Who carries it |
+|---|---|---|
+| **Jetpack Suppression Field** | Suppresses the operation of jetpacks in range | Void Walkers (most of the combat fleet — Leviathan, Kraken, Chordata, Lamprey and Lamprey B, Stingray, Urchin S and B, Hunter, Mahi) and **BASS** (both Sentinel-M and Sentinel-G) |
+| **Energy Suppression Field** | Depletes engineer-suit energy if you get close | A Void Walkers group |
+| **Nanobot Suppression Field** | Suppresses nanite/nanobot build-and-repair technologies in range — an anti-repair/anti-salvage measure | A Gerry's Regiment group |
+
+The jetpack field is the widespread one: get close to a Void Walkers or BASS ship and you cannot simply fly past its guns to board or flank. It is not unique to BASS — the Void Walkers fleet actually carries it more widely. Because the module is added by the spawn system in place of an armor block, it is present on the spawned NPC hull but is not part of the prefab you salvage.
+
 ## Why it matters to players
 
 - A freshly disabled hull you board will not have the spawn-time thrust and gyro multipliers once it is yours; those are NPC-only tuning.
@@ -60,4 +72,4 @@ Every turret on the ship is reset to a common configuration:
 
 ## Verification
 
-All values are read directly from `Data/Encounters/Manipulations/Manipulations.sbc` and the `ManipulationProfiles` references across the mod's spawn groups. Behavior is confirmed structurally against the definitions, not by live playtesting.
+All values are read directly from `Data/Encounters/Manipulations/Manipulations.sbc`, the `ManipulationProfiles` references across the mod's spawn groups, and the `ReplaceArmorBlocksWithModules` / `ModulesForArmorReplacement` settings for the suppressor fields. Behavior is confirmed structurally against the definitions, not by live playtesting.
