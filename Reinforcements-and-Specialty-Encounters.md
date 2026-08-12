@@ -9,7 +9,7 @@ Reinforcements may be absent from the original contact listing and jump in elsew
 - **Fighter bays / replace loops:** Carriers relaunch fighters as they die. Kill the carrier, not the endless fighters.
 - **Armor-breach reserves:** A boss calls one heavy reinforcement when it first takes armor (deformation) damage. The trigger is initial hull damage, not shield loss, so expect a new threat as soon as you reach the armor.
 - **Call-for-support tiers:** Attacking cargo or station traffic summons scaled backup. Bigger targets produce heavier responses.
-- **Mayday sieges:** Approaching a PRTH or ECHO station under attack can drop you into a multi-wave assault from one of several factions, with a loot reward for clearing it. Easy, Medium, and Hard variants exist, but their configured threat gates are disabled. See [Station Maydays](Station-Maydays) for the attacker matrix, wave manifests, and rewards.
+- **Mayday sieges:** Approaching a PRTH or ECHO station under attack can drop you into a multi-wave assault from one of several factions, with a loot reward for clearing it. Easy, Medium, and Hard variants exist, gated by your combat strength within 10 km (roughly 1,000 / 2,000 / 5,000 threat), so a lightly armed player may see none. See [Station Maydays](Station-Maydays) for the attacker matrix, wave manifests, and rewards.
 - **Protection escorts:** Guardian fighters turn on you if you harm the grid they are escorting.
 - **Traps & decoys:** Bait ships may spring ambushes or self-destruct.
 - **Coordination / target-sharing:** Aggroing one ship can vector the whole nearby group onto you. This is mod-wide and applies to every faction.

@@ -13,7 +13,7 @@ For where the ships in these waves sit on the firepower ladder, see [Danger Scal
   - **PRTH-defended stations** can be assaulted by **VOID, ECHO, GIRR, or BASS**.
   - **ECHO-defended stations** can be assaulted by **VOID, PRTH, GIRR, or BASS**.
   - GKNT never assaults a station (see [GKNT below](#a-note-on-gknt)).
-- **Configured difficulty bands:** the definitions contain the following values within 10 km, but disabled MES threat checks mean they do not currently restrict which variant can spawn:
+- **Difficulty is gated by your threat.** Every station variant carries an enabled MES threat check (`UseThreatLevelCheck:true`) measured within 10 km. The bands do not overlap, so your combat strength in the area decides which tier is eligible:
 
 | Difficulty | Threat within 10 km | Waves |
 |---|---|---:|
@@ -21,7 +21,9 @@ For where the ships in these waves sit on the firepower ladder, see [Danger Scal
 | Medium | 2,000 – 4,999 | 5 |
 | Hard | 5,000 + | 5 |
 
-MES selects among otherwise eligible variants using normal encounter selection and relative frequency weights. Do not infer the wave count from nearby threat alone.
+A threat score below 1,000 leaves **no** mayday eligible at all, which is the main reason they rarely appear for a lightly armed or solo player. Within the eligible tier, MES picks the specific station and attacking faction using normal encounter selection and relative frequency weights.
+
+- **How the station itself arrives.** Mayday stations are **space random encounters**: they appear only as you travel through open space, not while you sit parked, and only in space (there is no atmospheric or planetary mayday). Each variant rolls at a low frequency, and a new mayday will not spawn within **30 km** of an existing one, so they stay spread out rather than stacking up.
 
 The tables below list the **initial ships in each wave**. Carrier fighter bays, distress calls, escort launches, and boss reinforcements can add considerably more ships.
 
