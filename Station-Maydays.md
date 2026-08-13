@@ -13,17 +13,17 @@ For where the ships in these waves sit on the firepower ladder, see [Danger Scal
   - **PRTH-defended stations** can be assaulted by **VOID, ECHO, GIRR, or BASS**.
   - **ECHO-defended stations** can be assaulted by **VOID, PRTH, GIRR, or BASS**.
   - GKNT never assaults a station (see [GKNT below](#a-note-on-gknt)).
-- **Difficulty is gated by your threat.** Every station variant carries an enabled MES threat check (`UseThreatLevelCheck:true`) measured within 10 km. The bands do not overlap, so your combat strength in the area decides which tier is eligible:
+- **Any difficulty can appear, whatever your strength.** As of 3.6.0 the mayday threat gate was removed (`UseThreatLevelCheck:false`), so your combat strength no longer decides which tier you see — Easy, Medium, and Hard are all eligible from the very start of a run. The three tiers differ only in how many waves they run and how large the attacking formations are:
 
-| Difficulty | Threat within 10 km | Waves |
-|---|---|---:|
-| Easy | 500 – 1,999 | 3 |
-| Medium | 2,000 – 4,999 | 5 |
-| Hard | 5,000 + | 5 |
+| Difficulty | Waves |
+|---|---:|
+| Easy | 3 |
+| Medium | 5 |
+| Hard | 5 |
 
-A threat score below 500 leaves **no** mayday eligible at all, so a barely-armed or fresh player still sees only passive trade stations. As of 3.6.0 the Easy floor was lowered from 1,000 to 500, so the scripted station battles open up much sooner in a run. Within the eligible tier, MES picks the specific station and attacking faction using normal encounter selection and relative frequency weights.
+This means even a lightly-armed or brand-new player can be pulled into a Hard, five-wave capital battle — the scripted maydays are no longer something you have to grow into. MES picks the specific station, difficulty, and attacking faction using normal encounter selection and relative frequency weights (the tiers share the same weight). *(Before 3.6.0 these were threat-gated: Easy needed 1,000 combat score nearby, Medium 2,000, Hard 5,000.)*
 
-- **How the station itself arrives.** Mayday stations are **space random encounters**: they appear only as you travel through open space, not while you sit parked, and only in space (there is no atmospheric or planetary mayday). As of 3.6.0 each variant rolls at a **raised** frequency while passive trade stations were made **less** common, so above the threat floor the scripted maydays are now the more common station event rather than filler you rarely see. A new mayday still will not spawn within **30 km** of an existing one, so they stay spread out rather than stacking up.
+- **How the station itself arrives.** Mayday stations are **space random encounters**: they appear only as you travel through open space, not while you sit parked, and only in space (there is no atmospheric or planetary mayday). As of 3.6.0 each variant rolls at a **raised** frequency while passive trade stations were made **less** common, so scripted maydays are now the more common station event rather than filler you rarely see. A new mayday still will not spawn within **30 km** of an existing one, so they stay spread out rather than stacking up.
 
 The tables below list the **initial ships in each wave**. Carrier fighter bays, distress calls, escort launches, and boss reinforcements can add considerably more ships.
 
