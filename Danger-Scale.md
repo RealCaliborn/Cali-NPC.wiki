@@ -56,7 +56,9 @@ C tier can shred small grids and work ships and can mission-kill an unprepared l
 | [Urchin S](VOID-Fleet#urchin-s) | VOID | Nominal: 158,250 · Sustained: 28,254 | — |
 | [Eradicator](PRTH-Fleet#eradicator) | PRTH | Nominal: 148,614 · Sustained: 81,206 | Point defense: 8× Discoball (not counted) |
 | [Bulk Freighter](PRTH-Fleet#bulk-freighter) | PRTH | Nominal: 148,414 · Sustained: 134,947 | Escalation: cargo variants call Thunderbolt, Speartip, or Hoplon support; Ordnance: 6× M58 Archer, 1× M42 Archer |
+| [Minotaur](PRTH-Fleet#minotaur) | PRTH | Nominal: 136,920 · Sustained: 79,216 | Point defense: 4× Discoball (not counted); Reinforcement: maintained Trident heavy shield-breaker |
 | [Bird Of Prey](PRTH-Fleet#bird-of-prey) | PRTH | Nominal: 129,356 · Sustained: 47,928 | — |
+| [Modified Surveyor](GIRR-Fleet#modified-surveyor) | GIRR | Nominal: 127,320 · Sustained: 69,616 | — |
 | [Garbage Dump](GIRR-Fleet#garbage-dump) | GIRR | Nominal: 113,780 · Sustained: 98,557 | EMP: Shiva Missile Pod; Ordnance: 6× Shiva, 6× Derecho |
 | [Modified Merchant](GIRR-Fleet#modified-merchant) | GIRR | Nominal: 78,892 · Sustained: 69,292 | — |
 | [Class A Probe](GIRR-Fleet#class-a-probe) | GIRR | Nominal: 65,000 · Sustained: 7,224 | Escalation: trap variants call GIRR haulers, transports, miners, or merchants; Trap 2 can call up to 6 |

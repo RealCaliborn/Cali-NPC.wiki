@@ -97,6 +97,25 @@ Heavy gun turrets, missile racks, lasers, power, and thrust are the salvage — 
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 22 cargo containers. Where you may meet it: mid-convoy as a heavy — alone, escorting a hauler, or riding with a miner and merchant.
 
+## Modified Surveyor
+
+*A survey vessel up-gunned into an all-energy GIRR shieldbreaker.*
+
+**Specs:** Large-grid ship, ~1,280 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** energy shieldbreaker cruiser, **C tier**, **Nominal: 127,320 · Sustained: 69,616 DPS**. Its offense is entirely energy — every mount hits shields at 10× (the Gladius ion beam at 50×) — so it strips shields fast. It fights as a HorseFighter, closing to about **1,500 m** and breaking off beyond **2,250 m**, holding at standoff so its Guardian T4 beam and laser battery all stay in range. No ordnance.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| Guardian T4 Beam | 1 | 2,500 m | Continuous energy beam | 72,000 | 24,000 |
+| Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Dual energy beams | 28,920 | 19,216 |
+| T2 PDX Laser | 6 | 2,500 m | Energy beam | 14,400 | 14,400 |
+| T2 Fixed Laser | 5 | 2,500 m | Fixed energy beam | 12,000 | 12,000 |
+
+Guardian beam, heavy lasers, power, and thrust are the salvage.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 3 cargo containers. Where you may meet it: as anti-shield support for a GIRR combatant — alongside a Captured Cruiser or an MRC07, stripping shields so the heavier hull finishes the kill.
+
 ## Modified Transport
 
 *A transport hull rebuilt as a heavily armored gun ship.*

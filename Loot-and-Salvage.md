@@ -53,7 +53,9 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 | Chordata | VOID | 520 Tech8x | — |
 | Horror | VOID | 2,596 Tech2x; 336 Tech4x; 520 Tech8x | — |
 | Eradicator | PRTH | 876 Tech2x; 907 Tech4x; 520 Tech8x | — |
+| Modified Surveyor | GIRR | 1,232 Tech2x; 852 Tech4x; 370 Tech8x | — |
 | Wraith | VOID | 1,076 Tech2x; 320 Tech4x; 260 Tech8x | — |
+| Minotaur | PRTH | 1,141 Tech2x; 996 Tech4x; 260 Tech8x | LargeBlockPrototechGyro x2 |
 | Bird Of Prey | PRTH | 740 Tech2x; 424 Tech4x; 224 Tech8x | — |
 | Mahi | VOID | 80 Tech2x; 402 Tech8x | — |
 | Speartip | PRTH | 328 Tech8x | LargeBlockPrototechGyro x2 |
@@ -80,7 +82,7 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 | Mandir (Trade Station) | ECHO | — | — |
 | Port Royal (Trade Station) | ECHO | — | — |
 
-**About Prototech:** these vanilla blocks—found on The Sword of Justice, Garbage Dump, Kraken, Trident, Bulk Freighter, Speartip, and Speartip-FG—do not grind back into their own component. Most build components instead convert to a **Prototech Scrap** ingot, and the blocks have a reduced disassembly yield. The counts identify ships with Prototech-tier hardware worth stripping, not precise salvage totals.
+**About Prototech:** these vanilla blocks—found on The Sword of Justice, Garbage Dump, Kraken, Trident, Bulk Freighter, Speartip, Speartip-FG, and Minotaur—do not grind back into their own component. Most build components instead convert to a **Prototech Scrap** ingot, and the blocks have a reduced disassembly yield. The counts identify ships with Prototech-tier hardware worth stripping, not precise salvage totals.
 
 ## Risk and ownership
 

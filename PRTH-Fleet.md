@@ -135,6 +135,27 @@ Autocannons, the MAC fixed guns, power, and thrust are the salvage.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 3 cargo containers. Where you may meet it: mixed Poseidon's Wrath strike groups — with Nymphs, a Hoplon, a Speartip, a Thunderbolt, an Eradicator, or a second Bird Of Prey.
 
+## Minotaur
+
+*A heavy Poseidon's Wrath shield-breaker built to answer the Trident's call.*
+
+**Specs:** Large-grid ship, ~1,299 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** heavy energy shieldbreaker escort, **C tier**, **Nominal: 136,920 · Sustained: 79,216 DPS**. Its offense is all energy — every gun hits shields at 10× (the Gladius ion beam at 50×). It fights as a HorseFighter, closing to about **1,500 m** and breaking off beyond **2,250 m**, holding at standoff so its Guardian T4 beam and fixed-laser battery keep firing. Its 4 Discoball Laser AMS mounts are point defense (never fire on ships) and are excluded from the total. No ordnance.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| Guardian T4 Beam | 1 | 2,500 m | Continuous energy beam | 72,000 | 24,000 |
+| Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Dual energy beams | 28,920 | 19,216 |
+| T2 Fixed Laser | 8 | 2,500 m | Fixed energy beam | 19,200 | 19,200 |
+| T1 PDX Laser | 12 | 2,500 m | Energy beam (also intercepts missiles) | 7,200 | 7,200 |
+| T2 PDX Laser | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
+| Discoball Laser AMS | 4 | 1,500 m | Point defense — never fires on ships | — | — |
+
+Guardian beam, fixed lasers, the point-defense screen, power, and thrust are the salvage.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 3 cargo containers. Where you may meet it: anchoring a Poseidon's Wrath strike group (with Nymphs, a Thunderbolt, or a Hoplon), or called in as the Trident's maintained heavy shield-breaker — the Trident sustains a live Minotaur and redeploys it when destroyed.
+
 ## Cargo Hauler
 
 *The manifest says freight; the eight heavy bolters say military logistics.*

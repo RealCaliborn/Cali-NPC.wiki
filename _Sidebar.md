@@ -15,6 +15,7 @@
 - [GIRR Fleet](GIRR-Fleet)
 - [GKNT Fleet](GKNT-Fleet)
 - [BASS Fleet](BASS-Fleet)
+- [Faction Color Palettes](Faction-Color-Palettes)
 
 **Systems**
 - [Encounters](Encounters)
