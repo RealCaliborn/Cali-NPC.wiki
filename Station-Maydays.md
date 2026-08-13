@@ -17,13 +17,13 @@ For where the ships in these waves sit on the firepower ladder, see [Danger Scal
 
 | Difficulty | Threat within 10 km | Waves |
 |---|---|---:|
-| Easy | 1,000 – 1,999 | 3 |
+| Easy | 500 – 1,999 | 3 |
 | Medium | 2,000 – 4,999 | 5 |
 | Hard | 5,000 + | 5 |
 
-A threat score below 1,000 leaves **no** mayday eligible at all, which is the main reason they rarely appear for a lightly armed or solo player. Within the eligible tier, MES picks the specific station and attacking faction using normal encounter selection and relative frequency weights.
+A threat score below 500 leaves **no** mayday eligible at all, so a barely-armed or fresh player still sees only passive trade stations. As of 3.6.0 the Easy floor was lowered from 1,000 to 500, so the scripted station battles open up much sooner in a run. Within the eligible tier, MES picks the specific station and attacking faction using normal encounter selection and relative frequency weights.
 
-- **How the station itself arrives.** Mayday stations are **space random encounters**: they appear only as you travel through open space, not while you sit parked, and only in space (there is no atmospheric or planetary mayday). Each variant rolls at a low frequency, and a new mayday will not spawn within **30 km** of an existing one, so they stay spread out rather than stacking up.
+- **How the station itself arrives.** Mayday stations are **space random encounters**: they appear only as you travel through open space, not while you sit parked, and only in space (there is no atmospheric or planetary mayday). As of 3.6.0 each variant rolls at a **raised** frequency while passive trade stations were made **less** common, so above the threat floor the scripted maydays are now the more common station event rather than filler you rarely see. A new mayday still will not spawn within **30 km** of an existing one, so they stay spread out rather than stacking up.
 
 The tables below list the **initial ships in each wave**. Carrier fighter bays, distress calls, escort launches, and boss reinforcements can add considerably more ships.
 

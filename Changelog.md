@@ -13,6 +13,10 @@ Player-facing version history for Cali-NPC V3. This mirrors the Workshop changen
 - **A junk heavy for Gerry's Regiment.** The [Garbage Dump](GIRR-Fleet#garbage-dump) is a scavenged wreck welded into a warship, and it's tougher than it looks — it rides mid-convoy as a heavy, and for a junk hull it carries an outsized nuclear-torpedo battery.
 - **The Thunder Kraken is back on its own hull.** For a while the Void Walkers' [ThunderKraken](VOID-Fleet#thunderkraken) had been riding the standard Kraken's body; it's its own energy-and-railgun warship again, carrying twin long-range Guardian beams and heavy laser point-defense, and it now brawls at close-to-mid range instead of lurking at extreme distance. It turns up where it always did: as a Void boss wave, and as the Hard-difficulty finale of Enclave and Poseidon's Wrath station defenses.
 - **The Sword of Justice hits harder.** The Golden Knights' [flagship](GKNT-Fleet#the-sword-of-justice) got a heavier refit — more large-caliber turrets, railguns, and missile and ordnance mounts — moving it up to B tier. Earn enough Golden Knights standing to see it ride to your rescue.
+- **More scripted station battles, sooner.** Passive trade stations now turn up less often, and the multi-wave [station maydays](Station-Maydays) turn up more often — and the Easy tier is now reachable from **500** threat instead of 1,000, so you no longer have to be deep into a run to trigger them.
+- **Golden Knights fly right.** Golden Knights ships had been using the wrong engine-and-gyro tuning, and their reinforcements had none at all; they now use their own, so patrols and escorts maneuver the way they're meant to.
+
+**Credits:** the new ship blueprints in this release — Horror, Wraith, Bird Of Prey, Eradicator, Garbage Dump, and the refit Sword of Justice — are by **Harold DH**.
 
 ## 3.5.0 (2026-08-11)
 
