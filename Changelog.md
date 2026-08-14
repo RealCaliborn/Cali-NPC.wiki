@@ -4,6 +4,11 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.6.1 Hotfix (2026-08-14)
+
+- **Fixed a rare crash.** Destroying a faction's ship could, in rare cases, crash the game as its reputation penalty was applied. Attacking faction ships still costs you standing with them — only the extra one-time hit for finishing the kill was removed.
+
+
 ## 3.6.1 (2026-08-13)
 
 **Two energy shieldbreakers join the fight.**
