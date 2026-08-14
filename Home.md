@@ -49,4 +49,4 @@ Technical reference for how the mod is built on Modular Encounters Systems and R
 | [Triggers and Actions](Triggers-and-Actions) | The event system behind chatter, maydays, reinforcements, reputation, and coordination |
 | [Spawn Manipulations](Spawn-Manipulations) | The on-spawn thrust, shield, and turret changes applied to every ship |
 
-Credits: Modular Encounters Systems by MeridiusIX. Ship blueprints for the Horror, Wraith, Bird Of Prey, Eradicator, Garbage Dump, and Sword of Justice by Harold DH.
+Credits: Modular Encounters Systems by MeridiusIX. Ship blueprints for the Horror, Wraith, Bird Of Prey, Eradicator, Garbage Dump, and Sword of Justice by Madeliefjejsaw (aka Dirty Harry).

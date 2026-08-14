@@ -4,6 +4,16 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.6.1 (2026-08-13)
+
+**Two energy shieldbreakers join the fight.**
+
+- **Gerry's Regiment fields the [Modified Surveyor](GIRR-Fleet#modified-surveyor).** A survey hull rebuilt into an all-energy cruiser that strips shields fast, riding as anti-shield support for the Regiment's warships — break the shieldbreaker screening a warship and that warship is suddenly a lot more exposed.
+- **Poseidon's Wrath fields the [Minotaur](PRTH-Fleet#minotaur).** A heavy shieldbreaker that anchors Poseidon's Wrath strike groups. The [Trident](Reinforcements-and-Specialty-Encounters) also calls it in as a maintained heavy escort — destroy it and another redeploys for as long as the Trident lives.
+
+**Credits:** the Modified Surveyor and Minotaur blueprints are by **Madeliefjejsaw (aka Dirty Harry)**.
+
+
 ## 3.6.0 (2026-08-12)
 
 **New ships across the factions, and the Thunder Kraken returns.**
@@ -13,12 +23,10 @@ Player-facing version history for Cali-NPC V3. This mirrors the Workshop changen
 - **A junk heavy for Gerry's Regiment.** The [Garbage Dump](GIRR-Fleet#garbage-dump) is a scavenged wreck welded into a warship, and it's tougher than it looks — it rides mid-convoy as a heavy, and for a junk hull it carries an outsized nuclear-torpedo battery.
 - **The Thunder Kraken is back on its own hull.** For a while the Void Walkers' [ThunderKraken](VOID-Fleet#thunderkraken) had been riding the standard Kraken's body; it's its own energy-and-railgun warship again, carrying twin long-range Guardian beams and heavy laser point-defense, and it now brawls at close-to-mid range instead of lurking at extreme distance. It turns up where it always did: as a Void boss wave, and as the Hard-difficulty finale of Enclave and Poseidon's Wrath station defenses.
 - **The Sword of Justice hits harder.** The Golden Knights' [flagship](GKNT-Fleet#the-sword-of-justice) got a heavier refit — more large-caliber turrets, railguns, and missile and ordnance mounts — moving it up to B tier. Earn enough Golden Knights standing to see it ride to your rescue.
-- **Two more energy shieldbreakers.** The [Modified Surveyor](GIRR-Fleet#modified-surveyor) is a Gerry's Regiment cruiser with an all-energy loadout built to strip shields — it escorts the Regiment's warships as anti-shield support. The [Minotaur](PRTH-Fleet#minotaur) is a heavy Poseidon's Wrath shieldbreaker that anchors strike groups and is called in by the [Trident](Reinforcements-and-Specialty-Encounters) as a maintained heavy escort: kill it and it redeploys.
-- **Faction repaints, and a palette reference.** The Bird Of Prey, Eradicator, and Sword of Justice were repainted into their factions' colors. A new [Faction Color Palettes](Faction-Color-Palettes) page documents every faction's scheme.
 - **More scripted station battles, for any ship.** Passive trade stations now turn up less often, and the multi-wave [station maydays](Station-Maydays) turn up more often — and they are no longer gated by your combat strength, so any difficulty, including the five-wave Hard battles, can appear regardless of how well-armed you are.
 - **Golden Knights fly right.** Golden Knights ships had been using the wrong engine-and-gyro tuning, and their reinforcements had none at all; they now use their own, so patrols and escorts maneuver the way they're meant to.
 
-**Credits:** the new ship blueprints in this release — Horror, Wraith, Bird Of Prey, Eradicator, Garbage Dump, the refit Sword of Justice, the Modified Surveyor, and the Minotaur — are by **Harold DH**.
+**Credits:** the new ship blueprints in this release — Horror, Wraith, Bird Of Prey, Eradicator, Garbage Dump, and the refit Sword of Justice — are by **Madeliefjejsaw (aka Dirty Harry)**.
 
 ## 3.5.0 (2026-08-11)
 
