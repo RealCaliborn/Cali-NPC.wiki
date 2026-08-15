@@ -8,7 +8,7 @@ Every faction's shielded ships use the same underlying shield system. This page 
 
 A shield's maximum charge isn't a stat carried by the emitter block — it's calculated from the ship itself, and it changes with the ship's condition. Three things drive it:
 
-- **Spare reactor and battery power.** A shield draws on whatever power the grid isn't using for anything else. A ship running its reactors near capacity for thrust and weapons has less shield capacity available than one with power to spare.
+- **Total reactor and battery capacity.** Maximum shield strength scales with how much power the whole grid can produce — more installed reactor and battery capacity means a higher shield ceiling. (Recharge *speed* is a separate matter: it draws only on power that's spare at the moment, so a ship running its reactors hard for thrust and weapons recharges more slowly — but its maximum shield isn't reduced.)
 - **How tightly the shield hugs the hull.** A larger shield bubble is less power-efficient than a tightly-fit one — the same power produces less effective HP the bigger the bubble gets.
 - **How solidly built the hull is.** A hull densely packed with blocks gains more capacity than a hollow hull of the same overall dimensions.
 
@@ -28,16 +28,16 @@ Sustained, concentrated fire is what actually breaks a shield down — spreading
 
 Taking damage generates heat; nothing else does. As heat builds, two separate things happen:
 
-- **Recharge slows down** — at maximum heat, a shield can recharge up to **six times slower** than when cold.
+- **Recharge slows down** — the hotter the shield runs, the slower it recharges (down to around a fifth of its cold rate), and at maximum heat recharge **stops entirely** until the shield cools.
 - **Maximum capacity itself shrinks**, the longer the shield stays hot — this is a real, standing penalty on top of the slower recharge, and it only recovers once the shield has gone undamaged for a while *and* is back to full charge.
 
 Shields have an automatic emergency response to being run hot and low at the same time: they'll vent heat in a burst, trading away some of that standing capacity penalty for a temporary, much faster recharge. This kicks in on its own for NPC ships once heat gets high enough — it's the shield equivalent of an emergency dump, not something a player needs to trigger on them.
 
 ## How a shield actually fails mid-fight
 
-Beyond simple depletion, shield condition creates an escalating chance for damage to bypass the health pool and strike the hull. Below roughly 60% of heat-adjusted charge, each hit rolls a bypass chance that starts at effectively 0% at the threshold and rises to roughly a **1-in-3 chance per hit** when the shield is fully drained and overheated. This chance depends on shield condition rather than the attacking weapon and applies to all fire except the Guardian AI Launcher's deployed drones, which resist this form of penetration.
+Beyond simple depletion, shield condition creates an escalating chance for damage to bypass the health pool and strike the hull. Below roughly 60% of heat-adjusted charge, each hit rolls a bypass chance that starts at effectively 0% at the threshold and rises to roughly a **1-in-3 chance per hit** when the shield is fully drained and overheated.
 
-This makes focus fire important: a lightly damaged shield does not leak damage this way, but one driven into the red does, independently of a weapon's own damage-vs-shields multiplier or bypass chance (see the [Weapons](Weapons) page).
+This chance depends on shield condition rather than the attacking weapon, and applies to all incoming fire. It makes focus fire important: a lightly damaged shield does not leak damage this way, but one driven into the red does, independently of a weapon's own damage-vs-shields multiplier or bypass chance (see the [Weapons](Weapons) page).
 
 ## Equipment that changes the picture
 
@@ -53,4 +53,6 @@ Most mobile cargo ships and haulers carry a single plain emitter with no Enhance
 - GIRR's Modified Cargo Hauler carries two separate shield emitters — a working backup if the primary is destroyed.
 - Poseidon's Wrath's Nymph is the only small-grid ship in the fleet that carries a shield at all.
 
-Every ship's shield generator works without needing a clear line of sight to open space, unlike a player-built shield — this is handled by the spawning system itself rather than being a property of the shield blocks. The shield is injected into each grid at spawn rather than being built into the prefab, applied through the spawn group and its faction manipulation profile. See [Spawn Manipulations](Spawn-Manipulations) for the mechanism.
+Two things set an NPC shield apart from a player's, and both come from the spawning system rather than the shield blocks themselves: it needs no clear line of sight to open space to function, and it comes up **at full charge** the instant the ship spawns instead of having to build up from near-empty. A player-built shield gets neither — it charges from low and can be limited by line-of-sight. This is why an ambushing NPC hits the field already at full shield rather than vulnerable.
+
+Most of this mod's shielded ships have their shield generator built directly into the prefab — including the Enhancer-and-Modulator fit on stations and a few ships. Where a grid isn't built with a shield, the spawn group's faction manipulation profile can add one at spawn (stations always carry theirs directly, as an injected shield can't be added to a static grid). See [Spawn Manipulations](Spawn-Manipulations) for the mechanism.
