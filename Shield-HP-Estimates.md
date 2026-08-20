@@ -52,7 +52,7 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 | Horror | Large | 5,280 | 92×90×90 | 5.97 | **13,260,379** |
 | Chordata † | Large | 5,136 | 32×28×110 | 6.13 | **11,925,081** |
 | Mahi † | Large | 2,820 | 20×20×62 | 3.79 | **10,760,634** |
-| Stingray † | Large | 4,344 | 52×30×88 | 6.35 | **9,358,458** |
+| Stingray † | Large | 4,359 | 52×30×88 | 6.35 | **9,390,773** |
 | Wraith | Large | 3,264 | 68×68×60 | 5.69 | **8,602,980** |
 | Hunter † | Large | 1,272 | 28×25×42 | 3.73 | **4,885,078** |
 | Stingbaby | Small | 93 | 8×5×10 | 0.91 | **1,545,788** |
@@ -76,7 +76,7 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
 | Captured Cruiser | Large | 25,440 | 62×40×100 | 6.00 | **63,609,765** |
-| MRC07 | Large | 27,842 | 112×75×190 | 6.85 | **60,934,986** |
+| MRC07 | Large | 27,854 | 112×75×190 | 6.85 | **60,962,344** |
 | Modified Merchant | Large | 14,496 | 48×30×55 | 5.22 | **41,618,633** |
 | Modified Battleship | Large | 13,920 | 122×65×150 | 6.61 | **31,593,579** |
 | Modified Hauler | Large | 11,280 | 52×32×58 | 5.62 | **30,091,689** |
@@ -112,7 +112,7 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 | Speartip † | Large | 1,392 | 32×22×90 | 5.34 | **3,569,740** |
 | Speartip-FG † | Large | 624 | 32×18×98 | 5.31 | **1,511,539** |
 | Nymph | Small | 135 | 12×12×19 | 1.65 | **1,225,597** |
-| Cargo Hauler † | Large | 274 | 32×32×75 | 5.37 | **638,234** |
+| Cargo Hauler † | Large | 276 | 32×32×75 | 5.37 | **644,057** |
 
 ### BASS
 
