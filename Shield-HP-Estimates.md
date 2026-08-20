@@ -32,7 +32,7 @@ Shields on mobile ships come up **instantly at full charge** when the ship spawn
 
 ## These are in the same league as player shields
 
-NPC shield HP here reaches the **tens of millions**, which is the same scale a player build hits — because it's the *same formula*. A shield's capacity is driven mainly by installed reactor and battery power, and the fleet's warships carry a lot of it (MRC07 alone runs ~35,000 MW of tiered reactors). A player who stacks a **Shield Enhancer + Fortify + a tight sphere-fit on a small dedicated hull** can push *beyond* these numbers — those are real extra multipliers — but the baseline plain-emitter shield an NPC carries is already in this range at equal power. So a big NPC warship is genuinely a tens-of-millions-HP shield target, not a soft one. Ships marked **‡** additionally carry an Enhancer, which (with Fortify, and while near-stationary) can lift them further still — their figure is a floor.
+NPC shield HP here reaches the **tens of millions**, which is the same scale a player build hits — because it's the *same formula*. A shield's capacity is driven mainly by installed reactor and battery power, and the fleet's warships carry a lot of it (MRC07 alone runs ~28,000 MW of installed reactor/battery power). A player who stacks a **Shield Enhancer + Fortify + a tight sphere-fit on a small dedicated hull** can push *beyond* these numbers — those are real extra multipliers — but the baseline plain-emitter shield an NPC carries is already in this range at equal power. So a big NPC warship is genuinely a tens-of-millions-HP shield target, not a soft one. Ships marked **‡** additionally carry an Enhancer, which (with Fortify, and while near-stationary) can lift them further still — their figure is a floor.
 
 ---
 
