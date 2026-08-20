@@ -14,6 +14,8 @@ A shield's maximum charge isn't a stat carried by the emitter block — it's cal
 
 Heat also cuts directly into maximum capacity — see below. Shield strength therefore depends on ship design, available power, and current heat, not just the installed emitter.
 
+For **estimated** maximum shield capacity per ship, see [Estimated Shield HP](Shield-HP-Estimates) — computed from these rules and this server's settings, and flagged there as unconfirmed.
+
 ## Recharge, downtime, and full failure
 
 A shield recharges from spare grid power once it stops taking damage, but not instantly or without limits:
@@ -31,7 +33,7 @@ Taking damage generates heat; nothing else does. As heat builds, two separate th
 - **Recharge slows down** — the hotter the shield runs, the slower it recharges (down to around a fifth of its cold rate), and at maximum heat recharge **stops entirely** until the shield cools.
 - **Maximum capacity itself shrinks**, the longer the shield stays hot — this is a real, standing penalty on top of the slower recharge, and it only recovers once the shield has gone undamaged for a while *and* is back to full charge.
 
-Shields have an automatic emergency response to being run hot and low at the same time: they'll vent heat in a burst, trading away some of that standing capacity penalty for a temporary, much faster recharge. This kicks in on its own for NPC ships once heat gets high enough — it's the shield equivalent of an emergency dump, not something a player needs to trigger on them.
+Shields have an automatic emergency response to being run hot and low at the same time: they'll vent heat in a burst, accepting a deeper, standing cut to maximum capacity as the price of a temporary, much faster recharge. This kicks in on its own for NPC ships once heat gets high enough — it's the shield equivalent of an emergency dump, not something a player needs to trigger on them.
 
 ## How a shield actually fails mid-fight
 
@@ -53,6 +55,10 @@ Most mobile cargo ships and haulers carry a single plain emitter with no Enhance
 - GIRR's Modified Cargo Hauler carries two separate shield emitters — a working backup if the primary is destroyed.
 - Poseidon's Wrath's Nymph is the only small-grid ship in the fleet that carries a shield at all.
 
-Two things set an NPC shield apart from a player's, and both come from the spawning system rather than the shield blocks themselves: it needs no clear line of sight to open space to function, and it comes up **at full charge** the instant the ship spawns instead of having to build up from near-empty. A player-built shield gets neither — it charges from low and can be limited by line-of-sight. This is why an ambushing NPC hits the field already at full shield rather than vulnerable.
+Two things can set an NPC ship's shield apart from a player's, and both come from the spawning system as it activates the shield on a mobile grid rather than from the shield blocks themselves: it needs no clear line of sight to open space to function, and it comes up **at full charge** the instant the ship spawns instead of having to build up from near-empty. A player-built shield gets neither — it charges from low and can be limited by line-of-sight. This is why an ambushing NPC ship hits the field already at full shield rather than vulnerable. Stations are the exception: their shield is part of the permanent saved build, and the spawn system can't apply this activation to a static grid — so a station's shield should not be assumed to come up instant-on and line-of-sight-free the way a mobile ship's does.
 
 Most of this mod's shielded ships have their shield generator built directly into the prefab — including the Enhancer-and-Modulator fit on stations and a few ships. Where a grid isn't built with a shield, the spawn group's faction manipulation profile can add one at spawn (stations always carry theirs directly, as an injected shield can't be added to a static grid). See [Spawn Manipulations](Spawn-Manipulations) for the mechanism.
+
+---
+
+*Provenance: every mechanic and figure on this page — capacities, timers, heat behavior, recharge, and penetration math — is taken directly from the Defense Shields and Modular Encounters Systems source code, not from estimates or in-game observation. The one exception, flagged in the text above, is whether a station's built-in shield spawns already charged; that isn't determinable from the ship data and is left as an open question rather than stated as fact.*

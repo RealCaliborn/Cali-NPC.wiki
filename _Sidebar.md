@@ -36,6 +36,7 @@
 - [WeaponCore](WeaponCore)
 - [Ammo](Ammo)
 - [Defense Shields](Defense-Shields)
+- [Estimated Shield HP](Shield-HP-Estimates)
 
 **Under the Hood**
 - [Behavior Profiles](Behavior-Profiles)

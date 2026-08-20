@@ -1,0 +1,161 @@
+[Home](Home)
+
+# Estimated Shield HP
+
+This page lists an **estimated** maximum shield capacity for every shielded mobile NPC ship in the fleet. For how shields actually behave — recharge, heat, downtime, and how they fail mid-fight — see [Defense Shields](Defense-Shields). For how much shield strength translates into survivability against a given weapon, cross-reference the "vs Shields" column on [Weapons](Weapons).
+
+> ⚠️ **These numbers are estimates, and are not yet confirmed against the live game.** They are calculated directly from the Defense Shields formula in the mod's source code, applied to each ship's power output and hull dimensions under this server's settings. They have **not** been read out of a running server or verified in play. Treat them as a relative guide — which ships are tougher than which, and roughly by how much — rather than exact figures. Real values may differ, especially at the extremes.
+
+## What the numbers are based on — this server's settings
+
+A shield's maximum capacity is not a fixed stat; it's computed from the ship and scaled by a handful of server-wide settings. This server runs **non-default** Defense Shields settings, so shield strength here is not the same as on a stock install. The values that differ:
+
+| Setting | This server | Stock default | Effect on shield HP |
+|---|---|--:|---|
+| `BaseScaler` | **150** | 175 | Master multiplier on every shield's capacity. At 150 it's **0.857×** the stock baseline — shields here are about **14% weaker** than a default install for the same ship. |
+| `PowerScaler` | **8** | 1 | Controls the "power density" limiter. On stock, packing a lot of power into a small hull is penalized (less shield per MW). At 8 that penalty is effectively **switched off** for normal ships, so high-output tiered reactors deliver their **full** contribution to shield strength. This is why these ships hit hard on shields despite compact reactor rooms. |
+| `SizeScaler` | 7.5 | 7.5 | Unchanged from stock — shield-bubble size scaling is default. |
+
+Everything else (grid-size ratios, hull-density scaling, heat behavior) is at stock defaults.
+
+**Net effect:** the lower `BaseScaler` pulls every number down ~14% versus a stock server, while the raised `PowerScaler` means the fleet's tiered reactors (Common → Tellurium tech) count at full value instead of being throttled. The two roughly offset for power-dense warships; lightly-powered hulls feel only the `BaseScaler` reduction.
+
+## How each ship's number is built
+
+For each ship the estimate multiplies three things:
+
+1. **Total grid power** — the combined maximum output of every reactor, hydrogen engine, and battery on the hull. Shield capacity scales directly with this, and it's the dominant factor. The fleet uses tiered tech power blocks (2×–32×), so a single reactor can contribute thousands of MW.
+2. **A size factor** — larger, boxier hulls spread the same power over a bigger shield bubble and get less capacity per MW. Long or lanky ships (note the high size-scaler on the *Trident* and *Thunderbolt*) pay for it here, while small tight hulls get more capacity per MW.
+3. **A power-mix factor** — ships built on tiered reactors get the full baseline; a hull that also carries a lot of stock vanilla batteries or generators is weighted slightly differently. Ships marked **†** carry some vanilla nerf-listed power blocks (usually batteries) and are adjusted accordingly.
+
+Shields on mobile ships come up **instantly at full charge** when the ship spawns (see [Defense Shields](Defense-Shields)), so these figures represent the capacity a ship actually presents the moment it arrives — not a value it has to charge up to.
+
+## These are in the same league as player shields
+
+NPC shield HP here reaches the **tens of millions**, which is the same scale a player build hits — because it's the *same formula*. A shield's capacity is driven mainly by installed reactor and battery power, and the fleet's warships carry a lot of it (MRC07 alone runs ~35,000 MW of tiered reactors). A player who stacks a **Shield Enhancer + Fortify + a tight sphere-fit on a small dedicated hull** can push *beyond* these numbers — those are real extra multipliers — but the baseline plain-emitter shield an NPC carries is already in this range at equal power. So a big NPC warship is genuinely a tens-of-millions-HP shield target, not a soft one. Ships marked **‡** additionally carry an Enhancer, which (with Fortify, and while near-stationary) can lift them further still — their figure is a floor.
+
+---
+
+## Estimated shield HP by faction
+
+*Sorted strongest-first within each faction. † = carries some vanilla (non-tiered) nerf-listed power blocks. ‡ = carries a Shield Enhancer — real capacity is well above this figure (the enhancer/fortify multiplier is not modelled); shown as a `≥` floor.*
+
+### VOID
+
+| Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
+|---|---|--:|---|--:|--:|
+| Thunder_Kraken | Large | 48,128 | 90×52×140 | 6.29 | **114,736,134** |
+| Kraken † | Large | 28,941 | 90×55×142 | 6.30 | **62,340,813** |
+| Leviathan † | Large | 24,849 | 88×52×130 | 6.19 | **55,091,778** |
+| Lamprey B | Large | 9,727 | 28×22×92 | 5.13 | **28,441,786** |
+| Lamprey † | Large | 8,409 | 28×22×110 | 5.57 | **22,485,450** |
+| Horror | Large | 6,911 | 92×90×90 | 5.97 | **17,357,158** |
+| Chordata † | Large | 6,767 | 32×28×110 | 6.13 | **15,712,618** |
+| Mahi † | Large | 3,636 | 20×20×62 | 3.79 | **13,872,918** |
+| Stingray † | Large | 5,567 | 52×30×88 | 6.35 | **11,994,160** |
+| Wraith | Large | 4,080 | 68×68×60 | 5.69 | **10,752,736** |
+| Hunter † | Large | 1,680 | 28×25×42 | 3.73 | **6,451,270** |
+| Urchin B † | Large | 518 | 20×40×32 | 3.64 | **1,956,789** |
+| Urchin S † | Large | 518 | 20×40×32 | 3.64 | **1,956,789** |
+| Stingbaby | Small | 108 | 8×5×10 | 0.91 | **1,790,165** |
+| StingBro | Small | 103 | 15×4×6 | 0.96 | **1,614,158** |
+
+### GKNT
+
+| Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
+|---|---|--:|---|--:|--:|
+| The Sword of Justice | Large | 10,970 | 98×62×82 | 5.88 | **28,007,328** |
+| Patrol Gunboat B | Large | 7,583 | 32×48×88 | 6.28 | **18,104,695** |
+| Patrol Gunboat A | Large | 7,583 | 32×45×90 | 6.32 | **17,993,081** |
+| Patrol Gunboat C | Large | 7,583 | 32×45×90 | 6.32 | **17,993,081** |
+| Saber Heavy Fighter | Small | 98 | 10×4×13 | 1.06 | **1,391,419** |
+| Swallow Light Fighter | Small | 37 | 8×4×10 | 0.86 | **650,042** |
+
+### GIRR
+
+| Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
+|---|---|--:|---|--:|--:|
+| MRC07 | Large | 34,775 | 112×75×190 | 6.85 | **76,108,136** |
+| Captured Cruiser | Large | 30,334 | 62×40×100 | 6.00 | **75,846,018** |
+| Modified Merchant | Large | 16,943 | 48×30×55 | 5.22 | **48,643,715** |
+| Modified Battleship | Large | 17,998 | 122×65×150 | 6.61 | **40,849,510** |
+| Modified Hauler | Large | 14,135 | 52×32×58 | 5.62 | **37,707,147** |
+| Modified Miner | Large | 13,151 | 58×30×62 | 5.92 | **33,335,403** |
+| Garbage Dump Ship V2 † | Large | 10,571 | 52×55×140 | 6.12 | **25,886,506** |
+| Modified Transport | Large | 7,823 | 68×32×85 | 6.17 | **19,029,648** |
+| Modified Cargo Hauler | Large | 6,361 | 32×20×88 | 5.15 | **18,509,514** |
+| Repurposed Passenger Transport ‡ | Large | 6,383 | 62×42×120 | 6.07 | ≥ 15,763,679 ‡ |
+| Modified Surveyor | Large | 4,118 | 60×38×62 | 6.02 | **10,251,599** |
+| Class B Probe | Large | 552 | 30×30×22 | 3.26 | **2,539,281** |
+| Class A Probe | Large | 336 | 25×12×35 | 2.84 | **1,774,092** |
+
+### ECHO
+
+| Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
+|---|---|--:|---|--:|--:|
+| Scarab | Large | 1,025 | 45×32×20 | 3.82 | **4,019,163** |
+| Cargo Freighter † | Large | 240 | 30×22×108 | 5.66 | **477,137** |
+| Small Cargo Ship † | Large | 78 | 25×20×42 | 3.41 | **257,432** |
+
+### PRTH
+
+| Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
+|---|---|--:|---|--:|--:|
+| Trident † | Large | 24,118 | 112×40×310 | 8.07 | **42,438,808** |
+| Bulk Freighter | Large | 13,778 | 65×15×100 | 7.08 | **29,186,371** |
+| Eradicator | Large | 7,199 | 62×32×62 | 6.22 | **17,373,116** |
+| The Xiphos † | Large | 7,431 | 62×35×162 | 6.51 | **16,883,324** |
+| Thunderbolt † | Large | 7,053 | 45×20×135 | 7.16 | **14,102,013** |
+| Hoplon † | Large | 3,408 | 58×50×20 | 5.03 | **9,429,337** |
+| Minotaur | Large | 3,984 | 68×28×102 | 6.48 | **9,219,355** |
+| Bird Of Prey | Large | 2,249 | 82×25×65 | 6.63 | **5,090,125** |
+| Speartip † | Large | 1,474 | 32×22×90 | 5.34 | **3,778,904** |
+| Speartip-FG † | Large | 706 | 32×18×98 | 5.31 | **1,709,110** |
+| Nymph | Small | 157 | 12×12×19 | 1.65 | **1,427,131** |
+| Cargo Hauler † | Large | 315 | 32×32×75 | 5.37 | **733,226** |
+
+### BASS
+
+| Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
+|---|---|--:|---|--:|--:|
+| DroneCarrier-B | Large | 12,300 | 38×48×95 | 6.10 | **30,241,220** |
+| Sentinel-C | Large | 6,013 | 48×38×72 | 6.12 | **14,735,879** |
+| Sentinel-F | Large | 4,144 | 58×45×72 | 5.83 | **10,661,485** |
+| Sentinel-D | Large | 4,144 | 58×38×72 | 6.00 | **10,354,697** |
+| Sentinel-E | Large | 4,144 | 58×32×72 | 6.20 | **10,023,336** |
+| Sentinel-M | Large | 916 | 32×35×22 | 3.55 | **3,868,334** |
+| Sentinel-G † | Large | 534 | 38×35×22 | 3.75 | **1,602,010** |
+
+### Stations & non-estimated grids
+
+Station structures carry a **saved, built-in shield** (usually with an Enhancer and Modulator) rather than the injected shield the spawn system adds to mobile ships. Station shields use a different capacity regime and, unlike mobile ships, are not guaranteed to come up instantly at full charge (see [Defense Shields](Defense-Shields)). They are **not** power-estimated here.
+
+| Ship | Faction | Note |
+|---|---|---|
+| Mandir | ECHO | Station — saved shield, different regime |
+| Port Royal | ECHO | Station — saved shield, different regime |
+| Zenith Trade Hub | PRTH | Station — saved shield, different regime |
+| The Crown | PRTH | Station — saved shield, different regime |
+| MAYDAY RivalAI Container | Common | Set-dressing — no shield applied |
+| SI Loot Pod | Common | Set-dressing — no shield applied |
+
+---
+
+## Caveats — why these are estimates, not stats
+
+The figures above are computed, not observed. Specifically, they assume:
+
+- **Full nameplate power** — every reactor is fueled and every battery is charged, so the whole grid's power capacity is available to the shield. A ship that spawns low on uranium or with drained batteries would have a lower ceiling until refuelled.
+- **No Shield Enhancer / Fortify modelled** — the estimate is the *plain-emitter* regime (the one the spawn system injects). A ship that carries an Enhancer *and* runs Fortify while near-stationary can enter a higher capacity regime; among the fleet only GIRR's *Repurposed Passenger Transport* (mobile) plus the stations carry an Enhancer (marked **‡**, shown as a `≥` floor). Note Fortify auto-disables above ~15 m/s, so a moving ship gets little from it regardless. A min-maxed *player* can exceed these figures by combining Enhancer + Fortify + a tight sphere-fit on a minimal hull — but at equal power the plain NPC shield is already in the same tens-of-millions range.
+- **Default shield "fit"** — the shield bubble is assumed to sit at its default (loosest) size. If a ship's saved shield is tuned to hug the hull more tightly, its real capacity would be **higher** than shown.
+- **Hull-density limiter computed, not assumed** — the block-density and power-density clamps (`CapModifier`) are calculated from each ship's actual block volumes; they come out **1.0 (non-binding) for every ship in the fleet** under this server's `PowerScaler=8`, so they don't reduce any figure here. (A very hollow or extremely power-crammed hull could drop below 1.0, but none of these do.)
+- **Bounding box from block layout** — hull dimensions are read from the ship's block positions; multi-cell blocks at the extreme edges are approximated, which can shift the size factor slightly.
+- **Source-derived, one specific engine build** — the formula and constants come from the Defense Shields source code (a mid-2024 build). If the deployed server runs a newer version with tweaked math, values would move accordingly.
+- **No playtesting** — nothing here has been read from a live server or observed in a fight.
+
+Because of these, individual numbers should be read with a margin of error — the *ordering* and rough *scale* are more reliable than any single exact value. If a figure is ever read directly from the live game, that measured value supersedes the estimate here.
+
+---
+
+*Provenance: estimates generated from the DarkStar Defense Shields source formula (`ShieldCharge.cs`, `ShieldShape.cs`, `ShieldInit.cs`) applied to each prefab's power blocks and dimensions, under this server's confirmed `BaseScaler=150` / `PowerScaler=8` / `SizeScaler=7.5`. Unlike the source-derived mechanics on [Defense Shields](Defense-Shields), the HP figures here are calculated projections, not directly-sourced facts — flagged as estimated and unconfirmed throughout. Regenerated by `.wiki-build/shield_hp_estimate.py`.*
+
