@@ -72,6 +72,30 @@ Heavy weapons, torpedoes, power, and jump/propulsion components dominate salvage
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 additional cargo container. Where you may meet it: inner-space pirate formations, sometimes with Modified Miner and Modified Merchant escorts.
 
+## Modified Battleship
+
+*A captured capital battery held in reserve until a cruiser starts the fight.*
+
+**Specs:** Large-grid ship, ~9,084 blocks; shield fitted at spawn.
+
+**Role / tier:** capital warship, **A tier**, **Nominal: 1,618,800 · Sustained: 219,788 DPS**. This is not an ambient or roaming encounter: a Gerry's Regiment Captured Cruiser calls it in once when it engages, and it is not respawned if destroyed. Its main guns reach **5,000 m**, with AP ammunition for the 203 mm battery reaching **8,000 m**. Its 4 Discoball Laser AMS mounts are point defense and are excluded from the total.
+
+**Ordnance:** 12× MA Derecho Missile Storm — ~4,000 per missile at roughly ~48,000/s while a magazine lasts (~12 shots/s), then a ~8.67 s reload; range 4,500 m.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 500mm Gun Turret | 8 | 5,000 m main; 1,200 m gatlings | AP shell | 1,328,000 | 70,856 |
+| Guardian T4 Beam (5-barrel) | 2 | 2,500 m | Energy beam | 144,000 | 48,000 |
+| T3 Fixed Laser | 18 | 2,500 m | Energy beam | 129,600 | 86,400 |
+| 203mm Gun Turret | 4 | 3,500 m (AP ammo to 8,000 m) | AP shell | 16,000 | 13,332 |
+| T1 Gimbal Laser Armored | 2 | 2,500 m | Energy beam | 1,200 | 1,200 |
+| MA Derecho Missile Storm | 12 | 4,500 m | Guided missile storm | — | — |
+| Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — | — |
+
+The 500 mm battery, Guardian beams, missile racks, reactors, and propulsion are the salvage priorities.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 66 cargo containers. Where you may meet it: called in once when a Gerry's Regiment Captured Cruiser engages; it does not roam independently and is not replaced after destruction.
+
 ## Garbage Dump
 
 *A scavenged wreck welded into a warship — and it's tougher than it looks.*

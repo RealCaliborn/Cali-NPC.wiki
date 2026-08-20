@@ -54,6 +54,7 @@ Blackmoon Allied Security Services (BASS) uses escalating drone responses and cl
 
 - **Watch Post liaison:** Approaching a BASS Watch Post brings one Golden Knight Saber alongside as a liaison. Its presence does not escalate into additional waves.
 - **Distress Network:** A sentinel drone that detects you nearby first calls Sentinel-G reinforcements. Continued fighting produces a larger Sentinel-G wave, followed by a Golden Knight Swallow in the final stage. Prolonging the battle ratchets up the response.
+- **DroneCarrier-B escort waves:** On approach, DroneCarrier-B launches two Sentinel-C escorts. As the carrier takes damage, it follows with two Sentinel-D ships and then two Sentinel-F ships. The sequence is staged and finite: each later pair is heavier than the last, so destroying an early wave does not mean the carrier is alone.
 - **Sentinel ramming:** Unmanned BASS Sentinel drones charge at full speed once they are within about 1 km instead of holding gun range. Do not let them close the final stretch.
 
 ## The Enclave
@@ -69,6 +70,7 @@ Gerry's Regiment (GIRR) uses converted support ships, probe traps, explosives, a
 
 - **MRC07 flagship backup:** Once the MRC07 cruiser enters combat, it calls repeated waves of converted transport, miner, and merchant hulls serving as cruiser support. Expect reinforcements throughout the battle rather than in one arrival.
 - **Captured Cruiser backup:** When a Captured Cruiser's turrets first open fire, it brings in the same converted cruiser-support ships. The first exchange can immediately expand the fight.
+- **Modified Battleship call-in:** When a Captured Cruiser engages, it calls one Modified Battleship into the fight. The battleship is a one-time heavy reinforcement, not an ambient or roaming encounter, and it is not respawned if destroyed.
 - **Cargo support:** Getting close to or attacking GIRR cargo traffic can call cruiser-support ships, with heavier backup at higher tiers. Do not assume a cargo contact is isolated.
 - **Probe ambush:** Approaching a GIRR probe can cause a cruiser ambush to jump in. Treat a lone probe as bait until proven otherwise.
 - **Self-destruct probe:** Some probes are bombs that arm and warn you before detonating in a large blast. Move away as soon as the warning begins.

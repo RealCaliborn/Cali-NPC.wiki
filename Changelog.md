@@ -4,6 +4,24 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.7.1 (2026-08-19)
+
+**Thirteen ships across the factions, two new reinforcement mechanics, and an ECHO mayday fix.**
+
+- **Critical load fix.** The initial 3.7.0 build could fail to load and skip the entire mod (dedicated servers stuck at boot). Fixed — everything below is included and working.
+
+- **Blackmoon fields the [DroneCarrier-B](BASS-Fleet#dronecarrier-b).** A carrier that launches Sentinel escort waves as the fight escalates — a light pair when you close in, then heavier wings as it takes damage. It arrives alongside four new Sentinel patrol variants: the [Sentinel-C](BASS-Fleet#sentinel-c) and [-D](BASS-Fleet#sentinel-d), the all-energy [Sentinel-E](BASS-Fleet#sentinel-e) shieldbreaker, and the railgun-armed [Sentinel-F](BASS-Fleet#sentinel-f).
+- **Gerry's Regiment fields the [Modified Battleship](GIRR-Fleet#modified-battleship).** A capital-scale warship the Regiment calls in as heavy reinforcement when one of its cruisers is pushed hard — it arrives once, and if you destroy it, it stays dead.
+- **The Golden Knights add three [Patrol Gunboats](GKNT-Fleet#patrol-gunboat-a).** Gunboats A, B, and C now jump into Golden Knight helper and scramble responses alongside the Saber and Swallow fighters.
+- **Poseidon's Wrath fields the [Xiphos](PRTH-Fleet#xiphos).** A mixed-battery skirmisher that holds at range behind its heavy turrets. The [Bird Of Prey](PRTH-Fleet#bird-of-prey) and [Eradicator](PRTH-Fleet#eradicator) return with heavier refits, and the [Sword of Justice](GKNT-Fleet#the-sword-of-justice) has been rebuilt.
+
+- **Fixed: ECHO station maydays spawned every wave at once.** When you lured a VOID assault away from the ECHO station it was attacking, the station lost track of the attackers and dumped all remaining waves back-to-back. Waves now hold until the current one is genuinely cleared.
+- **Fixed: a rare crash when destroying a faction ship** (carried over from the 3.6.1 hotfix, which never shipped on its own). The reputation penalty for finishing a kill could rarely crash the game; that extra hit was removed. Attacking faction ships still costs you standing.
+- **Cleanup:** BASS Sentinel distress waves no longer occasionally arrive doubled-up, NPC main flight-control blocks were tidied, and some dead behavior code was removed.
+
+**Credits:** the new ship blueprints are by **Madeliefjejsaw (aka Dirty Harry)**.
+
+
 ## 3.6.1 Hotfix (2026-08-14)
 
 - **Fixed a rare crash.** Destroying a faction's ship could, in rare cases, crash the game as its reputation penalty was applied. Attacking faction ships still costs you standing with them — only the extra one-time hit for finishing the kill was removed.

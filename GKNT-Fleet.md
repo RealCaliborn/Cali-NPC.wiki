@@ -40,28 +40,90 @@ The hull is a small-grid interceptor, not a damage sponge. Salvage value lies in
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 1 smaller cargo container. Where you may meet it: mayday jumps, reputation-based helper encounters, and merchant protection responses.
 
+## Patrol Gunboat A
+
+*A railgun patrol that jumps in to protect friendly traffic, not hunt it.*
+
+**Specs:** Large-grid ship, ~1,677 blocks; shield fitted at spawn.
+
+**Role / tier:** kinetic railgun patrol, **C tier**, **Nominal: 62,610 · Sustained: 28,710 DPS**. It is a Golden Knight helper/scramble unit that jumps in to defend friendly NPCs, not a pirate encounter. Its railgun battery reaches from **3,000 m** to **4,000 m**.
+
+**Ordnance:** 1× Shiva Missile Pod — ~825,000 per missile, ~120 s between launches (also triggers an EMP field).
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 75mm Railgun Turret | 12 | 3,000 m | 75mm railgun | 37,200 | 9,300 |
+| Crouching Tiger AC 150mm | 10 | 2,500 m | 150mm burst shells | 13,410 | 13,410 |
+| 150mm Railgun Turret | 2 | 4,000 m | 150mm railgun | 12,000 | 6,000 |
+| Shiva Missile Pod | 1 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
+
+Railguns, autocannons, and the Shiva launcher are the salvage priorities, if this allied responder becomes a wreck at all.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 3 cargo containers. Where you may meet it: jumping in as a helper or scramble unit to defend friendly NPCs; it is not a pirate encounter.
+
+## Patrol Gunboat B
+
+*An energy patrol that answers a friendly distress call with a wall of beams.*
+
+**Specs:** Large-grid ship, ~1,656 blocks; shield fitted at spawn.
+
+**Role / tier:** energy patrol, **C tier**, **Nominal: 100,920 · Sustained: 86,416 DPS**. It is a Golden Knight helper/scramble unit that jumps in to defend friendly NPCs, not a pirate encounter. Its energy battery reaches **2,500 m**, with the Gladius ion beams effective inside **750 m**. Its 6 Discoball Laser AMS mounts are point defense and are excluded from the total.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Twin laser + ion beam | 28,920 | 19,216 |
+| T2 Fixed Laser | 12 | 2,500 m | Energy beam | 28,800 | 28,800 |
+| PDX Laser T2 | 12 | 2,500 m | Energy beam | 28,800 | 28,800 |
+| T3 Fixed Laser | 2 | 2,500 m | Energy beam | 14,400 | 9,600 |
+| Discoball Laser AMS *(point defense)* | 6 | 1,500 m | Energy beam | — | — |
+
+Heavy and fixed lasers, the AMS screen, power, and thrust are the salvage priorities, if this allied responder becomes a wreck at all.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 4 cargo containers. Where you may meet it: jumping in as a helper or scramble unit to defend friendly NPCs; it is not a pirate encounter.
+
+## Patrol Gunboat C
+
+*A torpedo patrol that arrives to defend allies and turns the approach into a strike lane.*
+
+**Specs:** Large-grid ship, ~1,711 blocks; shield fitted at spawn.
+
+**Role / tier:** torpedo/coilgun strike patrol, **D tier**, **Nominal: 35,364 · Sustained: 35,364 DPS**. It is a Golden Knight helper/scramble unit that jumps in to defend friendly NPCs, not a pirate encounter. Its coilguns reach roughly **4,000 m**, while its guided battery threatens well beyond the conventional gun total.
+
+**Ordnance:** 8× M-1 Torpedo — up to ~1,000,000 per full salvo, ~30 s cycles; 4× M58 Archer Missile Pod — ~1,200–2,400 per missile in 10-shot salvos, then ~20 s reload; 1× Shiva Missile Pod — ~825,000 per missile, ~120 s cycle.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| Heavy Coilgun | 4 | ~4,000 m (est.) | Coilgun slug | 30,000 | 30,000 |
+| Crouching Tiger AC 150mm | 4 | 2,500 m | 150mm burst shells | 5,364 | 5,364 |
+| M-1 Torpedo | 8 | 10,000 m | Guided torpedo (~30 s cycle) | — | — |
+| M58 Archer Missile Pod | 4 | 10,000 m | Guided missiles (10-shot, ~20 s reload) | — | — |
+| Shiva Missile Pod | 1 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
+
+The coilguns and guided launch systems are the salvage priorities, if this allied responder becomes a wreck at all.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 7 cargo containers. Where you may meet it: jumping in as a helper or scramble unit to defend friendly NPCs; it is not a pirate encounter.
+
 ## The Sword of Justice
 
 *A heavily armored capital ship flying Golden Knights colors — this is the law showing up in force.*
 
-**Specs:** Large-grid ship, ~2,278 blocks; shield fitted at spawn (no built-in shields). Carries jump drives, the only Golden Knights ship that does.
+**Specs:** Large-grid ship, ~2,167 blocks; shield fitted at spawn (no built-in shields). Carries jump drives, the only Golden Knights ship that does.
 
-**Role / tier:** capital flagship, **B tier**, **Nominal: 425,670 · Sustained: 51,666 DPS**. A heavier refit stacked more large-caliber and railgun turrets and a full missile/ordnance battery onto what the hull already carried, and the encounter treats it as boss-tier. Its nominal figure is driven by two 500 mm gun turrets; its 4 Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total. It has its own spacing rule, separate from the shared one used by Poseidon's Wrath's Trident and Void Walkers' Kraken/Leviathan: a second Sword of Justice won't spawn nearby, yet it doesn't coordinate with the other factions' bosses at all, so a Trident or Kraken encounter can still turn up independently at the same time. Its standoff-capital autopilot (Horsefly) holds a **2,000–2,250 m** band, favoring heavy guns and guided ordnance over close-range brawling. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
+**Role / tier:** capital flagship, **B tier**, **Nominal: 430,870 · Sustained: 47,566 DPS**. A heavier refit stacked more large-caliber and railgun turrets and a full missile/ordnance battery onto what the hull already carried, and the encounter treats it as boss-tier. Its nominal figure is driven by two 500 mm gun turrets; its 4 Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total. It has its own spacing rule, separate from the shared one used by Poseidon's Wrath's Trident and Void Walkers' Kraken/Leviathan: a second Sword of Justice won't spawn nearby, yet it doesn't coordinate with the other factions' bosses at all, so a Trident or Kraken encounter can still turn up independently at the same time. Its standoff-capital autopilot (Horsefly) holds a **1,500–2,250 m** band, favoring heavy guns and guided ordnance over close-range brawling. It appears extremely rarely: as a natural deep-space encounter, or as an exceptionally rare reward at the very top of the Golden Knights reputation ladder (see [GKNT](GKNT)).
 
-**Ordnance:** 4× Shiva (up to ~3,300,000, ~120 s cycles) and 4× M42 (up to ~128,000 explosive or ~416,000 kinetic per coordinated salvo, then ~20 s reload).
+**Ordnance:** 2× Shiva Missile Pod — ~825,000 per missile, ~120 s cycles; 4× M58 Archer Missile Pod — ~1,200–2,400 per missile in 10-shot salvos, then ~20 s reload.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| T1 PDX Laser | 8 | 2,500 m | Energy beam | 4,800 | 4,800 |
-| T1 Gimbal Laser Armored | 8 | 2,500 m | Energy beam | 4,800 | 4,800 |
-| 75mm Railgun Turret | 4 | 3,000 m | 75 mm railgun ammunition | 12,400 | 3,100 |
+| 500mm Gun Turret | 2 | 5,000 m main; 1,200 m gatlings | AP shell | 332,000 | 17,714 |
+| Mark II MAC | 1 | Map-wide (sync cap) | MAC slug (1-round mag, ~20 s reload) | 42,750 | 2,036 |
+| Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Twin laser + ion beam | 28,920 | 19,216 |
+| 75mm Railgun Turret | 8 | 3,000 m | 75mm railgun | 24,800 | 6,200 |
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| M58 Archer Missile Pod | 4 | 10,000 m | Guided missiles (10-shot, ~20 s reload) | — | — |
+| Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
 | Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — | — |
-| Shiva Missile Pod | 4 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
-| M42 Archer Missile Pod | 4 | 10,000 m | Guided explosive missiles | — | — |
-| 500mm Gun Turret | 2 | 5,000 m main gun; 1,200 m gatlings | AP shells | 332,000 | 17,714 |
-| Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Dual energy beams | 28,920 | 19,216 |
-| Mark II MAC | 1 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 42,750 | 2,036 |
 
 Heavily plated for a Golden Knights hull — hundreds of heavy armor blocks make this the toughest thing the faction fields, not a fast interceptor. Salvage priorities are the 500 mm gun turrets, the MAC and railguns, the missile racks, the jump drives, and intact power/thrust systems. The Shiva warheads make close work hazardous.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 13 cargo containers. Where you may meet it: an extremely rare natural encounter in deep space, or an extremely rare reward for the highest Golden Knights reputation standing.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 5 cargo containers. Where you may meet it: an extremely rare natural encounter in deep space, or an extremely rare reward for the highest Golden Knights reputation standing.

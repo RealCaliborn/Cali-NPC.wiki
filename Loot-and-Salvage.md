@@ -35,6 +35,7 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 | Kraken | VOID | 2,400 Tech8x | LargeBlockPrototechThruster x4 |
 | Trident | PRTH | 2,360 Tech8x | LargeBlockPrototechThruster x1, LargePrototechAssembler x2 |
 | Leviathan | VOID | 1,980 Tech8x | — |
+| Modified Battleship | GIRR | 5,615 Tech2x; 3,334 Tech4x; 1,700 Tech8x | — |
 | Modified Miner | GIRR | 1,649 Tech8x | — |
 | Modified Hauler | GIRR | 8 Tech2x; 1,596 Tech8x | — |
 | Bulk Freighter | PRTH | 1,338 Tech8x | LargePrototechJumpDrive x1 |
@@ -46,7 +47,8 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 | Modified Cargo Hauler | GIRR | 850 Tech8x | — |
 | Lamprey | VOID | 838 Tech8x | — |
 | Lamprey B | VOID | 822 Tech8x | — |
-| The Sword of Justice | GKNT | 480 Tech2x; 592 Tech4x; 808 Tech8x | LargeBlockPrototechGyro x8 |
+| Xiphos | PRTH | 480 Tech2x; 592 Tech4x; 808 Tech8x | LargeBlockPrototechGyro x8 |
+| The Sword of Justice | GKNT | 1,414 Tech2x; 1,824 Tech4x; 520 Tech8x | — |
 | Scarab | ECHO | 465 Tech2x; 248 Tech8x | — |
 | Thunderbolt | PRTH | 608 Tech8x | — |
 | Stingray | VOID | 150 Tech2x; 390 Tech8x | — |
@@ -82,7 +84,7 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 | Mandir (Trade Station) | ECHO | — | — |
 | Port Royal (Trade Station) | ECHO | — | — |
 
-**About Prototech:** these vanilla blocks—found on The Sword of Justice, Garbage Dump, Kraken, Trident, Bulk Freighter, Speartip, Speartip-FG, and Minotaur—do not grind back into their own component. Most build components instead convert to a **Prototech Scrap** ingot, and the blocks have a reduced disassembly yield. The counts identify ships with Prototech-tier hardware worth stripping, not precise salvage totals.
+**About Prototech:** these vanilla blocks—found on Xiphos, Garbage Dump, Kraken, Trident, Bulk Freighter, Speartip, Speartip-FG, and Minotaur—do not grind back into their own component. Most build components instead convert to a **Prototech Scrap** ingot, and the blocks have a reduced disassembly yield. The counts identify ships with Prototech-tier hardware worth stripping, not precise salvage totals.
 
 ## Risk and ownership
 

@@ -97,6 +97,32 @@ Salvage priorities are bolters, autocannons, thrust, and power.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 smaller cargo container. Where you may meet it: inner and outer space formations with Nymph, Thunderbolt, or Hoplon escorts.
 
+## Xiphos
+
+*A mixed-battery skirmisher that keeps the fight at the end of its heavier guns.*
+
+**Specs:** Large-grid ship, ~2,302 blocks; shield fitted at spawn.
+
+**Role / tier:** mixed-battery skirmisher, **B tier**, **Nominal: 425,670 · Sustained: 51,666 DPS**. It holds standoff range, opening with a map-wide MAC and **5,000 m** main guns while its railguns and energy battery cover the middle distance. Its 4 Discoball Laser AMS mounts are point defense and are excluded from the total.
+
+**Ordnance:** 4× Shiva Missile Pod — ~825,000 per missile, ~120 s cycles (each also triggers a genuine EMP field); 4× M58 Archer Missile Pod — ~1,200–2,400 per missile in 10-shot salvos, then ~20 s reload.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 500mm Gun Turret | 2 | 5,000 m main; 1,200 m gatlings | AP shell | 332,000 | 17,714 |
+| Mark II MAC | 1 | Map-wide (sync cap) | MAC slug (1-round mag, ~20 s reload) | 42,750 | 2,036 |
+| Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Twin laser + ion beam | 28,920 | 19,216 |
+| 75mm Railgun Turret | 4 | 3,000 m | 75mm railgun | 12,400 | 3,100 |
+| T1 PDX Laser | 8 | 2,500 m | Energy beam | 4,800 | 4,800 |
+| T1 Gimbal Laser Armored | 8 | 2,500 m | Energy beam | 4,800 | 4,800 |
+| M58 Archer Missile Pod | 4 | 10,000 m | Guided missiles (10-shot, ~20 s reload) | — | — |
+| Shiva Missile Pod | 4 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
+| Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — | — |
+
+The 500 mm turrets, MAC, railguns, missile racks, power, and thrust are the salvage priorities.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 13 cargo containers. Where you may meet it: Poseidon's Wrath strike groups, holding standoff range.
+
 ## Eradicator
 
 *Built to close and grind — autocannons up front, anti-missile fire stripping your ordnance before it lands.*
@@ -122,14 +148,14 @@ Autocannons, beam weapons, ion blocks, power, and thrust are the salvage.
 
 **Specs:** Large-grid ship, ~1,533 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** gunship, **C tier**, **Nominal: 129,356 · Sustained: 47,928 DPS**. It fights as a Fighter, closing to about **900 m** and breaking off beyond **1,000 m**. Two Mark II MACs drive its nominal spike; a bank of Crouching Tiger autocannons and four 30 mm CIWS turrets — which engage ships as well as ordnance — carry its sustained fire.
+**Role / tier:** gunship, **C tier**, **Nominal: 166,956 · Sustained: 66,328 DPS**. It fights as a Fighter, closing to about **900 m** and breaking off beyond **1,000 m**. Two Mark II MACs drive its nominal spike; the heavier refit adds eight T3 fixed lasers over its Crouching Tiger autocannon bank.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Crouching Tiger AC 150mm | 16 | 2,500 m | Unguided 150 mm shells | 21,456 | 21,456 |
-| 30mm CIWS Turret | 4 | 1,200 m | Point-defense ammunition | 20,000 | 20,000 |
+| Mark II MAC | 2 | Map-wide (sync cap) | MAC slug (1-round mag, ~20 s reload) | 85,500 | 4,072 |
+| T3 Fixed Laser | 8 | 2,500 m | Energy beam | 57,600 | 38,400 |
+| Crouching Tiger AC 150mm | 16 | 2,500 m | 150mm burst shells | 21,456 | 21,456 |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
-| Mark II MAC | 2 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 85,500 | 4,072 |
 
 Autocannons, the MAC fixed guns, power, and thrust are the salvage.
 
