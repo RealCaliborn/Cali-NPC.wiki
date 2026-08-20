@@ -18,13 +18,13 @@ A shield's maximum capacity is not a fixed stat; it's computed from the ship and
 
 Everything else (grid-size ratios, hull-density scaling, heat behavior) is at stock defaults.
 
-**Net effect:** the lower `BaseScaler` pulls every number down ~14% versus a stock server, while the raised `PowerScaler` means the fleet's tiered reactors (Common → Tellurium tech) count at full value instead of being throttled. The two roughly offset for power-dense warships; lightly-powered hulls feel only the `BaseScaler` reduction.
+**Net effect:** the lower `BaseScaler` pulls every number down ~14% versus a stock server, while the raised `PowerScaler` means the fleet's tiered reactors (Common → Exotic tech) count at full value instead of being throttled. The two roughly offset for power-dense warships; lightly-powered hulls feel only the `BaseScaler` reduction.
 
 ## How each ship's number is built
 
 For each ship the estimate multiplies three things:
 
-1. **Total grid power** — the combined maximum output of every reactor, hydrogen engine, and battery on the hull. Shield capacity scales directly with this, and it's the dominant factor. The fleet uses tiered tech power blocks (2×–32×), so a single reactor can contribute thousands of MW.
+1. **Total grid power** — the combined maximum output of every reactor, hydrogen engine, and battery on the hull. Shield capacity scales directly with this, and it's the dominant factor. NPC ships use the lower tiered tech power blocks — **Common (2×), Rare (4×), and Exotic (8×)** only, not the higher Prosonic (16×) or Tellurium (32×) tiers — but even an 8× reactor contributes over a thousand MW.
 2. **A size factor** — larger, boxier hulls spread the same power over a bigger shield bubble and get less capacity per MW. Long or lanky ships (note the high size-scaler on the *Trident* and *Thunderbolt*) pay for it here, while small tight hulls get more capacity per MW.
 3. **A power-mix factor** — ships built on tiered reactors get the full baseline; a hull that also carries a lot of stock vanilla batteries or generators is weighted slightly differently. Ships marked **†** carry some vanilla nerf-listed power blocks (usually batteries) and are adjusted accordingly.
 
