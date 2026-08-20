@@ -45,47 +45,47 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
 | Thunder_Kraken | Large | 48,128 | 90×52×140 | 6.29 | **114,736,134** |
-| Kraken † | Large | 28,941 | 90×55×142 | 6.30 | **62,340,813** |
-| Leviathan † | Large | 24,849 | 88×52×130 | 6.19 | **55,091,778** |
-| Lamprey B | Large | 9,727 | 28×22×92 | 5.13 | **28,441,786** |
-| Lamprey † | Large | 8,409 | 28×22×110 | 5.57 | **22,485,450** |
-| Horror | Large | 6,911 | 92×90×90 | 5.97 | **17,357,158** |
-| Chordata † | Large | 6,767 | 32×28×110 | 6.13 | **15,712,618** |
-| Mahi † | Large | 3,636 | 20×20×62 | 3.79 | **13,872,918** |
-| Stingray † | Large | 5,567 | 52×30×88 | 6.35 | **11,994,160** |
-| Wraith | Large | 4,080 | 68×68×60 | 5.69 | **10,752,736** |
-| Hunter † | Large | 1,680 | 28×25×42 | 3.73 | **6,451,270** |
-| Urchin B † | Large | 518 | 20×40×32 | 3.64 | **1,956,789** |
-| Urchin S † | Large | 518 | 20×40×32 | 3.64 | **1,956,789** |
-| Stingbaby | Small | 108 | 8×5×10 | 0.91 | **1,790,165** |
-| StingBro | Small | 103 | 15×4×6 | 0.96 | **1,614,158** |
+| Kraken † | Large | 22,416 | 90×55×142 | 6.30 | **48,285,535** |
+| Leviathan † | Large | 19,140 | 88×52×130 | 6.19 | **42,433,929** |
+| Lamprey B | Large | 7,260 | 28×22×92 | 5.13 | **21,227,689** |
+| Lamprey † | Large | 6,288 | 28×22×110 | 5.57 | **16,814,701** |
+| Horror | Large | 5,280 | 92×90×90 | 5.97 | **13,260,379** |
+| Chordata † | Large | 5,136 | 32×28×110 | 6.13 | **11,925,081** |
+| Mahi † | Large | 2,820 | 20×20×62 | 3.79 | **10,760,634** |
+| Stingray † | Large | 4,344 | 52×30×88 | 6.35 | **9,358,458** |
+| Wraith | Large | 3,264 | 68×68×60 | 5.69 | **8,602,980** |
+| Hunter † | Large | 1,272 | 28×25×42 | 3.73 | **4,885,078** |
+| Stingbaby | Small | 93 | 8×5×10 | 0.91 | **1,545,788** |
+| Urchin B † | Large | 396 | 20×40×32 | 3.64 | **1,494,932** |
+| Urchin S † | Large | 396 | 20×40×32 | 3.64 | **1,494,932** |
+| StingBro | Small | 88 | 15×4×6 | 0.96 | **1,383,564** |
 
 ### GKNT
 
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
-| The Sword of Justice | Large | 10,970 | 98×62×82 | 5.88 | **28,007,328** |
-| Patrol Gunboat B | Large | 7,583 | 32×48×88 | 6.28 | **18,104,695** |
-| Patrol Gunboat A | Large | 7,583 | 32×45×90 | 6.32 | **17,993,081** |
-| Patrol Gunboat C | Large | 7,583 | 32×45×90 | 6.32 | **17,993,081** |
-| Saber Heavy Fighter | Small | 98 | 10×4×13 | 1.06 | **1,391,419** |
-| Swallow Light Fighter | Small | 37 | 8×4×10 | 0.86 | **650,042** |
+| The Sword of Justice | Large | 8,664 | 98×62×82 | 5.88 | **22,119,413** |
+| Patrol Gunboat B | Large | 5,952 | 32×48×88 | 6.28 | **14,210,153** |
+| Patrol Gunboat A | Large | 5,952 | 32×45×90 | 6.32 | **14,122,549** |
+| Patrol Gunboat C | Large | 5,952 | 32×45×90 | 6.32 | **14,122,549** |
+| Saber Heavy Fighter | Small | 78 | 10×4×13 | 1.06 | **1,107,461** |
+| Swallow Light Fighter | Small | 36 | 8×4×10 | 0.86 | **626,389** |
 
 ### GIRR
 
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
-| MRC07 | Large | 34,775 | 112×75×190 | 6.85 | **76,108,136** |
-| Captured Cruiser | Large | 30,334 | 62×40×100 | 6.00 | **75,846,018** |
-| Modified Merchant | Large | 16,943 | 48×30×55 | 5.22 | **48,643,715** |
-| Modified Battleship | Large | 17,998 | 122×65×150 | 6.61 | **40,849,510** |
-| Modified Hauler | Large | 14,135 | 52×32×58 | 5.62 | **37,707,147** |
-| Modified Miner | Large | 13,151 | 58×30×62 | 5.92 | **33,335,403** |
-| Garbage Dump Ship V2 † | Large | 10,571 | 52×55×140 | 6.12 | **25,886,506** |
-| Modified Transport | Large | 7,823 | 68×32×85 | 6.17 | **19,029,648** |
-| Modified Cargo Hauler | Large | 6,361 | 32×20×88 | 5.15 | **18,509,514** |
-| Repurposed Passenger Transport ‡ | Large | 6,383 | 62×42×120 | 6.07 | ≥ 15,763,679 ‡ |
-| Modified Surveyor | Large | 4,118 | 60×38×62 | 6.02 | **10,251,599** |
+| Captured Cruiser | Large | 25,440 | 62×40×100 | 6.00 | **63,609,765** |
+| MRC07 | Large | 27,842 | 112×75×190 | 6.85 | **60,934,986** |
+| Modified Merchant | Large | 14,496 | 48×30×55 | 5.22 | **41,618,633** |
+| Modified Battleship | Large | 13,920 | 122×65×150 | 6.61 | **31,593,579** |
+| Modified Hauler | Large | 11,280 | 52×32×58 | 5.62 | **30,091,689** |
+| Modified Miner | Large | 10,704 | 58×30×62 | 5.92 | **27,132,959** |
+| Garbage Dump Ship V2 † | Large | 8,124 | 52×55×140 | 6.12 | **19,894,472** |
+| Modified Transport | Large | 6,192 | 68×32×85 | 6.17 | **15,061,717** |
+| Modified Cargo Hauler | Large | 5,076 | 32×20×88 | 5.15 | **14,771,272** |
+| Repurposed Passenger Transport ‡ | Large | 5,160 | 62×42×120 | 6.07 | ≥ 12,742,442 ‡ |
+| Modified Surveyor | Large | 3,200 | 60×38×62 | 6.02 | **7,967,091** |
 | Class B Probe | Large | 552 | 30×30×22 | 3.26 | **2,539,281** |
 | Class A Probe | Large | 336 | 25×12×35 | 2.84 | **1,774,092** |
 
@@ -93,7 +93,7 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
-| Scarab | Large | 1,025 | 45×32×20 | 3.82 | **4,019,163** |
+| Scarab | Large | 984 | 45×32×20 | 3.82 | **3,859,221** |
 | Cargo Freighter † | Large | 240 | 30×22×108 | 5.66 | **477,137** |
 | Small Cargo Ship † | Large | 78 | 25×20×42 | 3.41 | **257,432** |
 
@@ -101,29 +101,29 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
-| Trident † | Large | 24,118 | 112×40×310 | 8.07 | **42,438,808** |
-| Bulk Freighter | Large | 13,778 | 65×15×100 | 7.08 | **29,186,371** |
-| Eradicator | Large | 7,199 | 62×32×62 | 6.22 | **17,373,116** |
-| The Xiphos † | Large | 7,431 | 62×35×162 | 6.51 | **16,883,324** |
-| Thunderbolt † | Large | 7,053 | 45×20×135 | 7.16 | **14,102,013** |
-| Hoplon † | Large | 3,408 | 58×50×20 | 5.03 | **9,429,337** |
-| Minotaur | Large | 3,984 | 68×28×102 | 6.48 | **9,219,355** |
-| Bird Of Prey | Large | 2,249 | 82×25×65 | 6.63 | **5,090,125** |
-| Speartip † | Large | 1,474 | 32×22×90 | 5.34 | **3,778,904** |
-| Speartip-FG † | Large | 706 | 32×18×98 | 5.31 | **1,709,110** |
-| Nymph | Small | 157 | 12×12×19 | 1.65 | **1,427,131** |
-| Cargo Hauler † | Large | 315 | 32×32×75 | 5.37 | **733,226** |
+| Trident † | Large | 19,224 | 112×40×310 | 8.07 | **33,827,519** |
+| Bulk Freighter | Large | 10,332 | 65×15×100 | 7.08 | **21,886,576** |
+| Eradicator | Large | 5,568 | 62×32×62 | 6.22 | **13,436,609** |
+| The Xiphos † | Large | 5,718 | 62×35×162 | 6.51 | **12,991,695** |
+| Thunderbolt † | Large | 5,340 | 45×20×135 | 7.16 | **10,677,265** |
+| Minotaur | Large | 3,168 | 68×28×102 | 6.48 | **7,331,744** |
+| Hoplon † | Large | 2,592 | 58×50×20 | 5.03 | **7,172,400** |
+| Bird Of Prey | Large | 1,800 | 82×25×65 | 6.63 | **4,074,647** |
+| Speartip † | Large | 1,392 | 32×22×90 | 5.34 | **3,569,740** |
+| Speartip-FG † | Large | 624 | 32×18×98 | 5.31 | **1,511,539** |
+| Nymph | Small | 135 | 12×12×19 | 1.65 | **1,225,597** |
+| Cargo Hauler † | Large | 274 | 32×32×75 | 5.37 | **638,234** |
 
 ### BASS
 
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
-| DroneCarrier-B | Large | 12,300 | 38×48×95 | 6.10 | **30,241,220** |
-| Sentinel-C | Large | 6,013 | 48×38×72 | 6.12 | **14,735,879** |
-| Sentinel-F | Large | 4,144 | 58×45×72 | 5.83 | **10,661,485** |
-| Sentinel-D | Large | 4,144 | 58×38×72 | 6.00 | **10,354,697** |
-| Sentinel-E | Large | 4,144 | 58×32×72 | 6.20 | **10,023,336** |
-| Sentinel-M | Large | 916 | 32×35×22 | 3.55 | **3,868,334** |
+| DroneCarrier-B | Large | 9,516 | 38×48×95 | 6.10 | **23,395,665** |
+| Sentinel-C | Large | 4,860 | 48×38×72 | 6.12 | **11,910,009** |
+| Sentinel-F | Large | 3,288 | 58×45×72 | 5.83 | **8,458,380** |
+| Sentinel-D | Large | 3,288 | 58×38×72 | 6.00 | **8,214,987** |
+| Sentinel-E | Large | 3,288 | 58×32×72 | 6.20 | **7,952,099** |
+| Sentinel-M | Large | 924 | 32×35×22 | 3.55 | **3,899,990** |
 | Sentinel-G † | Large | 534 | 38×35×22 | 3.75 | **1,602,010** |
 
 ### Stations & non-estimated grids
