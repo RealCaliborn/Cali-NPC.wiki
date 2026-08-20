@@ -48,7 +48,12 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 | Lamprey | VOID | 838 Tech8x | — |
 | Lamprey B | VOID | 822 Tech8x | — |
 | Xiphos | PRTH | 480 Tech2x; 592 Tech4x; 808 Tech8x | LargeBlockPrototechGyro x8 |
+| DroneCarrier-B | BASS | 922 Tech2x; 2,068 Tech4x; 780 Tech8x | — |
+| Sentinel-C | BASS | 420 Tech2x; 816 Tech4x; 548 Tech8x | — |
 | The Sword of Justice | GKNT | 1,414 Tech2x; 1,824 Tech4x; 520 Tech8x | — |
+| Patrol Gunboat A | GKNT | 622 Tech2x; 1,290 Tech4x; 520 Tech8x | — |
+| Patrol Gunboat B | GKNT | 622 Tech2x; 1,290 Tech4x; 520 Tech8x | — |
+| Patrol Gunboat C | GKNT | 622 Tech2x; 1,290 Tech4x; 520 Tech8x | — |
 | Scarab | ECHO | 465 Tech2x; 248 Tech8x | — |
 | Thunderbolt | PRTH | 608 Tech8x | — |
 | Stingray | VOID | 150 Tech2x; 390 Tech8x | — |
@@ -56,6 +61,9 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 | Horror | VOID | 2,596 Tech2x; 336 Tech4x; 520 Tech8x | — |
 | Eradicator | PRTH | 876 Tech2x; 907 Tech4x; 520 Tech8x | — |
 | Modified Surveyor | GIRR | 1,232 Tech2x; 852 Tech4x; 370 Tech8x | — |
+| Sentinel-D | BASS | 450 Tech2x; 660 Tech4x; 368 Tech8x | — |
+| Sentinel-E | BASS | 450 Tech2x; 660 Tech4x; 368 Tech8x | — |
+| Sentinel-F | BASS | 490 Tech2x; 660 Tech4x; 368 Tech8x | — |
 | Wraith | VOID | 1,076 Tech2x; 320 Tech4x; 260 Tech8x | — |
 | Minotaur | PRTH | 1,141 Tech2x; 996 Tech4x; 260 Tech8x | LargeBlockPrototechGyro x2 |
 | Bird Of Prey | PRTH | 740 Tech2x; 424 Tech4x; 224 Tech8x | — |
