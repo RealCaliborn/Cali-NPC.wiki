@@ -2,20 +2,23 @@
 
 # Autopilot Profiles
 
-This page documents the RivalAI **autopilot** layer that flies every Cali-NPC V3 ship: the nine flight profiles the mod defines, how the primary and secondary profiles split "get to the fight" from "hold the firing band," and the exact engage, disengage, speed, and strafe values each profile uses. For the classes that choose these profiles see [Behavior Profiles](Behavior-Profiles); for the player-facing description of the resulting flight patterns see [Combat Behaviors](Combat-Behaviors).
+This page documents the RivalAI **autopilot** layer that flies every Cali-NPC V3 ship: the nine flight profiles the mod defines, how a ship's primary and (for Hunters) secondary profiles set its travel and combat range, and the exact engage, disengage, speed, and strafe values each profile uses. For the classes that choose these profiles see [Behavior Profiles](Behavior-Profiles); for the player-facing description of the resulting flight patterns see [Combat Behaviors](Combat-Behaviors).
 
 ## Primary versus secondary
 
-Each combat behavior references two autopilot profiles:
+RivalAI gives each combat behavior two autopilot slots, but **how many of them a ship uses depends on its behavior class**:
 
-- **Primary** (`AutopilotData`): how the ship travels to and approaches the target area when it is not yet holding a firing band.
-- **Secondary** (`SecondaryAutopilotData`): how the ship flies once it is engaged, including the engage and disengage band it tries to hold.
+- **Primary** (`AutopilotData`): the profile a ship always flies. For most of the fleet it is also the profile that sets combat range.
+- **Secondary** (`SecondaryAutopilotData`): an alternate profile a ship switches to once it has a target. **Only the `Hunter` class reads this slot.** `HorseFighter`, `Horsefly`, and `Fighter` never switch autopilots, so for those classes the primary profile is the whole story.
 
-Almost the whole fleet shares one primary profile and swaps the secondary to set its combat range. That single choice of secondary profile is what makes one hull a close brawler and another a long-range standoff gunship.
+This gives two ways a hull arrives at its combat range:
+
+- A **Hunter** keeps `AP-Common-Default-A` as its travel primary and picks a Standoff or Brawler **secondary** to set the band it holds once it acquires a target. The 100 Hunter ships are exactly the 100 behaviors that define a secondary profile.
+- A **HorseFighter, Horsefly, or Fighter** sets its range through its **primary**: it is assigned a Brawler profile (`AP-Common-Brawler-Default-B` or `AP-Common-Brawler-Close-B`) directly and flies it from approach through the whole fight. These classes are close-range brawlers by construction.
 
 ## The engage and disengage band
 
-Two values define a ship's preferred combat range in the secondary profile:
+Two values define a ship's preferred combat range — read from its **secondary** profile for a Hunter, or from its **primary** profile for a Brawler-class ship:
 
 - `EngageDistanceSpace` / `EngageDistancePlanet`: the distance at which the ship switches from approaching into its engage stance (rotate to target and strafe).
 - `DisengageDistanceSpace` / `DisengageDistancePlanet`: the distance at which the ship considers itself too far and resumes approaching.
@@ -28,14 +31,14 @@ Values are read directly from the mod's autopilot definitions. Space and planet 
 
 | Profile | Typical use | Refs | Engage (m) | Disengage (m) | Ideal max speed | Strafe min target dist |
 |---|---|---|---|---|---|---|
-| `AP-Common-Default-A` | Primary approach / travel for nearly all ships | 161 | n/a | n/a | 160 | 1,500 |
-| `AP-Common-Strike-Default-A` | Primary for Strike charge craft | 6 | n/a (offset charge) | n/a | 360 | offset 1,200 to 2,000 |
-| `AP-Common-Brawler-Close-B` | Secondary, in-your-face brawlers | 28 | 400 | 700 | 400 | 150 |
-| `AP-Common-Brawler-Default-B` | Secondary, standard brawlers | 43 (+3 primary) | 900 | 1,000 | 400 | 400 |
-| `AP-Common-Standoff-1500-2000-B` | Secondary, tight standoff | 10 | 1,750 | 2,000 | 400 | 1,500 |
-| `AP-Common-Standoff-1500-2250-B` | Secondary, common standoff | 69 | 2,000 | 2,250 | 400 | 1,500 |
-| `AP-Common-Standoff-2500-3750-B` | Secondary, mid standoff | 9 | 3,500 | 3,750 | 400 | 2,500 |
-| `AP-Common-Standoff-3500-4750-B` | Secondary, long standoff | 2 | 4,500 | 4,750 | 400 | 3,500 |
+| `AP-Common-Default-A` | Primary travel for every Hunter | 100 | n/a | n/a | 160 | 1,500 |
+| `AP-Common-Strike-Default-A` | Primary for Strike charge craft | 7 | n/a (offset charge) | n/a | 360 | offset 1,200 to 2,000 |
+| `AP-Common-Brawler-Close-B` | In-your-face brawlers (primary ×23, secondary ×7) | 30 | 400 | 700 | 400 | 150 |
+| `AP-Common-Brawler-Default-B` | Standard brawlers (primary ×58, secondary ×3) | 61 | 900 | 1,000 | 400 | 400 |
+| `AP-Common-Standoff-1500-2000-B` | Hunter secondary, tight standoff | 10 | 1,750 | 2,000 | 400 | 1,500 |
+| `AP-Common-Standoff-1500-2250-B` | Hunter secondary, common standoff | 69 | 2,000 | 2,250 | 400 | 1,500 |
+| `AP-Common-Standoff-2500-3750-B` | Hunter secondary, mid standoff | 9 | 3,500 | 3,750 | 400 | 2,500 |
+| `AP-Common-Standoff-3500-4750-B` | Hunter secondary, long standoff | 2 | 4,500 | 4,750 | 400 | 3,500 |
 | `AP-GKNT-NPC-Protection` | Golden Knight protection responders | GKNT | 500 | 2,000 | 400 | 150 |
 
 `AP-Common-Default-A` and `AP-Common-Strike-Default-A` are travel and charge profiles, so they do not define a hold-position engage band; their combat geometry comes from the behavior class or from an offset charge rather than from engage and disengage distances.

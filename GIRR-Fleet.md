@@ -102,7 +102,7 @@ The 500 mm battery, Guardian beams, missile racks, reactors, and propulsion are 
 
 **Specs:** Large-grid ship, ~3,169 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** convoy heavy, **C tier**, **Nominal: 113,780 · Sustained: 98,557 DPS**. It fights as a HorseFighter, closing to about **2,000 m** and breaking off beyond **2,250 m** behind a pair of 300 mm gun turrets, three Gladius heavy lasers, and layered laser mounts. Its real threat is its ordnance: for a junk hull it carries an outsized nuclear-torpedo battery.
+**Role / tier:** convoy heavy, **C tier**, **Nominal: 113,780 · Sustained: 98,557 DPS**. It fights as a Hunter, closing to about **2,000 m** and breaking off beyond **2,250 m** behind a pair of 300 mm gun turrets, three Gladius heavy lasers, and layered laser mounts. Its real threat is its ordnance: for a junk hull it carries an outsized nuclear-torpedo battery.
 
 **Ordnance:** 6× Shiva (up to ~4,950,000, each ~825,000 with a ~50 m blast and a genuine EMP field, ~120 s cycles) and 6× MA Derecho Missile Storm (~4,000 per missile, ~48,000/s while firing, then ~8.67 s reload).
 
@@ -127,7 +127,7 @@ Heavy gun turrets, missile racks, lasers, power, and thrust are the salvage — 
 
 **Specs:** Large-grid ship, ~1,280 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** energy shieldbreaker cruiser, **C tier**, **Nominal: 127,320 · Sustained: 69,616 DPS**. Its offense is entirely energy — every mount hits shields at 10× (the Gladius ion beam at 50×) — so it strips shields fast. It fights as a HorseFighter, closing to about **1,500 m** and breaking off beyond **2,250 m**, holding at standoff so its Guardian T4 beam and laser battery all stay in range. No ordnance.
+**Role / tier:** energy shieldbreaker cruiser, **C tier**, **Nominal: 127,320 · Sustained: 69,616 DPS**. Its offense is entirely energy — every mount hits shields at 10× (the Gladius ion beam at 50×) — so it strips shields fast. It fights as a Hunter, closing to about **2,000 m** and breaking off beyond **2,250 m**, holding at standoff so its Guardian T4 beam and laser battery all stay in range. No ordnance.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
@@ -219,7 +219,7 @@ The hull carries laser-resistant heavy armor plating, with about 95% energy and 
 
 **Specs:** Large-grid ship, ~850 blocks; Shield system: yes—2 NPC-grade shield emitters and 1 controller.
 
-**Role / tier:** armed hauler, **B tier**, **Nominal: 396,200 · Sustained: 153,284 DPS**.
+**Role / tier:** armed hauler, **B tier**, **Nominal: 396,200 · Sustained: 153,284 DPS**. It closes to about **900 m** and breaks off beyond **1,000 m**, knife-fighting inside the range of its Blister and Meatball batteries — which carry the bulk of its output — rather than standing off.
 
 **Ordnance:** 2× M-8 provide up to ~112,000 per coordinated two-missile burst, ~15 s cycles.
 

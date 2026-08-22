@@ -4,6 +4,18 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.7.2 (2026-08-21)
+
+**NPC ships now actually fight — a fleet-wide combat-AI fix.**
+
+- **Ships take up their intended fighting stance again.** Many hulls would hang back at range, slowly spin or drift, and never bring their guns to bear — effectively ignoring you. Each ship's combat positioning orders (whether to hold at range or close and brawl) were being silently ignored on roughly 140 ships. Fixed across all six factions:
+  - **Standoff ships** — the Kraken, Leviathan, and the long-gun hulls of every faction — now close to their proper range, hold it, and turn to face you so their weapons actually fire.
+  - **Brawlers** — the Chordata, Wraith, the Stingbaby escorts and their kin — push in to close range and knife-fight instead of loitering out of reach.
+- **Two hulls re-tuned to match their guns.** The [Modified Cargo Hauler](GIRR-Fleet#modified-cargo-hauler) (a Blister-heavy brawler) and VOID's [Hunter](VOID-Fleet#hunter) (a close-range autocannon platform) now close to knife-fight range where their short-range main batteries actually fire, instead of standing off where most of their guns fell silent.
+
+Expect encounters to be noticeably more aggressive — and to actually shoot back.
+
+
 ## 3.7.1 (2026-08-19)
 
 **Thirteen ships across the factions, two new reinforcement mechanics, and an ECHO mayday fix.**

@@ -59,13 +59,13 @@ Because escorts can share targeting information, firing into the middle of a for
 
 ## Full profile reference
 
-All values below are read directly from the mod's target profile definitions. "Refs" is how many behaviors reference the profile, out of 208 combat behaviors. Every profile requires the target to be **Powered** and **outside a safezone**; the per-profile detail lists only what each one adds.
+All values below are read directly from the mod's target profile definitions. "Refs" is how many behaviors reference the profile, out of 188 combat behaviors. Every profile requires the target to be **Powered** and **outside a safezone**; the per-profile detail lists only what each one adds.
 
 | Profile | Role | Refs | Scan | Selection |
 |---|---|---|---|---|
-| `TA-Common-Default-A` | Primary | 135 | 10,000 m | Closest |
-| `TA-Common-Default-B` | Override | 155 | 10,000 m | Closest |
-| `TA-Common-8000-A` | Primary | 20 | 10,000 m | Closest |
+| `TA-Common-Default-A` | Primary | 147 | 10,000 m | Closest |
+| `TA-Common-Default-B` | Override | 173 | 10,000 m | Closest |
+| `TA-Common-8000-A` | Primary | 26 | 10,000 m | Closest |
 | `TA-GKNT-NPC-Protection-A` | Primary | 13 | 10,000 m | Closest |
 | `TA-GKNT-NPC-Protection-B` | Override | 13 | 12,000 m | Highest threat |
 | `TA-PRTH-ECHO-Mayday-Player-A` | Primary | 2 | 10,000 m | Closest |

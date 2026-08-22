@@ -13,26 +13,26 @@ Each combat ship carries one `[RivalAI Behavior]` profile. That profile names a 
 - `TriggerGroups` and `Triggers`: the scripted events attached to the ship.
 - A set of combat switches (static guns, turrets, barrage fire, ammo replenish) covered below.
 
-The mod defines 208 combat behavior profiles.
+The mod defines 226 behavior profiles.
 
 ## Behavior classes in use
 
-RivalAI offers ten behavior classes. Cali-NPC uses six of them. Counts are how many of the 208 behaviors use each class.
+RivalAI offers ten behavior classes. Cali-NPC uses six of them. Counts are how many of the 226 behaviors use each class.
 
 | Class | Count | What it does |
 |---|---|---|
-| `HorseFighter` | 89 | Hybrid of Fighter and Horsefly. Flies to the target area, then holds position while both fixed guns and turrets engage, strafing on cooldown. The mod's workhorse combat class. |
-| `Horsefly` | 39 | Turret-primary. Flies to the target area, then moves between random waypoints around the target while turrets fire. Does not use fixed guns. |
+| `Hunter` | 100 | Advanced combat class, and the only one that uses a secondary autopilot. Approaches its despawn point on the primary autopilot when it has no target, and switches to the secondary autopilot to hold a firing band once it acquires one. |
+| `HorseFighter` | 49 | Hybrid of Fighter and Horsefly. Flies to the target area on its (brawler) autopilot, then holds position while both fixed guns and turrets engage, strafing on cooldown. |
 | `Passive` | 38 | No movement logic of its own. Used for cargo ships and stations that rely entirely on their triggers and actions for behavior. |
-| `Hunter` | 33 | Advanced combat class. Approaches its despawn point on the primary autopilot when it has no target, and switches to the secondary autopilot to hold a firing band once it acquires one. |
-| `Strike` | 6 | Charge-and-break. Flies toward the target, charges directly in to fire fixed guns, then retreats a short distance and charges again. On planets the charge reads as a dive-bomb. Does not use vanilla autopilot. |
-| `Fighter` | 3 | Small-grid fixed-gun craft. Approaches, then rotates to the target and strafes at close range. |
+| `Horsefly` | 28 | Turret-primary. Flies to the target area, then moves between random waypoints around the target while turrets fire. Does not use fixed guns. |
+| `Strike` | 7 | Charge-and-break. Flies toward the target, charges directly in to fire fixed guns, then retreats a short distance and charges again. On planets the charge reads as a dive-bomb. Does not use vanilla autopilot. |
+| `Fighter` | 4 | Small-grid fixed-gun craft. Approaches, then rotates to the target and strafes at close range. |
 
 The two remaining combat-capable classes (`CargoShip`, `Escort`, `Patrol`, `Nautical`, `Scout`, `Sniper`) are not used by this mod's combat set.
 
 ## Engagement triggers
 
-Every combat behavior sets both of these (170 behaviors each):
+Every combat behavior sets both of these (188 behaviors each):
 
 - `EngageOnTargetLineOfSight: true` — the ship starts fighting when it gains line of sight to a valid target.
 - `EngageOnWeaponActivation: true` — the ship starts fighting when its weapons come online against a target.
@@ -45,25 +45,25 @@ These behavior-level flags decide how a ship uses its guns:
 
 | Tag | Uses | Meaning in this mod |
 |---|---|---|
-| `UseTurrets` | 148 | Ship's turrets are allowed to track and fire. |
-| `UseStaticGuns` | 111 | Ship's forward-fixed weapons are allowed to fire. |
-| `MaxStaticWeaponRange` | 111 | Range cap for fixed guns. Set to `-1` (no cap, use weapon range) on 94 behaviors; the rest cap at 2,500, 4,000, or 9,000 m. |
-| `UseBarrageFire` | 152 | Salvo-style fire. Set to `false` on nearly all of them; a small number enable it. |
-| `UseAmmoReplenish` | 102 | The ship's WeaponCore and vanilla ammo is refilled so it does not run dry. Prefabs shipped without loaded ammo still fight because of this. |
+| `UseTurrets` | 162 | Ship's turrets are allowed to track and fire. |
+| `UseStaticGuns` | 128 | Ship's forward-fixed weapons are allowed to fire. |
+| `MaxStaticWeaponRange` | 128 | Range cap for fixed guns. Set to `-1` (no cap, use weapon range) on 111 behaviors; the rest cap at 2,500, 4,000, or 9,000 m. |
+| `UseBarrageFire` | 167 | Salvo-style fire. Set to `false` on most (124); 43 enable it. |
+| `UseAmmoReplenish` | 114 | The ship's WeaponCore and vanilla ammo is refilled so it does not run dry. Prefabs shipped without loaded ammo still fight because of this. |
 
 Turret-primary `Horsefly` ships leave `UseStaticGuns` off; fixed-gun `Strike` and `Fighter` ships lean on it. `HorseFighter` ships typically enable both.
 
 ## Class-specific tuning
 
-- **HorseFighter timing:** `HorseFighterTimeEngaging` and `HorseFighterTimeApproaching` (89 behaviors each) set how long, in seconds, the ship holds its engage stance versus its approach stance before recalculating. In the mod these range roughly from 23 to 62 seconds engaging and 12 to 34 approaching, tuned per hull.
+- **HorseFighter timing:** `HorseFighterTimeEngaging` and `HorseFighterTimeApproaching` (46 behaviors each) set how long, in seconds, the ship holds its engage stance versus its approach stance before recalculating. In the mod these range roughly from 23 to 50 seconds engaging and 12 to 25 approaching, tuned per hull. These tags are read only by the `HorseFighter` class.
 - **Strike tuning:** the six `Strike` ships set `StrikeBeginSpaceAttackRunDistance`, `StrikeBeginPlanetAttackRunDistance`, `StrikeBreakawayDistance`, `StrikeOffsetRecalculationTime`, and the `StrikeEngageUseSafePlanetPathing` / `StrikeEngageUseCollisionEvasion` switches that govern the charge-and-break run.
 - **Retreat:** three behaviors set `RetreatDespawnDistance`, the distance at which a retreating ship is allowed to despawn.
 
 ## Coordination hooks
 
 - `RemoteControlCode` (39 behaviors) tags a ship into a shared command channel so lead ships and bosses can coordinate escorts and reinforcements. The boss encounters share a single code (`SI-Roaches-Boss-Any`) by design.
-- `TriggerGroups` (836 references) and `Triggers` (255) attach the scripted event bundles that handle chatter, maydays, reinforcements, reputation, target sharing, and self-destruct. See [Triggers and Actions](Triggers-and-Actions).
+- `TriggerGroups` (913 references) and `Triggers` (285) attach the scripted event bundles that handle chatter, maydays, reinforcements, reputation, target sharing, and self-destruct. See [Triggers and Actions](Triggers-and-Actions).
 
 ## Verification
 
-Class counts, tag counts, and value ranges are extracted directly from the mod's 208 `[RivalAI Behavior]` blocks. Class descriptions are quoted from the local Modular Encounters Systems wiki (`Core-Behavior.md`). Behavior is confirmed structurally against source and examples, not by live playtesting.
+Class counts, tag counts, and value ranges are extracted directly from the mod's 226 `[RivalAI Behavior]` blocks. Class descriptions are quoted from the local Modular Encounters Systems wiki (`Core-Behavior.md`). Behavior is confirmed structurally against source and examples, not by live playtesting.

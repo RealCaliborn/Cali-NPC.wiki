@@ -167,7 +167,7 @@ Autocannons, the MAC fixed guns, power, and thrust are the salvage.
 
 **Specs:** Large-grid ship, ~1,299 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy energy shieldbreaker escort, **C tier**, **Nominal: 136,920 · Sustained: 79,216 DPS**. Its offense is all energy — every gun hits shields at 10× (the Gladius ion beam at 50×). It fights as a HorseFighter, closing to about **1,500 m** and breaking off beyond **2,250 m**, holding at standoff so its Guardian T4 beam and fixed-laser battery keep firing. Its 4 Discoball Laser AMS mounts are point defense (never fire on ships) and are excluded from the total. No ordnance.
+**Role / tier:** heavy energy shieldbreaker escort, **C tier**, **Nominal: 136,920 · Sustained: 79,216 DPS**. Its offense is all energy — every gun hits shields at 10× (the Gladius ion beam at 50×). It fights as a Hunter, closing to about **2,000 m** and breaking off beyond **2,250 m**, holding at standoff so its Guardian T4 beam and fixed-laser battery keep firing. Its 4 Discoball Laser AMS mounts are point defense (never fire on ships) and are excluded from the total. No ordnance.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
