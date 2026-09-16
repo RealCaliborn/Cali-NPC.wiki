@@ -4,6 +4,43 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.7.7 (2026-09-16)
+
+- NPC target acquisition now reaches 20 km, matching the long-range beacons and antennas across the fleet. The 1 m markers are excluded; physical weapon ranges are unchanged.
+- Hunter behaviors now explicitly allow 30 seconds after losing a target before returning toward despawn, addressing the ignored fallback timeout.
+- Weapon settings now use active shared profiles. Removed ignored inline settings while preserving the existing effective defaults.
+- Corrected one Archer launcher on the VOID Hunter from Manual to Auto control and invalidated its stale prefab cache.
+- Added an experimental barrage-fire trial to one Hoplon reinforcement route. Other Hoplon routes retain their existing weapon settings.
+
+A follow-up source audit corrected several long-standing configuration mismatches:
+
+- **Golden Knight fighters fly their intended attack runs again.** The Swallow Light Fighter and Patrol Gunboat C were closing to almost point-blank because their configured 3,500 m space / 2,500 m planetary strike distances were being ignored; those distances now sit on the profile the game actually reads.
+- **Cargo loot lands where it should.** Six ships — the GIRR Garbage Dump and Modified Surveyor, and Poseidon's Bird Of Prey, Eradicator, Minotaur, and Xiphos — had unnamed cargo holds that made the loot system skip them; their containers are now named and matched, and the Garbage Dump also stocks its locker room and weapon rack. Four ships that were assigned loot but had nowhere to put it — the PRTH Bulk Freighter and Hoplon, and the VOID Mahi and Stingray — each gained a small cargo container to hold it.
+- **Spawners are ready when they should be.** Every spawn point carried an ignored "start ready" flag, so some early-session encounters — the GIRR probe traps and the Golden Knight protected escort among them — could sit on cooldown past their cue. Their initial cooldowns are cleared so they trigger on time. Per-encounter ship caps are unchanged.
+- **Removed dead firing hardware.** A batch of obsolete "shoot" timers and toolbar actions that no longer did anything — an armor-blocked timer on the GIRR Modified Cargo Hauler, the Thunder Kraken's reference to a weapon group that doesn't exist, and hundreds of inert firing slots on the Kraken and Leviathan — were stripped, along with four shared firing triggers wired to timers that weren't there. This is cleanup only; WeaponCore automatic fire, the path these ships actually use, is unchanged.
+
+Loot and encounter rewards received a complete rebuild:
+
+- **Cargo now scales with danger.** All six factions use threat-banded ship cargo instead of one broad reward pool, so harder fleets consistently carry better salvage while keeping their faction flavor.
+- **Ship storage has distinct roles.** GIRR, VOID, and ECHO now separate general cargo, personal lockers, and armories. Armories contain weapons with matching ammunition rather than unrelated component loot.
+- **Natural elite encounters have a real jackpot.** The MRC07, Captured Cruiser, Trident, and Chordata each carry a designated elite reward container. Rare chase technology is confined to those natural elite encounters and the hardest ECHO/PRTH station-mayday completion crates.
+- **Reinforcement farming is controlled.** Ships called as backup receive strong cargo appropriate to the fight, but no chase technology or jackpot-credit rolls—even when the arriving hull is normally an elite ship.
+- **Loot reaches the intended containers.** Delivery was checked across 1,035 spawn/ship combinations, covering named holds, lockers, armories, and safe cargo fallbacks.
+
+**Known limitations:** Not live-playtested. Static validation passes, including the loot-reference and prefab checks, but runtime loot rolls remain unverified. The known MES/WeaponCore firing latch remains unresolved; this is not a complete fleet-wide no-fire fix. Initial coverage is for fresh spawns, and migration of existing NPCs is unverified.
+
+## 3.7.6 (2026-08-24)
+
+**Reinforcements stop at reinforcements.**
+
+- **Fixed runaway reinforcement chains** that could turn one encounter into a screen full of active warships. Ships arriving as backup now fight without calling another fleet behind them.
+- **Every reinforcement call now brings help only once.** A missed carrier or escort response can no longer keep producing replacement ships indefinitely.
+- **Every individual formation is capped at five ships.** Three oversized mayday formations were trimmed to fit that ceiling.
+- **Trident encounters now begin with the Trident alone.** It can deploy four escorts for a five-ship Trident battle, but the old bundled Hoplon and Thunderbolt and the separate armor-breach reserve no longer stack on top. The Trident remains boss-restricted, so another Trident cannot normally spawn inside its boss exclusion area.
+- **Golden Knight response gunboats no longer escalate the response themselves.** Dedicated backup variants keep their combat, protection, radio, and jump behavior without calling further reinforcements.
+
+This limit governs each encounter definition and its reinforcement branches. Separate MES encounters can still independently travel into the same area after spawning.
+
 ## 3.7.2 (2026-08-21)
 
 **NPC ships now actually fight — a fleet-wide combat-AI fix.**

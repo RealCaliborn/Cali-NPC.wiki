@@ -34,7 +34,7 @@ Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are c
 
 High-value salvage includes torpedo systems, MACs, drone hardware, power, and control blocks.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 large cargo hold, 3 smaller cargo containers. Where you may meet it: inner-space heavy formations with Hoplon and sometimes Thunderbolt escorts.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 large cargo hold, 3 smaller cargo containers. Where you may meet it: as a boss-restricted inner-space encounter. It arrives alone, then can deploy a Speartip, Thunderbolt, Hoplon, and Minotaur screen once the fight begins.
 
 ## Hoplon
 
@@ -180,7 +180,7 @@ Autocannons, the MAC fixed guns, power, and thrust are the salvage.
 
 Guardian beam, fixed lasers, the point-defense screen, power, and thrust are the salvage.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 3 cargo containers. Where you may meet it: anchoring a Poseidon's Wrath strike group (with Nymphs, a Thunderbolt, or a Hoplon), or called in as the Trident's maintained heavy shield-breaker — the Trident sustains a live Minotaur and redeploys it when destroyed.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 3 cargo containers. Where you may meet it: anchoring a Poseidon's Wrath strike group (with Nymphs, a Thunderbolt, or a Hoplon), or as the Trident's heavy shield-breaker escort. The Trident does not replace it when destroyed.
 
 ## Cargo Hauler
 

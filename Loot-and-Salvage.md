@@ -4,11 +4,35 @@
 
 Rewards come in three broad forms: assigned cargo in merchant or raider holds, dedicated event reward objects, and intact components left in wrecks. Contents can be randomized at spawn, so the wiki does not promise a fixed manifest where the data defines a container family rather than exact items.
 
-## Containers and event rewards
+## Threat-scaled ship loot
 
-Cargo-capable encounters can receive themed container contents when they spawn. ECHO freighters carry multiple large and small freight holds, while the Poseidon's Wrath Cargo Hauler has eight large holds and a smaller container. GIRR's converted civilian hulls mix ordinary or unnamed cargo space with occasional lockers, and many combat hulls use armories, armory lockers, weapon racks, or ordinary lockers. The largest VOID hulls are especially storage-heavy: Kraken and Leviathan each carry sixteen named armory containers, additional lockers, and seven large cargo holds. These are installed-container patterns, not promises about what will be inside. Trade-station inventories are commercial stock, not guaranteed salvage tables.
+Ship cargo is selected by the danger of the encounter—Easy, Medium, or Hard—not just by the hull model. Higher-threat formations carry larger and more valuable component, material, supply, and credit rolls. The six factions use different flavors while sharing the same broad value bands:
 
-ECHO and Poseidon's Wrath station maydays create a passive **Salvage and Incentive Loot Pod** on completion. Easy uses its Easy reward pool. Medium uses 1.5 times the Medium component ranges plus 3–6 million credits and 8–15 assistance kits. Hard uses twice the Medium component ranges plus 4–8 million credits and 10–20 assistance kits. The **Mayday Container** is an event controller rather than a reward cache and has no cargo container.
+| Faction | Typical cargo character |
+|---|---|
+| ECHO | Electronics, computers, and AI-industry supplies |
+| PRTH | Mixed military and industrial stores |
+| GIRR | Salvaged, stolen, and bulk industrial material |
+| VOID | Reactor, uranium, and exotic technology supplies |
+| GKNT | Police/military components and credits |
+| BASS | Weapons, ammunition, and military supplies |
+
+GIRR, VOID, and ECHO storage also has distinct roles. Ordinary holds receive cargo; lockers and locker rooms receive personal supplies; weapon racks and armories receive weapons with matching ammunition. Exact locker, armory, and elite-container assignments take priority over the general cargo fallback. PRTH station DLC armory lockers and the existing ECHO/PRTH trade-store inventories are deliberately unchanged.
+
+Contents are rolled when a fresh encounter spawns. They are probabilistic, so a difficulty band describes the pool rather than guaranteeing every listed category in every container.
+
+## Elite and event rewards
+
+Four naturally spawned elite ships carry a designated **Reward Container**:
+
+- GIRR **MRC07**
+- GIRR **Captured Cruiser**
+- PRTH **Trident**
+- VOID **Chordata**
+
+These elite containers can roll the rare chase materials **Tech16x**, **PrototechFrame**, and **Tech32x**, alongside the top-tier reward pool. Called reinforcements—including copies of those elite hulls—do **not** receive the elite jackpot. Reinforcement cargo uses a strong controlled pool without chase materials or jackpot-credit rolls.
+
+ECHO and Poseidon's Wrath station maydays create a passive **Salvage and Incentive Loot Pod** on completion. Easy uses its Easy reward pool. Medium uses 1.5 times the Medium component ranges plus 3–6 million credits and 8–15 assistance kits. Hard uses twice the Medium component ranges plus 4–8 million credits and 10–20 assistance kits; it is the only station-completion tier that can roll the three chase materials above. The **Mayday Container** is an event controller rather than a reward cache and has no cargo container.
 
 ## What is worth stripping
 

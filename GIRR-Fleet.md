@@ -265,7 +265,7 @@ This laser platform, with AMS and fixed beam mounts, is disguised as an object o
 
 **Specs:** Large-grid ship, ~1,450 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** raider, **B tier**, **Nominal: 329,012 · Sustained: 240,491 DPS**. Standard behavior closes to about **900 m** and breaks off beyond **1,000 m**; mayday opposition variants can use **4,500–4,750 m** spacing instead.
+**Role / tier:** raider, **B tier**, **Nominal: 329,012 · Sustained: 240,491 DPS**. Standard, mayday, and ECHO/PRTH expanded-mayday variants use **2,000 m engagement** and **2,250 m disengagement** thresholds in both space and gravity. These govern combat-state transitions; they do not guarantee that the ship holds a physical distance band.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|

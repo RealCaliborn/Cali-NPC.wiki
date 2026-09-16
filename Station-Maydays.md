@@ -25,7 +25,7 @@ This means even a lightly-armed or brand-new player can be pulled into a Hard, f
 
 - **How the station itself arrives.** Mayday stations are **space random encounters**: they appear only as you travel through open space, not while you sit parked, and only in space (there is no atmospheric or planetary mayday). As of 3.6.0 each variant rolls at a **raised** frequency while passive trade stations were made **less** common, so scripted maydays are now the more common station event rather than filler you rarely see. A new mayday still will not spawn within **30 km** of an existing one, so they stay spread out rather than stacking up.
 
-The tables below list the **initial ships in each wave**. Carrier fighter bays, distress calls, escort launches, and boss reinforcements can add considerably more ships.
+The tables below list the **initial ships in each wave**. Carrier bays, distress calls, and escort launches can add finite support, but each call brings help only once and those reinforcements cannot call another wave.
 
 ## Void Walkers (VOID)
 
@@ -45,7 +45,7 @@ Escalates from swarm fighters into standoff hulls and finally its heaviest carri
 
 | Wave | Easy | Medium | Hard |
 |---:|---|---|---|
-| 1 | 2 Nymphs | 1 Speartip, 2 Nymphs | 2 Thunderbolts, 4 Nymphs |
+| 1 | 2 Nymphs | 1 Speartip, 2 Nymphs | 2 Thunderbolts, 3 Nymphs |
 | 2 | 1 Speartip, 1 Nymph | 2 Speartips, 1 Thunderbolt | 1 Hoplon, 1 Speartip, 1 Thunderbolt |
 | 3 | 1 Thunderbolt, 2 Nymphs | 1 Hoplon, 1 Speartip | 2 Hoplons, 1 Thunderbolt |
 | 4 | — | 1 Hoplon, 2 Thunderbolts | 1 **Trident**, 1 Hoplon, 1 Thunderbolt |
@@ -107,14 +107,16 @@ Rewards scale with difficulty. Easy uses the station's existing Easy reward pool
 |---|---|
 | Easy | Existing Easy station reward |
 | Medium | 1.5× the existing Medium item ranges, 3 – 6 million credits, and 8 – 15 assistance kits |
-| Hard | 2× the existing Medium item ranges, 4 – 8 million credits, and 10 – 20 assistance kits |
+| Hard | 2× the existing Medium item ranges, 4 – 8 million credits, 10 – 20 assistance kits, and a low chance for Tech16x, PrototechFrame, or Tech32x |
+
+The Hard completion pod is one of only two places rare chase materials can appear; the other is the designated reward container aboard a naturally spawned elite ship. Ships arriving inside mayday waves use controlled reinforcement cargo instead—even elite hulls arrive without chase materials or jackpot-credit rolls. See [Loot and Salvage](Loot-and-Salvage#elite-and-event-rewards).
 
 ## Boss carriers in the hardest waves
 
-The heavy hulls anchoring Medium and Hard finales use active carrier and reserve systems that continue feeding the fight until the parent ship dies:
+The heavy hulls anchoring Medium and Hard finales carry finite fighter screens and reserves. Each can deploy once:
 
-- **Kraken** — its standard two-bay Stingbaby carrier plus a one-time heavy call after its armor is breached.
-- **ThunderKraken** — two independent StingBro replacement bays (up to six launches per bay over the fight), then **2 Lamprey B** after an armor breach.
-- **Leviathan** — two independent paired Stingray/Chordata wings (up to four wing launches per bay), then **1 Mahi and 2 Lamprey B** after an armor breach.
+- **Kraken** — two finite Stingbaby deployments plus one heavy call after its armor is breached.
+- **ThunderKraken** — two separate StingBro deployments, then **2 Lamprey B** after an armor breach.
+- **Leviathan** — two paired Stingray/Chordata wing deployments, then **1 Mahi and 2 Lamprey B** after an armor breach.
 
 Full mechanics are on the [Void Walkers reinforcements](Reinforcements-and-Specialty-Encounters#void-walkers) section and each ship's [VOID Fleet](VOID-Fleet) entry.
