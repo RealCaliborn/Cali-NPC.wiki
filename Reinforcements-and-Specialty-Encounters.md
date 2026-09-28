@@ -16,7 +16,17 @@ Each reinforcement call brings help only once, and ships arriving as reinforceme
 - **Protection escorts:** Guardian fighters turn on you if you harm the grid they are escorting.
 - **Traps & decoys:** Bait ships may spring ambushes or self-destruct.
 - **Coordination / target-sharing:** Aggroing one ship can vector the whole nearby group onto you. This is mod-wide and applies to every faction.
-- **Ramming & kamikaze:** Some unmanned drones and disabled ships charge at full speed instead of holding range.
+- **Ramming & kamikaze:** Some unmanned drones and disabled ships charge at full speed instead of holding range. Since 3.8.0 ramming is no longer BASS-only — a few other factions' hulls will also try it.
+
+## "Tell my dad" boss-call
+
+Added in 3.8.0: a handful of weak low-tier ships have a small chance to punish you for picking on them. When one of these hulls is attacked, it rolls roughly a **10% chance** to taunt you over chat and call in its faction's full top-tier boss encounter — reinforcements and waves included, and with no boss-spacing restriction. The ships that can do this are a few of the lightest hulls in each of three factions:
+
+- **GIRR** — the easy cargo hulls, calling an MRC07 encounter.
+- **VOID** — the Stingbaby and Lamprey, calling a Leviathan-class wave.
+- **Poseidon's Wrath** — the light cargo/hauler hulls, calling a Trident encounter.
+
+It is rare and probabilistic, so most fights with these ships pass without incident — but a soft target is not always a safe one. This is the same mechanic described on [Combat Behaviors](Combat-Behaviors#maneuvers-and-reactions).
 
 ## Void Walkers
 

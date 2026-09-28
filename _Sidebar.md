@@ -20,6 +20,7 @@
 **Systems**
 - [Encounters](Encounters)
 - [Special Encounters](Special-Encounters)
+- [Boss Encounters](Boss-Encounters)
 - [Station Maydays](Station-Maydays)
 - [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters)
 - [Combat Behaviors](Combat-Behaviors)

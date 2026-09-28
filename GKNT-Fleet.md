@@ -103,6 +103,28 @@ The coilguns and guided launch systems are the salvage priorities, if this allie
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 7 cargo containers. Where you may meet it: jumping in as a helper or scramble unit to defend friendly NPCs; it is not a pirate encounter.
 
+## Patrol Gunboat D
+
+*The heavy of the patrol line — 400 mm turrets and a torpedo battery that turn a scramble call into a real fight.*
+
+**Specs:** Large-grid ship, ~2,662 blocks; shield fitted at spawn.
+
+**Role / tier:** heavy gun/torpedo patrol, **B tier**, **Nominal: 280,728 · Sustained: 272,724 DPS**. Added in the 3.8.0 expansion, it is a Golden Knight helper/scramble unit that jumps in to defend friendly NPCs, not a pirate encounter, and it does not call further reinforcements. Four 400 mm turrets drive its firepower, backed by a bank of 203 mm single-gun turrets and a torpedo battery.
+
+**Ordnance:** 11× M-1 Torpedo — up to ~11,000,000 per full salvo, ~30 s cycles.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 400mm Gun Turret | 4 | 5,000 m | AP shells | 220,000 | 220,000 |
+| 203mm Single Gun Turret | 12 | 3,500 m (AP ammo to 8,000 m) | AP shell | 48,000 | 39,996 |
+| Crouching Tiger AC 150mm | 8 | 2,500 m | 150mm burst shells | 10,728 | 10,728 |
+| 30mm AutoCannon Turret | 4 | 1,200 m | Light cannon | 2,000 | 2,000 |
+| M-1 Torpedo | 11 | 10,000 m | Guided torpedo (~30 s cycle) | — | — |
+
+The 400 mm turrets, 203 mm turrets, and torpedo launchers are the salvage priorities, if this allied responder becomes a wreck at all.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: jumping in as a helper or scramble unit to defend friendly NPCs — alone, with a Saber, or with two Swallows; it is not a pirate encounter.
+
 ## The Sword of Justice
 
 *A heavily armored capital ship flying Golden Knights colors — this is the law showing up in force.*

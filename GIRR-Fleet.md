@@ -121,6 +121,68 @@ Heavy gun turrets, missile racks, lasers, power, and thrust are the salvage — 
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 22 cargo containers. Where you may meet it: mid-convoy as a heavy — alone, escorting a hauler, or riding with a miner and merchant.
 
+## Captured Roacher
+
+*A stolen cruiser core turned into a convoy anchor — CIWS everywhere and a habit of calling friends.*
+
+**Specs:** Large-grid ship, ~1,260 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** convoy command combatant, **C tier**, **Nominal: 112,520 · Sustained: 102,816 DPS**. Added in the 3.8.0 expansion, it fights on the GIRR battleship profile and, like the Captured Cruiser, can call converted GIRR support once engaged. Eight CIWS turrets and twin 300 mm guns anchor a dense, sustained-fire battery. Its two Discoball Laser AMS mounts are point defense and are excluded from the total.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 30mm CIWS Turret | 8 | 1,200 m | Point-defense ammunition | 40,000 | 40,000 |
+| 300mm Gun Turret | 2 | 4,000 m | AP shell | 34,000 | 34,000 |
+| Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Dual energy beams | 28,920 | 19,216 |
+| PDX Laser T2 | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
+| Discoball Laser AMS *(point defense)* | 2 | 1,500 m | Energy beam | — | — |
+
+Gun turrets, the CIWS battery, Gladius lasers, power, and thrust are the salvage.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: leading GIRR convoys — alone, in pairs, or with any mix of Hauler, Merchant, Miner, Scout, and Tanker support.
+
+## Modified Scout
+
+*A converted scout that rides with GIRR convoys and stings above its weight with a pair of 203s.*
+
+**Specs:** Large-grid ship, ~938 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** convoy escort/scout, **D tier**, **Nominal: 21,364 · Sustained: 20,030 DPS**. Added in the 3.8.0 expansion, it flies the Modified Surveyor profile as a light convoy escort with a mixed autocannon and PDX battery.
+
+**Ordnance:** 2× M42 Archer Missile Pods — ~128,000 explosive or ~416,000 kinetic per coordinated salvo, then ~20 s reload.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 203mm Gun Turret | 2 | 3,500 m (AP ammo to 8,000 m) | AP shell | 8,000 | 6,666 |
+| Crouching Tiger AC 150mm | 4 | 2,500 m | 150mm burst shells | 5,364 | 5,364 |
+| T1 PDX Laser | 8 | 2,500 m | Energy beam | 4,800 | 4,800 |
+| 30mm AutoCannon Turret | 4 | 1,200 m | Light cannon | 2,000 | 2,000 |
+| 100mm Gun Turret | 8 | 2,500 m | HE shells plus short-range flak | 1,200 | 1,200 |
+| M42 Archer Missile Pod | 2 | 10,000 m | Guided explosive missiles | — | — |
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: throughout GIRR convoys — alone or mixed with Roacher, Tanker, Hauler, Miner, and Merchant traffic.
+
+## Modified Tanker
+
+*A converted fuel hauler that answers pursuit with a railgun battery and a torpedo salvo.*
+
+**Specs:** Large-grid ship, ~2,222 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** armed convoy tanker, **D tier**, **Nominal: 45,500 · Sustained: 18,875 DPS**. Added in the 3.8.0 expansion, it fights on the GIRR battleship profile behind a mixed railgun battery. Its five Discoball Laser AMS mounts are point defense and are excluded from the total.
+
+**Ordnance:** 4× M-1 Torpedo — up to ~4,000,000 per coordinated launch, ~30 s cycles.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 150mm Railgun Turret | 5 | 4,000 m | Railgun ammunition | 30,000 | 15,000 |
+| 75mm Railgun Turret | 5 | 3,000 m | 75 mm railgun ammunition | 15,500 | 3,875 |
+| M-1 Torpedo | 4 | 10,000 m | Guided torpedo (~30 s cycle) | — | — |
+| Discoball Laser AMS *(point defense)* | 5 | 1,500 m | Energy beam | — | — |
+
+Railgun turrets, torpedo launchers, power, and thrust are the salvage.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: throughout GIRR convoys — alone or mixed with Roacher, Scout, Hauler, Miner, and Merchant traffic.
+
 ## Modified Surveyor
 
 *A survey vessel up-gunned into an all-energy GIRR shieldbreaker.*

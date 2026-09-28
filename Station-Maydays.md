@@ -77,7 +77,7 @@ Sentinel-M spawners seed the field with drones while Sentinel-G waves thicken. A
 
 ## The Enclave (ECHO)
 
-*(Assaults PRTH-defended stations.)* Scarab-and-freighter formations build toward **static Mandir siege platforms**: heavily built, dedicated fixed spawns surrounded by mobile Scarab and freighter escorts.
+*(Assaults PRTH-defended stations.)* Scarab-and-freighter formations build toward heavy freighter attackers. On **Medium**, the finale still anchors on a **static Mandir siege platform**. On **Hard**, the 3.8.0 fix replaced the wave-4 and wave-5 static Mandir attackers — which were erroneously spawning a stationary trade station as an aggressor — with the mobile **Cargo Freighter B** and **Cargo Freighter B-2**, so the hardest waves now close in on you instead of sitting still.
 
 ECHO assault ships target you for the duration of the encounter without changing ECHO's **global reputation**, which stays at its normal Neutral. Being jumped by an ECHO mayday assault does not, by itself, turn the faction hostile to you elsewhere.
 
@@ -86,8 +86,8 @@ ECHO assault ships target you for the duration of the encounter without changing
 | 1 | 2 Scarabs | 3 Scarabs | 4 Scarabs |
 | 2 | 1 Cargo Freighter, 1 Scarab | 1 Cargo Freighter, 2 Scarabs | 2 Cargo Freighters, 3 Scarabs |
 | 3 | 1 Small Cargo Ship, 2 Scarabs | 1 Cargo Freighter, 1 Small Cargo Ship, 2 Scarabs | 2 Cargo Freighters, 1 Small Cargo Ship, 4 Scarabs |
-| 4 | — | 2 Cargo Freighters, 3 Scarabs | 1 static **Mandir**, 2 Cargo Freighters, 3 Scarabs |
-| 5 | — | 1 static **Mandir**, 3 Scarabs | 1 static **Mandir**, 3 Cargo Freighters, 4 Scarabs |
+| 4 | — | 2 Cargo Freighters, 3 Scarabs | 1 **Cargo Freighter B**, 2 Cargo Freighters, 3 Scarabs |
+| 5 | — | 1 static **Mandir**, 3 Scarabs | 1 **Cargo Freighter B-2**, 3 Cargo Freighters, 4 Scarabs |
 
 ## A note on GKNT
 

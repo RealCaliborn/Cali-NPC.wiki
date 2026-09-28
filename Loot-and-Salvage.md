@@ -21,6 +21,8 @@ GIRR, VOID, and ECHO storage also has distinct roles. Ordinary holds receive car
 
 Contents are rolled when a fresh encounter spawns. They are probabilistic, so a difficulty band describes the pool rather than guaranteeing every listed category in every container.
 
+The fifteen hulls added in 3.8.0 are wired into this same threat-scaled system using their faction's flavor and storage roles; they do not introduce a new reward pool. The rare chase-technology jackpots remain confined to the natural elite ships and the Hard station-mayday completion pod described below — the new hulls do not carry them.
+
 ## Elite and event rewards
 
 Four naturally spawned elite ships carry a designated **Reward Container**:

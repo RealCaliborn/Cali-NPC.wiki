@@ -4,6 +4,42 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.8.0 (2026-09-28)
+
+**Harry's Fleet Expansion plus a full combat-behavior overhaul.**
+
+**New ships.** Fifteen new hulls from Madeliefjejsaw (Dirty Harry) across every faction, including new Poseidon's Wrath capitals (Aetos Dios, Apollo, Artemis), a VOID railgun heavy (Lion Fish), new GIRR convoy raiders (Captured Roacher, Modified Scout, Modified Tanker), a GKNT gunboat (Patrol Gunboat D), new ECHO freighters and a Luxury Yacht, and a BASS command ship (AI-Overlord), a Sentinel Factory support platform, and new Sentinel-A and Sentinel-B hulls. DroneCarrier-B and Sentinel-C were refit. See each faction's fleet page.
+
+**Combat feels alive again.** NPCs stopped parking in front of you. Most ships were moved off the standoff "Hunter" behavior (about 100 down to 39) and back onto active attack-run movement, so ships now close in, weave, and make real passes at their proper range.
+
+- New evasive moves: ships barrel-roll and yaw hard to throw off your aim under fire.
+- Some VOID aliens now circle and spiral in on you (the new Vulture behavior).
+- Wounded ships can escalate into a more aggressive attack. The old boss "enrage" was removed — MRC07, Kraken, and Leviathan are aggressive from the opening now.
+- Ramming is no longer a BASS-only move; a few other factions will try it too.
+- Behaviors are spread across the fleet, so encounters vary instead of every ship acting the same.
+
+**New: call in the boss.** Pick on the wrong little ship and it might tattle. Rarely (about a 10% chance when attacked), a weak low-tier ship you attack will taunt you and call in its faction's full top-tier boss encounter — reinforcements and waves included. You have been warned.
+
+**Encounters.**
+
+- The fifteen new hulls were wired into a large batch of new encounter formations — single-ship and mixed-escort combinations — so the fleet fields far more variety.
+- Duplicate encounter variants were cleaned up; each faction's overall spawn share was held steady while the variety within it went up.
+- Fixed a Poseidon's Wrath mayday that was spawning a stationary trade station (Mandir) as an attacker; the Hard-wave finale now uses the mobile Cargo Freighter B and Cargo Freighter B-2 instead.
+
+**Heads up:** this release passes full static validation but has not been live-playtested yet. Feedback welcome.
+
+## 3.7.9 (2026-09-19)
+
+**GIRR Modified Battleship encounters.**
+
+- The GIRR Modified Battleship now appears as its own primary encounter. It arrives in escorted standalone formations (never solo), with a Vanguard variant that calls a one-time reinforcement wing when engaged. It also remains the finite, one-time heavy reinforcement a Captured Cruiser can call in — not respawned if destroyed.
+
+## 3.7.8 (2026-09-19)
+
+**Spawn-frequency rebalance.**
+
+- Evened out how often each faction shows up. Some factions (BASS most of all) were over-represented in the shared spawn draw because their formations carried heavier selection weights. Every encounter SpawnGroup's frequency was flattened so factions appear at more consistent rates. Loot-container frequencies were deliberately left untouched, so this changes *who* you meet, not *what* they drop.
+
 ## 3.7.7 (2026-09-16)
 
 - NPC target acquisition now reaches 20 km, matching the long-range beacons and antennas across the fleet. The 1 m markers are excluded; physical weapon ranges are unchanged.

@@ -2,7 +2,7 @@
 
 # ECHO Fleet and Stations
 
-ECHO is neutral and tradeable by default. Its mobile grids replenish weapons during encounters. Numeric totals are continuous-fire gunnery only; guided ordnance is listed separately because its payload/cycle mechanics are not comparable to gun DPS. Trade-station variants are separately configured even where they share the same visible hull; all seven ECHO and common encounter objects are documented here. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
+ECHO is neutral and tradeable by default. Its mobile grids replenish weapons during encounters. Numeric totals are continuous-fire gunnery only; guided ordnance is listed separately because its payload/cycle mechanics are not comparable to gun DPS. Trade-station variants are separately configured even where they share the same visible hull; all ECHO and common encounter objects are documented here. The 3.8.0 expansion added the Cargo Freighter B, Cargo Freighter B-2, and Luxury Yacht to the merchant traffic. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
 
 ## Scarab
 
@@ -61,6 +61,57 @@ Coverage is defensive rather than a concentrated bow battery. Armor distribution
 Armor distribution is unverified.
 
 **Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: 1 large cargo hold, 2 smaller cargo containers. Where you may meet it: space cargo lanes, alone or in escorted traffic.
+
+## Cargo Freighter B
+
+*A heavier freighter variant that answers piracy with a pair of bolters instead of a distress call alone.*
+
+**Specs:** Large-grid ship, ~1,455 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** armed merchant cargo ship, **C tier**, **Nominal: 48,450 · Sustained: 13,388 DPS**. Added in the 3.8.0 expansion, it follows a cargo route rather than hunting, defending itself with two Heavy Bolters and a PDX battery. Its five Discoball Laser AMS mounts are point defense and are excluded from the total. It can call Golden Knight support when attacked.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| Heavy Bolter | 2 | 3,000 m | Bolter (8-round bursts) | 41,250 | 6,188 |
+| PDX Laser T2 | 2 | 2,500 m | Energy beam | 4,800 | 4,800 |
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| Discoball Laser AMS *(point defense)* | 5 | 1,500 m | Energy beam | — | — |
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: ECHO cargo lanes (alone or in escorted convoys, sometimes with a Luxury Yacht), and as a mobile attacker in the Hard-wave finale of a Poseidon's Wrath [station-mayday](Station-Maydays).
+
+## Cargo Freighter B-2
+
+*A lightly-armed freighter that carries a single nuclear deterrent for anyone who forces the issue.*
+
+**Specs:** Large-grid ship, ~1,274 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** light merchant cargo ship, **D tier**, **Nominal: 7,200 · Sustained: 7,200 DPS**. It follows cargo behavior and defends with a light PDX battery and a pair of vanilla assault-cannon turrets; its single Shiva pod is an area weapon whose danger is not captured by the gunnery total. Its five Discoball Laser AMS mounts are point defense and are excluded. It can call Golden Knight support when attacked.
+
+**Ordnance:** 1× Shiva Missile Pod — ~825,000 per missile, ~120 s cycle; also triggers an EMP field.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| PDX Laser T2 | 2 | 2,500 m | Energy beam | 4,800 | 4,800 |
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| Assault Cannon Turret | 2 | — | Vanilla assault-cannon (not sourced) | — | — |
+| Shiva Missile Pod | 1 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
+| Discoball Laser AMS *(point defense)* | 5 | 1,500 m | Energy beam | — | — |
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: ECHO cargo lanes (alone or in escorted convoys), and as a mobile attacker in the Hard-wave finale of a Poseidon's Wrath [station-mayday](Station-Maydays). Treat the Shiva pod with caution.
+
+## Luxury Yacht
+
+*A civilian pleasure craft that runs with merchant convoys and leans entirely on its escorts.*
+
+**Specs:** Large-grid ship, ~1,602 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** civilian transport, **D tier**, **Nominal: 3,600 · Sustained: 3,600 DPS**. Added in the 3.8.0 expansion, it carries only a token PDX battery and travels as escorted cargo traffic. It can call Golden Knight support when attacked.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| T1 PDX Laser | 6 | 2,500 m | Energy beam | 3,600 | 3,600 |
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: ECHO cargo convoys, escorted by Scarabs, Cargo Freighters, or Small Cargo Ships.
 
 ## Port Royal
 

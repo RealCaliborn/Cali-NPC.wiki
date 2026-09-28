@@ -100,6 +100,24 @@ Its eight 250 mm railgun turrets carry most of the total; salvage priorities are
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 16 armory containers, 7 locker or weapon-rack containers, 7 large cargo holds, 1 smaller cargo container. Where you may meet it: as a VOID boss wave (with a two-Lamprey escort), and as the Hard Wave 4 finale of an [Enclave or Poseidon's Wrath station-mayday](Station-Maydays).
 
+## Lion Fish
+
+*A railgun reef-predator — it hangs at range and drives twelve heavy railgun turrets straight through armor.*
+
+**Specs:** Large-grid ship, ~3,059 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** railgun heavy, **A tier**, **Nominal: 1,119,324 · Sustained: 621,000 DPS**. Added in the 3.8.0 Harry expansion, it fights on the Stingray solo profile — closing toward roughly **900–1,000 m** — but its real weight is the twelve 250 mm railgun turrets that punish anything it can see. A bank of Crouching Tiger autocannons covers the closer fight.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 250mm Railgun Turret | 12 | 5,000 m | 250 mm, 32,500-damage slugs | 1,104,996 | 606,672 |
+| Crouching Tiger AC 150mm | 8 | 2,500 m | 150mm burst shells | 10,728 | 10,728 |
+| T1 PDX Laser | 6 | 2,500 m | Energy beam | 3,600 | 3,600 |
+
+The railgun turrets are the overwhelming salvage priority, followed by power and thrust.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: VOID deep-space encounters — alone, in pairs, or leading a small screen of Hunters, a Lamprey, a Stingray, or a Wraith.
+
 ## Chordata
 
 *A long-bodied hunter that keeps the prey framed for torpedoes and MAC fire.*

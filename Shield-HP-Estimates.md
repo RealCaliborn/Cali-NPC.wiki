@@ -47,11 +47,12 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 | Thunder_Kraken | Large | 48,128 | 90×52×140 | 6.29 | **114,736,134** |
 | Kraken † | Large | 22,416 | 90×55×142 | 6.30 | **48,285,535** |
 | Leviathan † | Large | 19,140 | 88×52×130 | 6.19 | **42,433,929** |
+| Lion Fish | Large | 14,928 | 88×62×125 | 6.11 | **36,633,340** |
 | Lamprey B | Large | 7,260 | 28×22×92 | 5.13 | **21,227,689** |
 | Lamprey † | Large | 6,288 | 28×22×110 | 5.57 | **16,814,701** |
 | Horror | Large | 5,280 | 92×90×90 | 5.97 | **13,260,379** |
 | Chordata † | Large | 5,136 | 32×28×110 | 6.13 | **11,925,081** |
-| Mahi † | Large | 2,820 | 20×20×62 | 3.79 | **10,760,634** |
+| Mahi † | Large | 2,820 | 20×20×65 | 3.86 | **10,566,702** |
 | Stingray † | Large | 4,359 | 52×30×88 | 6.35 | **9,390,773** |
 | Wraith | Large | 3,264 | 68×68×60 | 5.69 | **8,602,980** |
 | Hunter † | Large | 1,272 | 28×25×42 | 3.73 | **4,885,078** |
@@ -64,6 +65,7 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
+| Patrol Gunboat D | Large | 10,272 | 38×40×110 | 6.25 | **24,646,310** |
 | The Sword of Justice | Large | 8,664 | 98×62×82 | 5.88 | **22,119,413** |
 | Patrol Gunboat B | Large | 5,952 | 32×48×88 | 6.28 | **14,210,153** |
 | Patrol Gunboat A | Large | 5,952 | 32×45×90 | 6.32 | **14,122,549** |
@@ -81,10 +83,13 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 | Modified Battleship | Large | 13,920 | 122×65×150 | 6.61 | **31,593,579** |
 | Modified Hauler | Large | 11,280 | 52×32×58 | 5.62 | **30,091,689** |
 | Modified Miner | Large | 10,704 | 58×30×62 | 5.92 | **27,132,959** |
+| Captured Roacher | Large | 8,784 | 42×42×50 | 5.34 | **24,681,489** |
 | Garbage Dump Ship V2 † | Large | 8,124 | 52×55×140 | 6.12 | **19,894,472** |
+| Modified Tanker | Large | 6,858 | 50×38×125 | 6.20 | **16,595,988** |
 | Modified Transport | Large | 6,192 | 68×32×85 | 6.17 | **15,061,717** |
 | Modified Cargo Hauler | Large | 5,076 | 32×20×88 | 5.15 | **14,771,272** |
 | Repurposed Passenger Transport ‡ | Large | 5,160 | 62×42×120 | 6.07 | ≥ 12,742,442 ‡ |
+| Modified Scout | Large | 5,520 | 68×25×72 | 6.52 | **12,690,787** |
 | Modified Surveyor | Large | 3,200 | 60×38×62 | 6.02 | **7,967,091** |
 | Class B Probe | Large | 552 | 30×30×22 | 3.26 | **2,539,281** |
 | Class A Probe | Large | 336 | 25×12×35 | 2.84 | **1,774,092** |
@@ -94,6 +99,9 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
 | Scarab | Large | 984 | 45×32×20 | 3.82 | **3,859,221** |
+| Cargo Freighter B-2 | Large | 1,152 | 48×38×125 | 6.21 | **2,781,857** |
+| Cargo Freighter B | Large | 1,152 | 48×38×128 | 6.22 | **2,776,390** |
+| Luxury Yacht | Large | 760 | 118×78×110 | 12.05 | **702,508** |
 | Cargo Freighter † | Large | 240 | 30×22×108 | 5.66 | **477,137** |
 | Small Cargo Ship † | Large | 78 | 25×20×42 | 3.41 | **257,432** |
 
@@ -101,10 +109,13 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
+| Aetos Dios | Large | 25,464 | 205×52×152 | 7.51 | **50,864,805** |
+| Apollo | Large | 17,040 | 88×88×70 | 5.85 | **43,724,868** |
 | Trident † | Large | 19,224 | 112×40×310 | 8.07 | **33,827,519** |
 | Bulk Freighter | Large | 10,332 | 65×15×100 | 7.08 | **21,886,576** |
 | Eradicator | Large | 5,568 | 62×32×62 | 6.22 | **13,436,609** |
 | The Xiphos † | Large | 5,718 | 62×35×162 | 6.51 | **12,991,695** |
+| Artemis | Large | 4,908 | 98×25×95 | 6.76 | **10,893,670** |
 | Thunderbolt † | Large | 5,340 | 45×20×135 | 7.16 | **10,677,265** |
 | Minotaur | Large | 3,168 | 68×28×102 | 6.48 | **7,331,744** |
 | Hoplon † | Large | 2,592 | 58×50×20 | 5.03 | **7,172,400** |
@@ -118,6 +129,9 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
+| AI-Overlord | Large | 15,072 | 68×60×132 | 6.07 | **37,264,284** |
+| Sentinel-A | Large | 14,016 | 62×62×90 | 5.77 | **36,459,368** |
+| Sentinel-B | Large | 10,752 | 52×48×110 | 5.96 | **27,069,591** |
 | DroneCarrier-B | Large | 9,516 | 38×48×95 | 6.10 | **23,395,665** |
 | Sentinel-C | Large | 4,860 | 48×38×72 | 6.12 | **11,910,009** |
 | Sentinel-F | Large | 3,288 | 58×45×72 | 5.83 | **8,458,380** |
@@ -136,6 +150,7 @@ Station structures carry a **saved, built-in shield** (usually with an Enhancer 
 | Port Royal | ECHO | Station — saved shield, different regime |
 | Zenith Trade Hub | PRTH | Station — saved shield, different regime |
 | The Crown | PRTH | Station — saved shield, different regime |
+| Sentinel Factory | BASS | Station — saved shield, different regime |
 | MAYDAY RivalAI Container | Common | Set-dressing — no shield applied |
 | SI Loot Pod | Common | Set-dressing — no shield applied |
 

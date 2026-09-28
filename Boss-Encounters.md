@@ -18,6 +18,8 @@ The formations store intended minimum threat values, but their MES threat checks
 | GIRR MRC07 formation | 2,500 | MRC07 and Merchant; variant adds Miner |
 | GKNT Sword of Justice | 4,000 | Sword of Justice |
 
-Kraken, ThunderKraken, Leviathan, Trident, and MRC07 can each call a finite amount of support. Ships arriving as reinforcements cannot call another layer behind them. The Sword of Justice is neutral unless relations or player actions make it hostile. MES frequency values are relative selection weights, not time intervals: VOID uses 0.5–0.7, PRTH 0.8, GIRR 0.5, and GKNT 0.8.
+Kraken, ThunderKraken, Leviathan, Trident, and MRC07 can each call a finite amount of support. Ships arriving as reinforcements cannot call another layer behind them. The Sword of Justice is neutral unless relations or player actions make it hostile. MES frequency values are relative selection weights, not time intervals; the 3.7.8 rebalance normalized SpawnGroup weights (the old fractional per-faction values no longer apply), and the 3.8.0 encounter expansion added weighted variants that preserve each faction's overall share while spreading it across more formations.
+
+Since 3.8.0 the bosses are **aggressive from the opening** — the old boss "enrage" state (which held MRC07, Kraken, and Leviathan back until provoked) was removed entirely. In its place, some hulls now use a low-hull escalation that switches them into a more aggressive attack posture once badly damaged.
 
 Naturally spawned MRC07, Captured Cruiser, Trident, and Chordata encounters carry a designated elite reward container with a chance at rare chase technology. Copies of those hulls called as reinforcements use the controlled reinforcement cargo pool instead and do not carry the elite jackpot. See [Loot and Salvage](Loot-and-Salvage#elite-and-event-rewards).

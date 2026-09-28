@@ -2,7 +2,7 @@
 
 # Combat Behaviors
 
-NPC ships do not all fly the same way. Their hull, weapons, and assigned encounter role combine into four recognizable patterns.
+NPC ships do not all fly the same way. Their hull, weapons, and assigned encounter role combine into a handful of recognizable patterns. The 3.8.0 combat-feel restoration shifted the balance of the fleet toward active movement: most ships that used to sit at standoff range were moved back onto close-in attack-run behavior, so encounters read as ships that close, weave, and make passes rather than parking in front of you. See the [Behavior Profiles](Behavior-Profiles) page for the class breakdown behind these patterns.
 
 ## Standoff gunships
 
@@ -19,6 +19,17 @@ Fighters make repeated attack passes rather than holding a capital-ship firing l
 ## Kiters and cargo ships
 
 Cargo traffic follows its route and generally treats combat as an interruption. ECHO merchants call for protection when attacked or approached by a deeply hostile player. Other long-range combatants behave like kiters: they back away or reposition to rebuild their preferred band while continuing to fire guided weapons and turrets.
+
+## Maneuvers and reactions
+
+The 3.8.0 release added a layer of movement and reaction on top of the base patterns, so encounters vary instead of every ship flying the same line:
+
+- **Attack runs, not standoffs.** Most combat ships now close in and make real attack runs rather than holding a fixed firing line at range. A ship weaving in and out is pressing an attack, not retreating.
+- **Evasive flying.** Some ships barrel-roll and yaw hard while engaged, breaking up your aim instead of flying a predictable path.
+- **Spiral attackers.** A few VOID hulls — the Chordata, Mahi, and the Stingray/Lion Fish line — circle and spiral inward on the new `Vulture` profile rather than sitting at one range.
+- **Wounded-ship escalation.** When some hulls drop to low hull, they switch into a more aggressive attack posture for the rest of the fight, replacing the old boss "enrage" mechanic (which was removed — bosses are now aggressive from the opening).
+- **Wider ramming.** Ramming is no longer a BASS-only trick; a few other factions' hulls will also charge in and try to ram, and any ship stripped of its weapons may ram as a last resort.
+- **"Tell my dad."** A handful of weak low-tier ships (some GIRR, PRTH, and VOID hulls) have a small chance, when attacked, to taunt you and call in their faction's full top-tier boss encounter — reinforcements and all. See [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters#tell-my-dad-boss-call).
 
 ## Target selection
 

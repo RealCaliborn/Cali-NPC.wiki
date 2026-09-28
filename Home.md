@@ -44,9 +44,9 @@ Technical reference for how the mod is built on Modular Encounters Systems and R
 | Page | What it covers |
 |---|---|
 | [Behavior Profiles](Behavior-Profiles) | The behavior classes each ship uses and the static-gun, turret, and ammo switches |
-| [Autopilot Profiles](Autopilot-Profiles) | The nine flight profiles and their engage, disengage, speed, and strafe values |
+| [Autopilot Profiles](Autopilot-Profiles) | The ten flight profiles and their engage, disengage, speed, and strafe values |
 | [Targeting and Detection](Targeting-and-Detection) | How ships detect and select targets, and why running dark does not hide you |
 | [Triggers and Actions](Triggers-and-Actions) | The event system behind chatter, maydays, reinforcements, reputation, and coordination |
 | [Spawn Manipulations](Spawn-Manipulations) | The on-spawn thrust, shield, and turret changes applied to every ship |
 
-Credits: Modular Encounters Systems by MeridiusIX. Ship blueprints for the Horror, Wraith, Bird Of Prey, Eradicator, Garbage Dump, and Sword of Justice by Madeliefjejsaw (aka Dirty Harry).
+Credits: Modular Encounters Systems by MeridiusIX. Many ship blueprints by Madeliefjejsaw (aka Dirty Harry), including the Horror, Wraith, Bird Of Prey, Eradicator, Garbage Dump, and Sword of Justice, and the 3.8.0 fleet expansion — the Poseidon's Wrath Aetos Dios, Apollo, and Artemis; the VOID Lion Fish; the GIRR Captured Roacher, Modified Scout, and Modified Tanker; the GKNT Patrol Gunboat D; the ECHO Cargo Freighter B, Cargo Freighter B-2, and Luxury Yacht; and the BASS AI-Overlord, Sentinel Factory, Sentinel-A, and Sentinel-B.

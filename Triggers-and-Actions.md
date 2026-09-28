@@ -8,9 +8,9 @@ This page documents the RivalAI **trigger, action, and command** layer that make
 
 The layer has four building blocks:
 
-- **Trigger** (`[RivalAI Trigger]`, 530 in the mod): a watcher that fires when a condition is met, for example a timer elapsing or a player coming near.
-- **Action** (`[RivalAI Action]`, 655 in the mod): what happens when a trigger fires, for example sending chatter or spawning reinforcements.
-- **TriggerGroup** (`[RivalAI TriggerGroup]`, 108 in the mod): a named bundle of triggers, attached to a behavior in one line.
+- **Trigger** (`[RivalAI Trigger]`, 541 in the mod): a watcher that fires when a condition is met, for example a timer elapsing or a player coming near.
+- **Action** (`[RivalAI Action]`, 669 in the mod): what happens when a trigger fires, for example sending chatter or spawning reinforcements.
+- **TriggerGroup** (`[RivalAI TriggerGroup]`, 115 in the mod): a named bundle of triggers, attached to a behavior in one line.
 - **Command / Code**: broadcast strings that let one ship's action fire another ship's trigger, which is how coordination works across a formation.
 
 A trigger names one or more actions with `[Actions:...]`, and a behavior pulls in triggers directly with `[Triggers:...]` or in bundles with `[TriggerGroups:...]`.
@@ -21,17 +21,17 @@ A trigger's `[Type:...]` decides what it watches. Counts are occurrences across 
 
 | Type | Count | Fires when |
 |---|---|---|
-| `Timer` | 201 | A cooldown elapses. The backbone of repeating chatter and staged sequences. |
-| `PlayerNear` | 85 | A player comes within `TargetDistance`. Drives maydays and proximity events. |
-| `CommandReceived` | 83 | The ship hears a matching command code from another NPC. The coordination listener. |
-| `Damage` | 71 | The ship takes damage, optionally filtered by damage type. Drives provoke and retaliation. |
+| `Timer` | 205 | A cooldown elapses. The backbone of repeating chatter and staged sequences. |
+| `CommandReceived` | 87 | The ship hears a matching command code from another NPC. The coordination listener. |
+| `PlayerNear` | 81 | A player comes within `TargetDistance`. Drives maydays and proximity events. |
+| `Damage` | 78 | The ship takes damage, optionally filtered by damage type. Drives provoke, retaliation, and the "tell my dad" boss-call. |
 | `Manual` | 28 | Fired explicitly by another action rather than by a world condition. |
-| `AcquiredTarget` | 18 | The ship gains a target it did not have before. |
+| `AcquiredTarget` | 20 | The ship gains a target it did not have before. |
 | `NoWeapon` | 14 | All of the ship's weapons become unable to fire. |
 | `Compromised` | 11 | The ship's remote control block stops working, that is, the ship is disabled. |
 | `TurretTarget` | 7 | A turret locks a target. |
 | `LostTarget` | 5 | The ship loses its target without acquiring a new one. |
-| `TargetNear` / `PlayerFar` / `Session` / `JumpCompleted` / `HasTarget` | 1 to 2 each | Situational hooks used by specific encounters. |
+| `PlayerFar` / `Session` / `JumpCompleted` / `HasTarget` | 1 to 2 each | Situational hooks used by specific encounters. |
 
 Triggers also carry timing and gating: `StartsReady`, `MinCooldownMs` / `MaxCooldownMs` for a randomized recharge, `MaxActions` to cap how many times a trigger may fire, and `MinPlayerReputation` / `MaxPlayerReputation` to gate events on the player's standing with the faction. `ExcludedDamageTypes` and `DamageTypes` narrow what a `Damage` trigger reacts to.
 
@@ -49,7 +49,7 @@ Actions are the verbs. The most common ones in the mod, by occurrence:
 | Movement and speed | `ChangeAutopilotSpeed` / `NewAutopilotSpeed`, `Ramming`, `BarrelRoll`, `StopAllRotation`, `StopAllThrust`, `ChangeInertiaDampeners` | One-off flight overrides, including the ramming doctrine on certain hulls. |
 | Jump | `JumpToTarget`, `JumpToJumpedEntity`, `JumpToWaypoint` | Warp arrivals and departures for maydays and responders. |
 | Destruction | `SelfDestruct`, `GenerateExplosion` (with range and damage), `StaggerWarheadDetonation`, `ForceDespawn` | The detonate-on-disable behavior of the heaviest hulls and clean despawns elsewhere. |
-| Chance | `Chance` (22) | Makes an action fire only some of the time, for variety. |
+| Chance | `Chance` (346) | Makes an action fire only some of the time. Used heavily since 3.8.0 to vary chatter and reactions, and to gate the rare "tell my dad" boss-call. |
 
 ## Coordination through commands
 
@@ -60,6 +60,12 @@ The command system is what turns a formation into a coordinated group:
 - On hearing a matching code, the listener runs its own actions: sharing a target with `SwitchToReceivedTarget`, spawning an escort, or advancing a mayday stage.
 
 This is why firing on the center of a formation can commit the whole group, and why one lead ship can call reinforcements the rest of the fleet responds to. Boss encounters share a single command channel by design.
+
+## The "tell my dad" boss-call
+
+Added in 3.8.0, a small set of weak low-tier ships (GIRR, PRTH, and VOID hulls) carry a `TG-<faction>-Tattle` trigger group. When one of them is attacked, a `Damage` trigger rolls a `[Chance:10]` (~10%) check; on success the ship taunts you over chat and spawns its faction's real top-tier boss encounter — with full reinforcements and no boss-spacing gate. The `[Chance:10]` value is the tuning knob for how often this happens. See [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters#tell-my-dad-boss-call).
+
+The 3.8.0 low-hull **escalation** reaction lives here too, as a shared combat condition/trigger (`CD-Common-LowHull-35` / the common combat-reaction group): when a hull drops to low health it can switch into a more aggressive subclass for the rest of the fight. This replaced the removed boss "enrage" mechanic.
 
 ## Reputation as a gate
 

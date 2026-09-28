@@ -2,7 +2,7 @@
 
 # Poseidon's Wrath Fleet and Stations
 
-Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are continuous-fire gunnery only; guided ordnance and drone hazards are listed separately because their payload/cycle mechanics are not comparable to gun DPS. Their doctrine mixes long-range torpedoes and railguns with escorts that close. The two separately configured Zenith station versions are both covered below. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
+Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are continuous-fire gunnery only; guided ordnance and drone hazards are listed separately because their payload/cycle mechanics are not comparable to gun DPS. Their doctrine mixes long-range torpedoes and railguns with escorts that close. The 3.8.0 Harry expansion added three capital-class hulls — the **Aetos Dios**, **Apollo**, and **Artemis** — which appear alone or paired with a single Poseidon's Wrath escort. The two separately configured Zenith station versions are both covered below. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
 
 ## Trident
 
@@ -35,6 +35,67 @@ Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are c
 High-value salvage includes torpedo systems, MACs, drone hardware, power, and control blocks.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 large cargo hold, 3 smaller cargo containers. Where you may meet it: as a boss-restricted inner-space encounter. It arrives alone, then can deploy a Speartip, Thunderbolt, Hoplon, and Minotaur screen once the fight begins.
+
+## Aetos Dios
+
+*The eagle of the fleet — a mountain of turrets that turns a wide bubble of space into a no-fly zone.*
+
+**Specs:** Large-grid ship, ~6,669 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** capital combatant, **S tier**, **Nominal: 2,388,792 · Sustained: 898,046 DPS**. It flies the Xiphos standoff profile, holding range while its eight 500 mm turrets, quad MACs, and a wall of 24 Spicy Meatball autocannons saturate everything in front of it. Its eight Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total.
+
+**Ordnance:** 8× Shiva Missile Pod — ~825,000 per missile, ~120 s cycles; each launch also triggers a genuine EMP field.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 500mm Gun Turret | 8 | 5,000 m main gun; 1,200 m gatlings | AP shells | 1,328,000 | 70,856 |
+| The Spicy Meatball Turret | 24 | 1,250 m | 30mm, 3 concurrent barrels | 691,200 | 691,200 |
+| Mark IX MAC | 4 | Map-wide (sync-distance cap) | MAC ammunition | 228,000 | 3,736 |
+| 300mm Gun Turret | 4 | 4,000 m | AP shell | 68,000 | 68,000 |
+| 203mm Gun Turret | 14 | 3,500 m (AP ammo to 8,000 m) | AP shell | 56,000 | 46,662 |
+| Crouching Tiger AC 150mm | 12 | 2,500 m | 150 mm shells | 16,092 | 16,092 |
+| 100mm Gun Turret | 10 | 2,500 m | HE shells plus short-range flak | 1,500 | 1,500 |
+| Discoball Laser AMS *(point defense)* | 8 | 1,500 m | Energy beam | — | — |
+| Shiva Missile Pod | 8 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
+
+The 500 mm turrets, MACs, and Spicy Meatball battery are the salvage prize, followed by power and thrust.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: as a Poseidon's Wrath capital encounter — alone, or paired with a single Bird Of Prey, Eradicator, Hoplon, Nymph, Speartip, Speartip-FG, Thunderbolt, or Xiphos.
+
+## Apollo
+
+*A vast processional hull that leans on its escorts — imposing to look at, thin where it counts.*
+
+**Specs:** Large-grid ship, ~4,504 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** lightly-armed capital, **D tier**, **Nominal: 2,400 · Sustained: 2,400 DPS**. Despite its size it carries almost no offensive battery — a handful of PDX lasers over a point-defense screen — and relies on its escorts and its bulk rather than firepower. Its four Discoball Laser AMS mounts are point defense and are excluded from the total.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — | — |
+
+Its value is in the intact hull, power, and thrust rather than weapons.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: as a Poseidon's Wrath capital encounter — alone, or paired with a single Bird Of Prey, Eradicator, Nymph, Speartip, Speartip-FG, Thunderbolt, or Xiphos. Treat the escort as the real threat.
+
+## Artemis
+
+*A compact gun-cruiser that closes hard and hammers with coilguns and a pair of MACs.*
+
+**Specs:** Large-grid ship, ~1,480 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** brawling gun-cruiser, **C tier**, **Nominal: 110,700 · Sustained: 29,272 DPS**. It fights as a close brawler on the Eradicator profile, closing to about **900 m** and breaking off beyond **1,000 m**, driving twelve 11A2R1 coilgun deckguns and two MACs. Its four BD203 howitzer turrets fire explosive shells whose blast damage is not captured by the gunnery total.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| Mark II MAC | 2 | Map-wide (sync-distance cap) | MAC slug (1-round mag, ~20 s reload) | 85,500 | 4,072 |
+| 11A2R1 Deckgun | 12 | 4,000 m | Coilgun ammunition | 25,200 | 25,200 |
+| BD203mm Howitzer Turret | 4 | ~3,500 m | HE shells; area/blast weapon | — | — |
+
+Coilgun deckguns, the MACs, power, and thrust are the salvage.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: as a Poseidon's Wrath encounter — alone, or paired with a single Bird Of Prey, Eradicator, Nymph, Speartip, Speartip-FG, Thunderbolt, or Xiphos.
 
 ## Hoplon
 
