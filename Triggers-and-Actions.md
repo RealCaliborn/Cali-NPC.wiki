@@ -35,6 +35,12 @@ A trigger's `[Type:...]` decides what it watches. Counts are occurrences across 
 
 Triggers also carry timing and gating: `StartsReady`, `MinCooldownMs` / `MaxCooldownMs` for a randomized recharge, `MaxActions` to cap how many times a trigger may fire, and `MinPlayerReputation` / `MaxPlayerReputation` to gate events on the player's standing with the faction. `ExcludedDamageTypes` and `DamageTypes` narrow what a `Damage` trigger reacts to.
 
+When a trigger authors a cooldown explicitly, Cali-NPC pairs the minimum and
+maximum endpoints. RivalAI defaults to 0–1 ms and resolves an authored minimum
+above a missing/default maximum by lowering the minimum, so a half-authored range
+does not preserve the apparent delay. The static graph gate rejects partial,
+negative, nonnumeric, or inverted explicit trigger ranges.
+
 ## What actions do
 
 Actions are the verbs. The most common ones in the mod, by occurrence:
