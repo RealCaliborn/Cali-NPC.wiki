@@ -53,7 +53,7 @@ Most mobile cargo ships and haulers carry a single plain emitter with no Enhance
 - The mod's station-type structures (Poseidon's Wrath's Zenith Trade Hub and The Crown, Enclave's Mandir and Port Royal) carry the full Enhancer-and-Modulator combination, consistent with that combination being built around stationary defenses.
 - One mobile ship, GIRR's Repurposed Passenger Transport, also carries the Enhancer-and-Modulator combination.
 - GIRR's Modified Cargo Hauler carries two separate shield emitters — a working backup if the primary is destroyed.
-- Poseidon's Wrath's Nymph is the only small-grid ship in the fleet that carries a shield at all.
+- Poseidon's Wrath's Nymph is the only small-grid ship with a shield built into its prefab; other small-grid NPC ships can receive the injected spawn-time shield.
 
 Two things can set an NPC ship's shield apart from a player's, and both come from the spawning system as it activates the shield on a mobile grid rather than from the shield blocks themselves: it needs no clear line of sight to open space to function, and it comes up **at full charge** the instant the ship spawns instead of having to build up from near-empty. A player-built shield gets neither — it charges from low and can be limited by line-of-sight. This is why an ambushing NPC ship hits the field already at full shield rather than vulnerable. Stations are the exception: their shield is part of the permanent saved build, and the spawn system can't apply this activation to a static grid — so a station's shield should not be assumed to come up instant-on and line-of-sight-free the way a mobile ship's does.
 

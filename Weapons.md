@@ -89,8 +89,8 @@ Despite the energy-weapon look, **none of these are hitscan.** They fire a trave
 | In-game weapon | Targets | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition |
 |---|---|---:|---:|---:|---:|---|
 | 100mm Gun Turret | Ships + point defense | 2,500 m | ~150 | ~150 | 4x | Shells plus short-range flak; flak's own contribution is not included in this figure |
-| 203mm Gun Turret / 203mm Single Gun Turret *(not currently used)* | Ships + point defense | 3,500 m (AP/HE ammo travels to 8,000 m) | 4,000 (AP) | ~3,333 | 1.5x (AP) / 4x (HE/flak) | AP shell (headline); HE flak-fuze and impact-fuze rounds also selectable |
-| 203mm Howitzer (fixed) / BD203mm Howitzer Turret *(both not currently used)* | Ships | Fixed: ammo travels up to 20,000 m (HE) / 3,500 m (flak); turret AI targets to 5,000 m | Unresolved | TBD | 4x (HE) / 3x (flak) | Variable-charge, unguided carrier shells spawn staged submunitions and up to 50 fragments; actual damage depends on how much of the chain connects |
+| 203mm Gun Turret / 203mm Single Gun Turret | Ships + point defense | 3,500 m (AP/HE ammo travels to 8,000 m) | 4,000 (AP) | ~3,333 | 1.5x (AP) / 4x (HE/flak) | AP shell (headline); HE flak-fuze and impact-fuze rounds also selectable |
+| 203mm Howitzer (fixed, not currently used) / BD203mm Howitzer Turret | Ships | Fixed: ammo travels up to 20,000 m (HE) / 3,500 m (flak); turret AI targets to 5,000 m | Unresolved | TBD | 4x (HE) / 3x (flak) | Variable-charge, unguided carrier shells spawn staged submunitions and up to 50 fragments; actual damage depends on how much of the chain connects |
 | 300mm Gun Turret | Ships | 4,000 m | 17,000 | 17,000 | 1.5x (AP) / 6x (HE) | AP shell |
 | 400mm Gun Turret | Ships | 5,000 m | 55,000 | 55,000 | baseline–6x (round-dependent) | AP shell |
 | 500mm Gun Turret (main gun + 2 point-defense gatlings) | Ships + point defense | 5,000 m main gun; 1,200 m gatlings | 166,000 | 8,857 | 1.5x–10x (round-dependent)¹ | AP shell (main gun engages ships; its two gatling sub-turrets also intercept ordnance) |
@@ -108,7 +108,7 @@ Despite the energy-weapon look, **none of these are hitscan.** They fire a trave
 | 30mm Rotary Cannon | Ships | 2,200 m | 2,500 | 2,500 | 1.2x | Fixed gatling mount; gatling ammunition |
 | Gatling Gun / Turret | Ships | 800 m | 500 | 500 (fixed-gun figure; turret variant not separately modeled) | n/a (vanilla) | 25×184 mm NATO |
 | Interior Turret | Ships + crew | 800 m | 300 | 300 | n/a (vanilla) | Rifle ammunition; vanilla interior turret, engages nearby grids and characters |
-| Large-Calibre Cannon (vanilla Autocannon) | Ships | Unresolved | TBD | TBD | n/a (vanilla) | Large-calibre shells; fire rate is 80 rounds/min with a 12 s reload, but ammo damage isn't in the available source data |
+| Assault Cannon Turret (vanilla medium-calibre turret) | Ships | 800 m AI cap (shell trajectory 1,400 m) | TBD | TBD | n/a (vanilla) | Two-shot bursts at 180 rounds/min, then a 6 s reload; the available vanilla definition does not expose a reliable integrity-damage figure |
 
 ¹ The 500mm Gun Turret's rare nuclear-tipped Casaba round itself doesn't bypass shields on impact, but the moment it lands it triggers a chain of sub-munitions that do — including a real EMP field in the chain's final stage. Its standard AP and HE fire has no such effect.
 ² Paladin Cannon also carries a small, ~2% chance per hit to bypass a shield outright on top of everything above.
@@ -118,7 +118,7 @@ Despite the energy-weapon look, **none of these are hitscan.** They fire a trave
 | In-game weapon | Targets | Maximum range | Nominal DPS | Sustained DPS | vs Shields | Damage / ammunition |
 |---|---|---:|---:|---:|---:|---|
 | Mark 15 Breakwater (3-barrel) | Ships | 5,500 m | 58,125 | 58,125 | 1.5x–2.5x (round-dependent) | Heavy railgun ammunition |
-| Mark 40 Spitfire *(not currently used)* | Ships | 4,500 m (ammo travels to 8,500 m) | 7,500 | 6,000 | 1.5x (AP) | AP/HE/Guided-selectable coilgun ammunition; 6-round magazine then a 1.5 s reload; HE and Guided rounds trade direct damage for blast/fragment payload |
+| Mark 40 Spitfire | Ships | 4,500 m (ammo travels to 8,500 m) | 7,500 | 6,000 | 1.5x (AP) | AP/HE/Guided-selectable coilgun ammunition; 6-round magazine then a 1.5 s reload; HE and Guided rounds trade direct damage for blast/fragment payload |
 | M66 Sentry *(not currently used)* | Ships + point defense | 3,500 m (ammo travels to 6,000 m) | 3,000 | 643 | baseline | AP coilgun ammunition, 6-round bursts with a 3.7 s reload pause; also carries a semi-smart anti-fighter/missile flak round |
 | 11A2R1 Deckgun | Ships | 4,000 m | 2,100 | 2,100 | 1.5x–2.5x (round-dependent) | Coilgun ammunition |
 | Mark II MAC | Ships | Map-wide (sync-distance cap) | 42,750 | ~2,036 | 4x–5x³ | 42,750-damage fixed MAC round; its one-round magazine produces a ~20 s reload after each shot |

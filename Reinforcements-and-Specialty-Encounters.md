@@ -11,7 +11,7 @@ Each reinforcement call brings help only once, and ships arriving as reinforceme
 - **Fighter bays:** Carriers deploy a finite screen once; destroyed escorts are not replaced.
 - **Armor-breach reserves:** Some bosses call a finite heavy reserve when they first take armor (deformation) damage. The trigger is initial hull damage, not shield loss.
 - **Call-for-support tiers:** Attacking cargo or station traffic summons scaled backup. Bigger targets produce heavier responses.
-- **Mayday sieges:** Approaching a PRTH or ECHO station under attack can drop you into a multi-wave assault from one of several factions, with a loot reward for clearing it. Easy, Medium, and Hard variants exist, gated by your combat strength within 10 km (roughly 1,000 / 2,000 / 5,000 threat), so a lightly armed player may see none. See [Station Maydays](Station-Maydays) for the attacker matrix, wave manifests, and rewards.
+- **Mayday sieges:** Approaching a PRTH or ECHO station under attack can drop you into a multi-wave assault from one of several factions, with a loot reward for clearing it. Easy, Medium, and Hard variants are all eligible because their threat checks are disabled. See [Station Maydays](Station-Maydays) for the attacker matrix, wave manifests, and rewards.
 - **Controlled reinforcement loot:** Called ships carry strong cargo appropriate to the encounter but cannot roll rare chase materials or jackpot credits, even when the reinforcement uses an elite hull. Those jackpots remain attached to natural elite encounters and the hardest station-mayday completion pod.
 - **Protection escorts:** Guardian fighters turn on you if you harm the grid they are escorting.
 - **Traps & decoys:** Bait ships may spring ambushes or self-destruct.
@@ -47,7 +47,7 @@ Poseidon's Wrath (PRTH) fields finite carrier screens, tiered support, and stati
 - **No stacked reserve:** The former armor-breach Speartip/Thunderbolt pair and the Hoplon bundled into the initial formation were removed, preventing them from stacking on top of the four-escort screen.
 - **Standalone Nymph launches:** Some PRTH grids, including the Zenith Trade Hub, deploy Nymph fighters as you approach. Treat the initial approach as the start of the engagement.
 - **Tiered support:** Attacking PRTH cargo ships or stations can summon backup ranging from a single Nymph to a Speartip, Thunderbolt, and Hoplon group. Larger targets bring heavier responses.
-- **Station mayday:** A PRTH station can broadcast a mayday when it comes under assault by VOID, ECHO, GIRR, or BASS. The assault runs three waves (Easy) or five (Medium/Hard) scaled to your own threat, and clearing it pays out. Full manifests and rewards are on [Station Maydays](Station-Maydays).
+- **Station mayday:** A PRTH station can broadcast a mayday when it comes under assault by VOID, ECHO, GIRR, or BASS. The assault runs three waves (Easy) or five (Medium/Hard); difficulty is not scaled to your threat. Clearing it pays out. Full manifests and rewards are on [Station Maydays](Station-Maydays).
 
 ## Golden Knights
 
@@ -73,7 +73,7 @@ Blackmoon Allied Security Services (BASS) uses escalating drone responses and cl
 The Enclave (ECHO) relies on Golden Knight support and can host staged station sieges.
 
 - **Tiered support:** Attacking Enclave cargo or station traffic brings Golden Knight fighters: a Swallow at the lighter tier, or a Saber and Swallow at higher tiers. Expect GKNT contacts rather than an Enclave gunship response.
-- **Station mayday:** An Enclave station under assault by VOID, PRTH, GIRR, or BASS can broadcast a mayday. As with PRTH, the assault runs three or five threat-scaled waves and pays out on completion. Full manifests and rewards are on [Station Maydays](Station-Maydays). ECHO also *supplies* attackers against PRTH-defended stations; they target you during the encounter without changing ECHO's global Neutral standing.
+- **Station mayday:** An Enclave station under assault by VOID, PRTH, GIRR, or BASS can broadcast a mayday. As with PRTH, the assault runs three or five waves with threat checks disabled and pays out on completion. Full manifests and rewards are on [Station Maydays](Station-Maydays). ECHO also *supplies* attackers against PRTH-defended stations; they target you during the encounter without changing ECHO's global Neutral standing.
 
 ## Gerry's Regiment
 
@@ -81,7 +81,7 @@ Gerry's Regiment (GIRR) uses converted support ships, probe traps, explosives, a
 
 - **MRC07 flagship backup:** Once the MRC07 cruiser enters combat, it can call converted transport, miner, and merchant support. Each call brings help once, and those arrivals cannot summon another layer.
 - **Captured Cruiser backup:** When a Captured Cruiser's turrets first open fire, it brings in the same converted cruiser-support ships. The first exchange can immediately expand the fight.
-- **Modified Battleship call-in:** When a Captured Cruiser engages, it calls one Modified Battleship into the fight. The battleship is a one-time heavy reinforcement, not an ambient or roaming encounter, and it is not respawned if destroyed.
+- **Modified Battleship call-in:** It appears in standalone escorted formations. A Captured Cruiser can also call one reinforcement Battleship; that called copy is finite and is not respawned if destroyed.
 - **Cargo support:** Getting close to or attacking GIRR cargo traffic can call cruiser-support ships, with heavier backup at higher tiers. Do not assume a cargo contact is isolated.
 - **Probe ambush:** Approaching a GIRR probe can cause a cruiser ambush to jump in. Treat a lone probe as bait until proven otherwise.
 - **Self-destruct probe:** Some probes are bombs that arm and warn you before detonating in a large blast. Move away as soon as the warning begins.

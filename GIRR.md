@@ -14,7 +14,11 @@ GIRR is hostile by default. Its reputation arc is the straightforward pirate one
 |---|---:|---|
 | [MRC07](GIRR-Fleet#mrc07) | S | Capital boss |
 | [Captured Cruiser](GIRR-Fleet#captured-cruiser) | A | Heavy brawler |
+| [Modified Battleship](GIRR-Fleet#modified-battleship) | A | Capital warship; standalone formations and called reinforcement |
 | [Garbage Dump](GIRR-Fleet#garbage-dump) | C | Junk convoy heavy (nuclear ordnance) |
+| [Captured Roacher](GIRR-Fleet#captured-roacher) | C | Convoy command combatant |
+| [Modified Scout](GIRR-Fleet#modified-scout) | C | Convoy escort/scout |
+| [Modified Tanker](GIRR-Fleet#modified-tanker) | C | Armed convoy tanker |
 | [Modified Surveyor](GIRR-Fleet#modified-surveyor) | C | Energy shieldbreaker cruiser |
 | [Modified Transport](GIRR-Fleet#modified-transport) | B | Armored mixed-battery ship |
 | [Repurposed Passenger Transport](GIRR-Fleet#repurposed-passenger-transport) | B | Mixed heavy gunship |

@@ -55,8 +55,8 @@ Actions are the verbs. The most common ones in the mod, by occurrence:
 
 The command system is what turns a formation into a coordinated group:
 
-- A ship's action broadcasts with `BroadcastCommandProfiles` (97 uses), sending a code out to a radius.
-- Other ships listen with a `CommandReceived` trigger tuned to `CommandReceiveCode` (83 uses).
+- A ship's action broadcasts with `BroadcastCommandProfiles` (101 uses), sending a code out to a radius.
+- Other ships listen with a `CommandReceived` trigger tuned to `CommandReceiveCode` (87 uses).
 - On hearing a matching code, the listener runs its own actions: sharing a target with `SwitchToReceivedTarget`, spawning an escort, or advancing a mayday stage.
 
 This is why firing on the center of a formation can commit the whole group, and why one lead ship can call reinforcements the rest of the fleet responds to. Boss encounters share a single command channel by design.

@@ -8,12 +8,14 @@ Player-facing version history for Cali-NPC V3. This mirrors the Workshop changen
 
 **Harry's Fleet Expansion plus a full combat-behavior overhaul.**
 
+**Current-payload follow-up.** Post-release testing removed the Vulture class and spiral autopilot because affected ships could fail to recover from the spiral. Chordata now uses HorseFighter; Mahi, standalone Stingray, and Lion Fish use Horsefly, with Mahi and Lion Fish on the 2,000–2,250 m standoff profile. Low-hull escalation now switches to HorseFighter. Normal target selection now prioritizes player-controlled grids and then the highest-value intact target. Timer-trigger fire actions and formation spacing were also cleaned up.
+
 **New ships.** Fifteen new hulls from Madeliefjejsaw (Dirty Harry) across every faction, including new Poseidon's Wrath capitals (Aetos Dios, Apollo, Artemis), a VOID railgun heavy (Lion Fish), new GIRR convoy raiders (Captured Roacher, Modified Scout, Modified Tanker), a GKNT gunboat (Patrol Gunboat D), new ECHO freighters and a Luxury Yacht, and a BASS command ship (AI-Overlord), a Sentinel Factory support platform, and new Sentinel-A and Sentinel-B hulls. DroneCarrier-B and Sentinel-C were refit. See each faction's fleet page.
 
 **Combat feels alive again.** NPCs stopped parking in front of you. Most ships were moved off the standoff "Hunter" behavior (about 100 down to 39) and back onto active attack-run movement, so ships now close in, weave, and make real passes at their proper range.
 
 - New evasive moves: ships barrel-roll and yaw hard to throw off your aim under fire.
-- Some VOID aliens now circle and spiral in on you (the new Vulture behavior).
+- Some VOID aliens initially gained the Vulture circle-and-spiral behavior in 3.8.0; the current-payload follow-up above removed it after live recovery failures.
 - Wounded ships can escalate into a more aggressive attack. The old boss "enrage" was removed — MRC07, Kraken, and Leviathan are aggressive from the opening now.
 - Ramming is no longer a BASS-only move; a few other factions will try it too.
 - Behaviors are spread across the fleet, so encounters vary instead of every ship acting the same.
@@ -173,6 +175,8 @@ Expect encounters to be noticeably more aggressive — and to actually shoot bac
 ## 3.3.1 (2026-08-02)
 
 **Expanded Station Maydays.** PRTH and ECHO station maydays are now a complete, threat-scaled, multi-faction encounter family. Full attacker matrix, wave manifests, and rewards: [Station Maydays](Station-Maydays).
+
+*Historical release note: the threat gates described below were later disabled. The current behavior is documented on [Spawning and Despawn](Spawning-and-Despawn) and [Station Maydays](Station-Maydays).*
 
 - PRTH and ECHO stations can now come under attack from VOID, GIRR, BASS, or the opposing PRTH/ECHO faction — not just Void Walkers.
 - Difficulty is chosen from your threat within 10 km: Easy at 1,000–1,999, Medium at 2,000–4,999, and Hard at 5,000+. Easy runs 3 waves; Medium and Hard run 5, with larger, higher-tier formations.

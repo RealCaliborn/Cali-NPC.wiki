@@ -6,7 +6,7 @@ Founded by Haxor Black, the Enclave for Control of the Human Order is a neutral 
 
 ECHO begins neutral and is tradeable. Attacking or grinding ECHO property damages ECHO standing and also strains relations with its protectors; assisting ECHO against attackers improves relations. Hostile players can trigger a distress call, and Golden Knight fighters may jump in. ECHO appears as passing space cargo, random stations, trade stations, guarded traffic, and station maydays.
 
-**In station maydays:** ECHO is on both sides of the expanded [Station Maydays](Station-Maydays). Its own stations broadcast for help when VOID, PRTH, GIRR, or BASS assault them, and ECHO itself is one of the factions that assaults PRTH-defended stations — Scarab-and-freighter formations building toward static Mandir siege platforms. ECHO assault ships target you only for that encounter; this does not change ECHO's global Neutral standing elsewhere.
+**In station maydays:** ECHO is on both sides of the expanded [Station Maydays](Station-Maydays). Its own stations broadcast for help when VOID, PRTH, GIRR, or BASS assault them, and ECHO itself assaults PRTH-defended stations. Medium ends with a static Mandir siege platform; Hard uses mobile Cargo Freighter B/B-2 attackers in its last two waves. ECHO assault ships target you only for that encounter; this does not change ECHO's global Neutral standing elsewhere.
 
 ## Fleet roster
 
@@ -15,6 +15,9 @@ ECHO begins neutral and is tradeable. Attacking or grinding ECHO property damage
 | [Scarab](ECHO-Fleet#scarab) | C | Defensive escort |
 | [Cargo Freighter](ECHO-Fleet#cargo-freighter) | D | Armed merchant |
 | [Small Cargo Ship](ECHO-Fleet#small-cargo-ship) | D | Light merchant |
+| [Cargo Freighter B](ECHO-Fleet#cargo-freighter-b) | C | Armed merchant and mayday assault ship |
+| [Cargo Freighter B-2](ECHO-Fleet#cargo-freighter-b-2) | D | Light merchant and mayday assault ship |
+| [Luxury Yacht](ECHO-Fleet#luxury-yacht) | D | Civilian transport |
 | [Port Royal](ECHO-Fleet#port-royal) | D | Armed station / trade-station variant |
 | [Mandir](ECHO-Fleet#mandir) | D | Unarmed station / trade-station variant |
 | [Mayday Container](ECHO-Fleet#mayday-container) | — | Distress-event objective |

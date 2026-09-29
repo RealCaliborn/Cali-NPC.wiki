@@ -17,8 +17,8 @@ The mod adjusts standing through trigger actions, in two ways.
 When you damage a faction's ships, an attacker-reputation action lowers your standing with that faction. Observed penalties:
 
 - **-5** per hit event on many combat hulls (10 behaviors).
-- **-100** on certain ships, a heavy single penalty (5 behaviors).
-- **-1** small nudges (2 behaviors), and a small number of **+1** cases used for special bookkeeping.
+- **-1** small nudges (2 behaviors).
+- **+1** bookkeeping adjustments (12 behaviors).
 
 Because these fire on damage, sustained attacks on a neutral faction drive your standing down quickly and can flip it hostile toward you.
 
@@ -27,7 +27,7 @@ Because these fire on damage, sustained attacks on a neutral faction drive your 
 Completing or participating in the right events raises standing, usually in a defined radius (most commonly 10,000 m). Observed rewards:
 
 - **+500** is the common large reward (24 uses), for meaningful assistance such as resolving a station distress call.
-- **+200**, **+25**, **+20**, and **+1** appear for smaller contributions.
+- **+200** (4 uses), **+25** (1), **+20** (3), and **+1** (3) appear for smaller contributions.
 - A few **negative** area adjustments (**-50**, **-20**, **-1**) are used where an action should cost standing.
 
 Area reputation changes target specific factions; in the mod these are weighted heavily toward **ECHO** and **Poseidon's Wrath** (16 each), with smaller use for **GIRR** and the **Golden Knights** (3 each).
@@ -36,7 +36,7 @@ Area reputation changes target specific factions; in the mod these are weighted 
 
 Triggers use minimum and maximum reputation gates so events only fire for players in the right standing band. Examples of the gate values the mod uses:
 
-- **Hostile-only events** gate with a maximum around **-500** (for example `MaxPlayerReputation:-501`, used 13 times), so they only trigger against players a faction already considers an enemy. Merchant panic and defensive responses sit here: a neutral trader calls for help against a deeply hostile player, not a neutral one.
+- **Hostile-only events** gate with a maximum around **-500** (for example `MaxPlayerReputation:-501`, used 12 times), so they only trigger against players a faction already considers an enemy. Merchant panic and defensive responses sit here: a neutral trader calls for help against a deeply hostile player, not a neutral one.
 - **Floor and ceiling gates** at **-1500** and **+1500** bound events to the very bottom or very top of the scale.
 - **Intermediate thresholds** such as **150**, **900**, **1300**, and the **1499 / 1500** pair gate friendlier responses, so that assistance and ally behavior only appear once you have earned enough standing.
 

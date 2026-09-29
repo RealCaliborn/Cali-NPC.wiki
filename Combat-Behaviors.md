@@ -26,7 +26,7 @@ The 3.8.0 release added a layer of movement and reaction on top of the base patt
 
 - **Attack runs, not standoffs.** Most combat ships now close in and make real attack runs rather than holding a fixed firing line at range. A ship weaving in and out is pressing an attack, not retreating.
 - **Evasive flying.** Some ships barrel-roll and yaw hard while engaged, breaking up your aim instead of flying a predictable path.
-- **Spiral attackers.** A few VOID hulls — the Chordata, Mahi, and the Stingray/Lion Fish line — circle and spiral inward on the new `Vulture` profile rather than sitting at one range.
+- **Recovered attack patterns.** The Vulture spiral experiment was removed after ships could become trapped in unrecoverable movement. Chordata now makes HorseFighter attack runs; Mahi, standalone Stingray, and Lion Fish use Horsefly, with Mahi and Lion Fish holding the 2,000–2,250 m standoff profile.
 - **Wounded-ship escalation.** When some hulls drop to low hull, they switch into a more aggressive attack posture for the rest of the fight, replacing the old boss "enrage" mechanic (which was removed — bosses are now aggressive from the opening).
 - **Wider ramming.** Ramming is no longer a BASS-only trick; a few other factions' hulls will also charge in and try to ram, and any ship stripped of its weapons may ram as a last resort.
 - **"Tell my dad."** A handful of weak low-tier ships (some GIRR, PRTH, and VOID hulls) have a small chance, when attacked, to taunt you and call in their faction's full top-tier boss encounter — reinforcements and all. See [Reinforcements & Specialty Encounters](Reinforcements-and-Specialty-Encounters#tell-my-dad-boss-call).

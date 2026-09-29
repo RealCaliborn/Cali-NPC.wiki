@@ -6,20 +6,13 @@ Encounters enter the world when their context and safety checks fit. Players see
 
 ## What brings encounters in
 
-The mod supports space cargo, atmospheric cargo, lunar cargo, random space encounters, planetary installations, and event-triggered arrivals. Many combat groups compare nearby player threat before selecting a light, medium, or heavy encounter. A few special encounters also consider nearby player count. Faction, location, and encounter type determine the candidates: a trade station does not arrive through the same circumstances as a fighter response.
+The mod supports space cargo, atmospheric cargo, lunar cargo, random space encounters, planetary installations, and event-triggered arrivals. The payload contains 650 spawn groups. A few special encounters consider nearby player count. Faction, location, and encounter type determine the candidates: a trade station does not arrive through the same circumstances as a fighter response.
 
 Multi-ship fights can begin with a lead grid and add escorts afterward. This is why the first radar contact may not show the full roster. Triggered arrivals are placed around the active encounter with safety checks; ECHO fighter support, for example, has confirmed arrival bands ranging from **500 to 2,500 m** depending on the response.
 
 ## Threat scaling
 
-Most combat groups do not spawn blindly. Before a group is selected, the mod measures the total **threat score** of players within range and only offers the group if your strength falls inside its band. This is the spawn-side counterpart to the [Danger Scale](Danger-Scale): the Danger Scale describes how hard a ship hits once it arrives, while threat scaling decides which tier of ship you are eligible to face in the first place.
-
-The check is used on **215 spawn groups**, almost always measuring threat within **10,000 m** (`ThreatLevelCheckRange`). Each group sets a minimum and maximum threat score:
-
-- **Minimum threat** determines how strong you must be before a group appears. Common floors are `-1` (no floor, always eligible), then 250, 500, 750, 1,000, 2,000, 2,500, and 5,000 for the heaviest groups.
-- **Maximum threat** caps a group so it stops appearing once you outclass it. Common ceilings are `-1` (no ceiling), 249, 1,249, 1,999, 2,499, and 4,999.
-
-Because groups tile these bands, a lightly armed player sees light traffic and skirmishers, while a player fielding a strong combat fleet becomes eligible for progressively heavier encounters and eventually the top-tier groups. A few special encounters also weigh nearby **player count** on top of threat.
+Many definitions retain minimum, maximum, and 10,000 m threat-score fields, but **all 650 current spawn groups set `UseThreatLevelCheck:false` or omit an enabled check**. Those stored bands therefore do not currently gate encounter selection. The [Danger Scale](Danger-Scale) ranks what spawned ships can do; it does not describe an active progression system. Player-count checks remain enabled on 62 groups and can still constrain those specific encounters.
 
 ## What changes at spawn
 
@@ -29,7 +22,7 @@ Most encounter grids are destructible. Editability varies by encounter role; tha
 
 ## Replenishment
 
-Nearly all encounter groups—**422 of 430**—enable system replenishment. The eight exceptions are the unarmed mayday reward pods for ECHO and Poseidon's Wrath (the easy, medium, and expanded medium/hard reward pods for each). In gameplay terms, active combat grids restock their weapon systems so a long fight does not make them harmless merely by waiting out their first magazines. This applies to their operation as NPC encounters; the wiki does not treat their ammunition as a player reward.
+Nearly all encounter groups—**642 of 650**—enable system replenishment. The eight exceptions are the unarmed mayday reward pods for ECHO and Poseidon's Wrath (the easy, medium, and expanded medium/hard reward pods for each). In gameplay terms, active combat grids restock their weapon systems so a long fight does not make them harmless merely by waiting out their first magazines. This applies to their operation as NPC encounters; the wiki does not treat their ammunition as a player reward.
 
 ## Departure and cleanup
 

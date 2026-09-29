@@ -16,16 +16,16 @@ ECHO is neutral and tradeable by default. Its mobile grids replenish weapons dur
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
+| Railgun250mm (fixed) | 2 | 10,000 m | 250mm slug | 32,500 | 3,612 |
+| T2 Fixed Laser | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
 | T1 Gimbal Laser Armored | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
-| T2 Fixed Laser | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
 | M-8 Destroyer Launcher | 2 | 4,000 m | Guided missile | — | — |
 | EMP Turret | 2 | 750 m | Ion beam; negligible damage | 0 | 0 |
-| Railgun250mm (fixed) | 2 | 10,000 m | 250 mm, 32,500-damage slugs | 32,500 | 3,612 |
 
 Salvage priorities are beams, railguns, lasers, ion systems, and flight hardware.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 4 locker or weapon-rack containers, 1 smaller cargo container. Where you may meet it: inner and outer space cargo lanes as a merchant escort.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 5 cargo containers. Where you may meet it: inner and outer space cargo lanes as a merchant escort.
 
 ## Cargo Freighter
 
@@ -37,13 +37,13 @@ Salvage priorities are beams, railguns, lasers, ion systems, and flight hardware
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Interior Turret | 3 | 800 m | Rifle ammunition | 900 | 900 |
-| Ion Cannon | 3 | 2,500 m | Ion beam | 7,200 | 7,200 |
 | MA Blister Turret | 3 | 1,250 m | 30 mm shells | 28,800 | 9,600 |
+| Ion Cannon | 3 | 2,500 m | Ion beam | 7,200 | 7,200 |
+| Interior Turret | 3 | 800 m | Rifle ammunition | 900 | 900 |
 
 Coverage is defensive rather than a concentrated bow battery. Armor distribution is unverified.
 
-**Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: 3 large cargo holds, 1 smaller cargo container. Where you may meet it: space cargo lanes, alone or in escorted traffic.
+**Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: 4 cargo containers. Where you may meet it: space cargo lanes, alone or in escorted traffic.
 
 ## Small Cargo Ship
 
@@ -60,7 +60,7 @@ Coverage is defensive rather than a concentrated bow battery. Armor distribution
 
 Armor distribution is unverified.
 
-**Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: 1 large cargo hold, 2 smaller cargo containers. Where you may meet it: space cargo lanes, alone or in escorted traffic.
+**Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: 3 cargo containers. Where you may meet it: space cargo lanes, alone or in escorted traffic.
 
 ## Cargo Freighter B
 
@@ -68,16 +68,17 @@ Armor distribution is unverified.
 
 **Specs:** Large-grid ship, ~1,455 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** armed merchant cargo ship, **C tier**, **Nominal: 48,450 · Sustained: 13,388 DPS**. Added in the 3.8.0 expansion, it follows a cargo route rather than hunting, defending itself with two Heavy Bolters and a PDX battery. Its five Discoball Laser AMS mounts are point defense and are excluded from the total. It can call Golden Knight support when attacked.
+**Role / tier:** armed merchant cargo ship, **C tier**, **Nominal: 50,850 · Sustained: 15,788 DPS**. Added in the 3.8.0 expansion, it follows a cargo route rather than hunting, defending itself with two Heavy Bolters and a PDX battery. Its five Discoball Laser AMS mounts are point defense and are excluded from the total. It can call Golden Knight support when attacked.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | Heavy Bolter | 2 | 3,000 m | Bolter (8-round bursts) | 41,250 | 6,188 |
 | PDX Laser T2 | 2 | 2,500 m | Energy beam | 4,800 | 4,800 |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| T2 Fixed Laser | 1 | 2,500 m | Energy beam | 2,400 | 2,400 |
 | Discoball Laser AMS *(point defense)* | 5 | 1,500 m | Energy beam | — | — |
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: ECHO cargo lanes (alone or in escorted convoys, sometimes with a Luxury Yacht), and as a mobile attacker in the Hard-wave finale of a Poseidon's Wrath [station-mayday](Station-Maydays).
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 10 cargo containers. Where you may meet it: ECHO cargo lanes (alone or in escorted convoys, sometimes with a Luxury Yacht), and as a mobile attacker in the Hard-wave finale of a Poseidon's Wrath [station-mayday](Station-Maydays).
 
 ## Cargo Freighter B-2
 
@@ -85,7 +86,7 @@ Armor distribution is unverified.
 
 **Specs:** Large-grid ship, ~1,274 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** light merchant cargo ship, **D tier**, **Nominal: 7,200 · Sustained: 7,200 DPS**. It follows cargo behavior and defends with a light PDX battery and a pair of vanilla assault-cannon turrets; its single Shiva pod is an area weapon whose danger is not captured by the gunnery total. Its five Discoball Laser AMS mounts are point defense and are excluded. It can call Golden Knight support when attacked.
+**Role / tier:** light merchant cargo ship, **D tier**, **Nominal: 9,600 known + TBD · Sustained: 9,600 known + TBD DPS**. It follows cargo behavior and defends with a light PDX battery and a pair of vanilla assault-cannon turrets; the published total includes the known PDX contribution but leaves the vanilla assault-cannon contribution as TBD rather than inventing a value. Its single Shiva pod is an area weapon whose danger is not captured by the gunnery total. Its five Discoball Laser AMS mounts are point defense and are excluded. It can call Golden Knight support when attacked.
 
 **Ordnance:** 1× Shiva Missile Pod — ~825,000 per missile, ~120 s cycle; also triggers an EMP field.
 
@@ -93,11 +94,12 @@ Armor distribution is unverified.
 |---|---:|---|---|---:|---:|
 | PDX Laser T2 | 2 | 2,500 m | Energy beam | 4,800 | 4,800 |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
-| Assault Cannon Turret | 2 | — | Vanilla assault-cannon (not sourced) | — | — |
-| Shiva Missile Pod | 1 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
+| T2 Fixed Laser | 1 | 2,500 m | Energy beam | 2,400 | 2,400 |
 | Discoball Laser AMS *(point defense)* | 5 | 1,500 m | Energy beam | — | — |
+| Assault Cannon Turret | 2 | 800 m AI cap (shell trajectory 1,400 m) | Medium-calibre shell | — | — |
+| Shiva Missile Pod | 1 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: ECHO cargo lanes (alone or in escorted convoys), and as a mobile attacker in the Hard-wave finale of a Poseidon's Wrath [station-mayday](Station-Maydays). Treat the Shiva pod with caution.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 4 cargo containers. Where you may meet it: ECHO cargo lanes (alone or in escorted convoys), and as a mobile attacker in the Hard-wave finale of a Poseidon's Wrath [station-mayday](Station-Maydays). Treat the Shiva pod with caution.
 
 ## Luxury Yacht
 
@@ -105,13 +107,14 @@ Armor distribution is unverified.
 
 **Specs:** Large-grid ship, ~1,602 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** civilian transport, **D tier**, **Nominal: 3,600 · Sustained: 3,600 DPS**. Added in the 3.8.0 expansion, it carries only a token PDX battery and travels as escorted cargo traffic. It can call Golden Knight support when attacked.
+**Role / tier:** civilian transport, **D tier**, **Nominal: 6,000 · Sustained: 6,000 DPS**. Added in the 3.8.0 expansion, it carries only a token PDX battery and travels as escorted cargo traffic. It can call Golden Knight support when attacked.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | T1 PDX Laser | 6 | 2,500 m | Energy beam | 3,600 | 3,600 |
+| T2 Fixed Laser | 1 | 2,500 m | Energy beam | 2,400 | 2,400 |
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: ECHO cargo convoys, escorted by Scarabs, Cargo Freighters, or Small Cargo Ships.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 4 cargo containers. Where you may meet it: ECHO cargo convoys, escorted by Scarabs, Cargo Freighters, or Small Cargo Ships.
 
 ## Port Royal
 
@@ -123,13 +126,13 @@ Armor distribution is unverified.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
+| PDX Laser T2 | 2 | 2,500 m | Energy beam | 4,800 | 4,800 |
 | Interior Turret | 6 | 800 m | Rifle ammunition | 1,800 | 1,800 |
 | T1 PDX Laser | 2 | 2,500 m | Energy beam | 1,200 | 1,200 |
-| PDX Laser T2 | 2 | 2,500 m | Energy beam | 4,800 | 4,800 |
 
 Store initialization is used for trade encounters.
 
-**Player intel:** The standard version has Shield system: yes—1 NPC-grade shield emitter and 1 controller; the trade version has no shield system. Container layout: 4 locker or weapon-rack containers, 2 large cargo holds, 1 smaller cargo container. Where you may meet it: inner and outer space installations, trade encounters, and VOID mayday sites.
+**Player intel:** The standard version has Shield system: yes—1 NPC-grade shield emitter and 1 controller; the trade version has no shield system. Container layout: 7 cargo containers. Where you may meet it: inner and outer space installations, trade encounters, and VOID mayday sites.
 
 ## Mandir
 
@@ -145,7 +148,7 @@ Store initialization is used for trade encounters.
 
 Store blocks are initialized for trade use.
 
-**Player intel:** The standard version has Shield system: yes—1 NPC-grade shield emitter and 1 controller; the trade version has no shield system. Container layout: 2 large cargo holds, 1 smaller cargo container. Where you may meet it: inner and outer space installations, trade encounters, and VOID mayday sites.
+**Player intel:** The standard version has Shield system: yes—1 NPC-grade shield emitter and 1 controller; the trade version has no shield system. Container layout: 3 cargo containers. Where you may meet it: inner and outer space installations, trade encounters, and VOID mayday sites.
 
 ## Mayday Container
 

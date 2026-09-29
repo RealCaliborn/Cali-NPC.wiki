@@ -18,26 +18,26 @@ Most of the VOID combat fleet also spawns carrying a **jetpack-suppression field
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| M-1 Torpedo | 46 | 10,000 m | Guided torpedo | — | — |
-| Discoball Laser AMS *(point defense)* | 44 | 1,500 m | Energy beam | — | — |
-| Shiva Missile Pod | 20 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
+| 500mm Gun Turret | 6 | 5,000 m main gun; 1,200 m gatlings | AP shells | 996,000 | 53,142 |
+| Mark IX MAC | 8 | Map-wide (sync-distance cap) | MAC ammunition | 456,000 | 7,472 |
+| 250mm Railgun Turret | 4 | 5,000 m | 250 mm, 32,500-damage slugs | 368,332 | 202,224 |
+| The Spicy Meatball Turret | 12 | 1,250 m | 30mm, 3 concurrent barrels | 345,600 | 345,600 |
+| Guardian T4 Beam | 4 | 2,500 m | Continuous energy beam | 288,000 | 96,000 |
 | Gladius Heavy Laser | 16 | Laser 2,500 m; ion 750 m | Dual energy beams | 231,360 | 153,728 |
+| Mark 15 Breakwater (3-barrel) | 2 | 5,500 m | Heavy railgun ammunition | 116,250 | 116,250 |
+| Paladin Cannon | 4 | 3,000 m | Heavy cannon ammunition | 11,152 | 11,152 |
 | T1 PDX Laser | 16 | 2,500 m | Energy beam | 9,600 | 9,600 |
 | Interior Turret | 12 | 800 m | Rifle ammunition | 3,600 | 3,600 |
-| The Spicy Meatball Turret | 12 | 1,250 m | 30 mm shells | 345,600 | 345,600 |
+| M-1 Torpedo | 46 | 10,000 m | Guided torpedo | — | — |
+| Discoball Laser AMS *(point defense)* | 44 | 1,500 m | Energy beam | — | — |
+| Shiva Missile Pod | 20 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
 | M42 Archer Missile Pod | 8 | 10,000 m | Guided explosive missiles | — | — |
-| Mark IX MAC | 8 | Map-wide (sync-distance cap) | MAC ammunition | 456,000 | 7,472 |
-| 500mm Gun Turret | 6 | 5,000 m main gun; 1,200 m gatlings | AP shells | 996,000 | 53,142 |
 | EMP Turret | 4 | 750 m | Ion beam; negligible damage | 0 | 0 |
-| Guardian T4 Beam (5-barrel) | 4 | 2,500 m | 5-barrel laser beam | 288,000 | 96,000 |
-| Paladin Cannon | 4 | 3,000 m | Heavy cannon ammunition | — | 11,152 |
-| 250mm Railgun Turret | 4 | 5,000 m | 250 mm, 32,500-damage slugs | 368,332 | 202,224 |
-| Mark 15 Breakwater (3-barrel) | 2 | 5,500 m | Heavy railgun ammunition | 116,250 | 116,250 |
 | Guardian AI Launcher | 1 | — | Autonomous drone | — | — |
 
 Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lasers, reactors, propulsion, and control systems.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 16 armory containers, 9 locker or weapon-rack containers, 7 large cargo holds. Where you may meet it: inner-space boss events, later boss waves with Stingray and Mahi support, and the final wave of a Hard [VOID station mayday](Station-Maydays#void-walkers-void).
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 32 cargo containers. Where you may meet it: inner-space boss events, later boss waves with Stingray and Mahi support, and the final wave of a Hard [VOID station mayday](Station-Maydays#void-walkers-void).
 
 ## Kraken
 
@@ -51,24 +51,24 @@ Salvage value is correspondingly capital-grade: artillery, torpedoes, MACs, lase
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| T1 PDX Laser | 28 | 2,500 m | Energy beam | 16,800 | 16,800 |
-| M-1 Torpedo | 20 | 10,000 m | Guided torpedo | — | — |
-| Interior Turret | 18 | 800 m | Rifle ammunition | 5,400 | 5,400 |
-| T2 Gimbal Laser Armored | 16 | 2,500 m | Energy beam | 38,400 | 38,400 |
-| 100mm Gun Turret | 12 | 2,500 m | HE shells plus short-range flak | ~1,800 | ~1,800 |
-| 203mm Gun Turret | 12 | 3,500 m | AP/HE shells | 48,000 | 39,996 |
-| Gladius Heavy Laser | 12 | Laser 2,500 m; ion 750 m | Dual energy beams | 173,520 | 115,296 |
-| M42 Archer Missile Pod | 12 | 10,000 m | Guided explosive missiles | — | — |
-| Mark IX MAC | 8 | Map-wide (sync-distance cap) | MAC ammunition | 456,000 | 7,472 |
 | 250mm Railgun Turret | 6 | 5,000 m | 250 mm, 32,500-damage slugs | 552,498 | 303,336 |
+| Mark IX MAC | 8 | Map-wide (sync-distance cap) | MAC ammunition | 456,000 | 7,472 |
+| Gladius Heavy Laser | 12 | Laser 2,500 m; ion 750 m | Dual energy beams | 173,520 | 115,296 |
+| Mark II MAC | 4 | Map-wide (sync cap) | MAC slug (1-round mag, ~20 s reload) | 171,000 | 8,144 |
+| Guardian T4 Beam | 2 | 2,500 m | Continuous energy beam | 144,000 | 48,000 |
+| 203mm Gun Turret | 12 | 3,500 m (AP ammo to 8,000 m) | AP shell | 48,000 | 39,996 |
+| T2 Gimbal Laser Armored | 16 | 2,500 m | Energy beam | 38,400 | 38,400 |
+| T1 PDX Laser | 28 | 2,500 m | Energy beam | 16,800 | 16,800 |
 | PDX Laser T2 | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
-| Mark II MAC | 4 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 171,000 | 8,144 |
-| Guardian T4 Beam (5-barrel) | 2 | 2,500 m | 5-barrel laser beam | 144,000 | 48,000 |
-| Shiva Missile Pod | 4 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
+| Interior Turret | 18 | 800 m | Rifle ammunition | 5,400 | 5,400 |
+| 100mm Gun Turret | 12 | 2,500 m | HE shells plus short-range flak | 1,800 | 1,800 |
+| M-1 Torpedo | 20 | 10,000 m | Guided torpedo | — | — |
+| M42 Archer Missile Pod | 12 | 10,000 m | Guided explosive missiles | — | — |
+| Shiva Missile Pod | 4 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
 
 This loadout has layered coverage at every range. Salvage priorities are MACs, torpedoes, lasers, railguns, reactors, and propulsion, but the armed warheads and Shiva weapons make close work hazardous.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 16 armory containers, 9 locker or weapon-rack containers, 7 large cargo holds, 1 smaller cargo container, several additional cargo containers. Where you may meet it: inner-space boss events and heavy waves, commonly with Lamprey or Urchin escorts, and among the Medium and Hard waves of a [VOID station-mayday](Station-Maydays#void-walkers-void).
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 37 cargo containers. Where you may meet it: inner-space boss events and heavy waves, commonly with Lamprey or Urchin escorts, and among the Medium and Hard waves of a [VOID station-mayday](Station-Maydays#void-walkers-void).
 
 ## ThunderKraken
 
@@ -106,17 +106,18 @@ Its eight 250 mm railgun turrets carry most of the total; salvage priorities are
 
 **Specs:** Large-grid ship, ~3,059 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** railgun heavy, **A tier**, **Nominal: 1,119,324 · Sustained: 621,000 DPS**. Added in the 3.8.0 Harry expansion, it fights on the Stingray solo profile — closing toward roughly **900–1,000 m** — but its real weight is the twelve 250 mm railgun turrets that punish anything it can see. A bank of Crouching Tiger autocannons covers the closer fight.
+**Role / tier:** railgun heavy, **A tier**, **Nominal: 1,121,724 · Sustained: 623,400 DPS**. Added in the 3.8.0 Harry expansion, it now uses a Horsefly standoff profile, engaging around **2,000 m** and disengaging beyond **2,250 m**. Its real weight is the twelve 250 mm railgun turrets; a bank of Crouching Tiger autocannons covers the closer fight.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | 250mm Railgun Turret | 12 | 5,000 m | 250 mm, 32,500-damage slugs | 1,104,996 | 606,672 |
 | Crouching Tiger AC 150mm | 8 | 2,500 m | 150mm burst shells | 10,728 | 10,728 |
 | T1 PDX Laser | 6 | 2,500 m | Energy beam | 3,600 | 3,600 |
+| T2 Fixed Laser | 1 | 2,500 m | Energy beam | 2,400 | 2,400 |
 
 The railgun turrets are the overwhelming salvage priority, followed by power and thrust.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several cargo containers. Where you may meet it: VOID deep-space encounters — alone, in pairs, or leading a small screen of Hunters, a Lamprey, a Stingray, or a Wraith.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 10 cargo containers. Where you may meet it: VOID deep-space encounters — alone, in pairs, or leading a small screen of Hunters, a Lamprey, a Stingray, or a Wraith.
 
 ## Chordata
 
@@ -130,17 +131,17 @@ The railgun turrets are the overwhelming salvage priority, followed by power and
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| M-8 Destroyer Launcher | 18 | 4,000 m | Guided missile | — | — |
-| The Spicy Meatball Turret | 18 | 1,250 m | 30 mm shells | 518,400 | 518,400 |
-| M-1 Torpedo | 16 | 10,000 m | Guided torpedo | — | — |
-| Crouching Tiger AC 150mm | 10 | 2,500 m | 150 mm shells | — | 13,410 |
-| Interior Turret | 4 | 800 m | Rifle ammunition | 1,200 | 1,200 |
+| The Spicy Meatball Turret | 18 | 1,250 m | 30mm, 3 concurrent barrels | 518,400 | 518,400 |
 | Mark IX MAC | 2 | Map-wide (sync-distance cap) | MAC ammunition | 114,000 | 1,868 |
-| Shiva Missile Pod | 1 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
+| Crouching Tiger AC 150mm | 10 | 2,500 m | 150mm burst shells | 13,410 | 13,410 |
+| Interior Turret | 4 | 800 m | Rifle ammunition | 1,200 | 1,200 |
+| M-8 Destroyer Launcher | 18 | 4,000 m | Guided missile | — | — |
+| M-1 Torpedo | 16 | 10,000 m | Guided torpedo | — | — |
+| Shiva Missile Pod | 1 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
 
 Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 locker or weapon-rack container, 1 large cargo hold, 2 smaller cargo containers. Where you may meet it: inner-space boss support, deep-space formations, and ECHO or Poseidon's Wrath mayday waves.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 4 cargo containers. Where you may meet it: inner-space boss support, deep-space formations, and ECHO or Poseidon's Wrath mayday waves.
 
 ## Lamprey
 
@@ -148,23 +149,22 @@ Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
 
 **Specs:** Large-grid ship, ~1,400 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** standoff ship, **A tier**, **Nominal: 514,750 known + TBD · Sustained: 32,772 known + TBD DPS**. It holds **3,500–3,750 m** and actively uses its fixed guns. Its 4 Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total.
+**Role / tier:** standoff ship, **A tier**, **Nominal: 514,750 · Sustained: 32,772 DPS**. It holds **3,500–3,750 m** and actively uses its fixed guns. Its 4 Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total.
 
 **Ordnance:** 10× M-8 provide up to ~560,000 per coordinated burst, ~15 s cycles; 12× M-1 provide up to ~12,000,000 per coordinated launch, ~30 s cycles; 2× Shiva add up to ~1,650,000, ~120 s cycles.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Large-Calibre Cannon (vanilla Autocannon) | 12 | Unresolved | Large-calibre shells | TBD | TBD |
+| Mark II MAC | 9 | Map-wide (sync cap) | MAC slug (1-round mag, ~20 s reload) | 384,750 | 18,324 |
+| Railgun250mm (fixed) | 8 | 10,000 m | 250mm slug | 130,000 | 14,448 |
 | M-1 Torpedo | 12 | 10,000 m | Guided torpedo | — | — |
 | M-8 Destroyer Launcher | 10 | 4,000 m | Guided missile | — | — |
-| Mark II MAC | 9 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 384,750 | 18,324 |
-| Railgun250mm (fixed) | 8 | 10,000 m | 250 mm, 32,500-damage slugs | 130,000 | 14,448 |
 | Discoball Laser AMS *(point defense)* | 4 | 1,500 m | Energy beam | — | — |
-| Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
+| Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
 
 Its bow-on fixed battery defines the threat. The 12× vanilla Large-Calibre Cannon mounts have a known fire rate (80/min, 12 s reload) but unsourced ammo damage, so their contribution stays TBD rather than guessed. MACs, torpedoes, railguns, power, and forward propulsion are valuable salvage.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 armory container, 2 locker or weapon-rack containers, 5 smaller cargo containers, 2 additional cargo containers. Where you may meet it: inner and outer deep-space formations and heavy boss waves, often with Kraken, ThunderKraken, or Stingray.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 10 cargo containers. Where you may meet it: inner and outer deep-space formations and heavy boss waves, often with Kraken, ThunderKraken, or Stingray.
 
 ## Stingray
 
@@ -178,17 +178,17 @@ Its bow-on fixed battery defines the threat. The 12× vanilla Large-Calibre Cann
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Interior Turret | 18 | 800 m | Rifle ammunition | 5,400 | 5,400 |
+| 250mm Railgun Turret | 2 | 5,000 m | 250 mm, 32,500-damage slugs | 184,166 | 101,112 |
 | T2 Gimbal Laser Armored | 15 | 2,500 m | Energy beam | 36,000 | 36,000 |
+| 300mm Gun Turret | 2 | 4,000 m | AP shell | 34,000 | 34,000 |
+| Slinger AC 150mm | 6 | 2,500 m | Autocannon ammunition | 12,000 | 12,000 |
+| Interior Turret | 18 | 800 m | Rifle ammunition | 5,400 | 5,400 |
 | Discoball Laser AMS *(point defense)* | 12 | 1,500 m | Energy beam | — | — |
 | M42 Archer Missile Pod | 8 | 10,000 m | Guided explosive missiles | — | — |
-| Slinger AC 150mm | 6 | 2,500 m | Autocannon ammunition | 12,000 | 12,000 |
-| 300mm Gun Turret | 2 | 4,000 m | AP shells | 34,000 | 34,000 |
-| 250mm Railgun Turret | 2 | 5,000 m | 250 mm, 32,500-damage slugs | 184,166 | 101,112 |
 
 The autocannon bank, lasers, artillery, and large-grid systems are its salvage highlights.
 
-**Player intel:** Shield system: yes—1 NPC-grade shield emitter and 2 controllers. Container layout: no cargo containers are listed. Where you may meet it: inner and outer deep-space formations, ECHO or Poseidon's Wrath mayday waves, and boss events with varied escorts.
+**Player intel:** Shield system: yes—1 NPC-grade shield emitter and 2 controllers. Container layout: 1 cargo container. Where you may meet it: inner and outer deep-space formations, ECHO or Poseidon's Wrath mayday waves, and boss events with varied escorts.
 
 ## Lamprey B
 
@@ -202,15 +202,15 @@ The autocannon bank, lasers, artillery, and large-grid systems are its salvage h
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
+| Mark II MAC | 6 | Map-wide (sync cap) | MAC slug (1-round mag, ~20 s reload) | 256,500 | 12,216 |
 | M-1 Torpedo | 12 | 10,000 m | Guided torpedo | — | — |
 | M-8 Destroyer Launcher | 12 | 4,000 m | Guided missile | — | — |
-| Mark II MAC | 6 | Map-wide (sync-distance cap) | 42,750-damage MAC round | 256,500 | 12,216 |
-| MA Derecho Missile Storm | 2 | 4,500 m | Guided missile | — | — |
-| Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo; ~50 m blast radius | — | — |
+| MA Derecho Missile Storm | 2 | 4,500 m | Guided missile storm | — | — |
+| Shiva Missile Pod | 2 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
 
 MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable salvage.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 locker or weapon-rack container, 5 smaller cargo containers. Where you may meet it: inner and outer deep-space formations and heavy waves, sometimes with Stingray or ThunderKraken.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 6 cargo containers. Where you may meet it: inner and outer deep-space formations and heavy waves, sometimes with Stingray or ThunderKraken.
 
 ## StingBro
 
@@ -218,20 +218,20 @@ MACs, guided torpedoes, nuclear ordnance systems, power, and thrust are notable 
 
 **Specs:** Small-grid ship, ~1,350 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** point-defense escort, **D tier**, **Nominal: 12,400 known + TBD · Sustained: 2,324 known + TBD DPS**. Its thirty-two beam mounts are **PDT point-defense turrets** — they engage incoming missiles and meteors only and never fire on ships, so they contribute nothing to its anti-ship damage. Its actual anti-ship armament is just four fixed 75 mm railguns; it functions as a missile-screening escort more than a direct attacker. It holds a **1,500–2,000 m** standoff band (engaging around 1,750 m), where its 75 mm railguns fire freely and it stays close enough to screen missiles for the ship it escorts. Note that this band is deliberately set above its PDT turrets' own 1,000 m reach — the standoff is keyed to its railguns and escort role, not to the point-defense mounts.
+**Role / tier:** point-defense escort, **D tier**, **Nominal: 12,400 · Sustained: 2,324 DPS**. Its thirty-two beam mounts are **PDT point-defense turrets** — they engage incoming missiles and meteors only and never fire on ships, so they contribute nothing to its anti-ship damage. Its actual anti-ship armament is just four fixed 75 mm railguns; it functions as a missile-screening escort more than a direct attacker. It holds a **1,500–2,000 m** standoff band (engaging around 1,750 m), where its 75 mm railguns fire freely and it stays close enough to screen missiles for the ship it escorts. Note that this band is deliberately set above its PDT turrets' own 1,000 m reach — the standoff is keyed to its railguns and escort role, not to the point-defense mounts.
 
 **Ordnance:** 4× M-2 provide up to ~36,000 per coordinated launch, ~7 s cycles; 4× M-12 provide up to ~9,600 per coordinated two-shot burst, then ~6 s reload.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
+| Railgun75mm (fixed) | 4 | 8,000 m | 75 mm railgun ammunition | 12,400 | 2,324 |
 | PDT Point Defense Turret *(point defense)* | 32 | 1,000 m, minimum 50 m | Energy beam | — | — |
 | M-12 Swarmer | 4 | Unresolved | Guided swarm missiles | — | — |
 | M-2 Destroyer Launcher | 4 | 2,000 m | Guided missile | — | — |
-| Railgun75mm (fixed) | 4 | 8,000 m | 75 mm railgun ammunition | 12,400 | 2,324 |
 
 Beam mounts, railguns, thrust, and power are the salvage priorities. The 4× M-12 Swarmer mounts use a third-party WeaponCore definition (workshop mod 1919062467) with no established DPS, so their contribution remains TBD rather than guessed.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 4 smaller cargo containers. Where you may meet it: ECHO or Poseidon's Wrath mayday waves and small deep-space groups with Stingbaby escorts.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 4 cargo containers. Where you may meet it: ECHO or Poseidon's Wrath mayday waves and small deep-space groups with Stingbaby escorts.
 
 ## Horror
 
@@ -239,13 +239,15 @@ Beam mounts, railguns, thrust, and power are the salvage priorities. The 4× M-1
 
 **Specs:** Large-grid ship, ~2,387 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy hunter, **C tier**, **Nominal: 175,320 · Sustained: 69,616 DPS**. It fights as a Hunter, closing to about **2,000 m** and breaking off beyond **2,250 m** while its two Guardian T4 beams and pair of Gladius heavy lasers reach across the gap. Its raw output is dominated by the Guardian beams' high nominal rate.
+**Role / tier:** heavy hunter, **B tier**, **Nominal: 242,520 · Sustained: 127,216 DPS**. It fights as a Hunter, closing to about **2,000 m** and breaking off beyond **2,250 m** while its two Guardian T4 beams and pair of Gladius heavy lasers reach across the gap. Its raw output is dominated by the Guardian beams' high nominal rate.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
-| Guardian T4 Beam (5-barrel) | 2 | 2,500 m | 5-barrel laser beam | 144,000 | 48,000 |
+| Guardian T4 Beam | 2 | 2,500 m | Continuous energy beam | 144,000 | 48,000 |
+| T2 Fixed Laser | 16 | 2,500 m | Energy beam | 38,400 | 38,400 |
 | Gladius Heavy Laser | 2 | Laser 2,500 m; ion 750 m | Dual energy beams | 28,920 | 19,216 |
+| T3 Fixed Laser | 4 | 2,500 m | Energy beam | 28,800 | 19,200 |
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
 
 Beam weapons, ion blocks, power, and thrust are the useful salvage.
 
@@ -279,14 +281,14 @@ Beam weapons, power, and thrust are the salvage.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| Railgun250mm (fixed) | 9 | 10,000 m | 250 mm, 32,500-damage slugs | 146,250 | 16,254 |
-| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| Railgun250mm (fixed) | 9 | 10,000 m | 250mm slug | 146,250 | 16,254 |
 | T2 Fixed Laser | 4 | 2,500 m | Energy beam | 9,600 | 9,600 |
+| T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
 | EMP Turret | 2 | 750 m | Ion beam; negligible damage | 0 | 0 |
 
 The EMP Turret mounts are short-range discharge weapons with negligible damage. Railguns, beam weapons, ion blocks, power, and thrust are useful salvage.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 armory container, 1 smaller cargo container. Where you may meet it: inner and outer deep-space formations, Kraken escorts, and ECHO or Poseidon's Wrath mayday waves.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 2 cargo containers. Where you may meet it: inner and outer deep-space formations, Kraken escorts, and ECHO or Poseidon's Wrath mayday waves.
 
 ## Urchin B
 
@@ -301,12 +303,12 @@ The EMP Turret mounts are short-range discharge weapons with negligible damage. 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
 | T2 Fixed Laser | 6 | 2,500 m | Energy beam | 14,400 | 14,400 |
-| M-8 Destroyer Launcher | 5 | 4,000 m | Guided missile | — | — |
 | T1 PDX Laser | 4 | 2,500 m | Energy beam | 2,400 | 2,400 |
+| M-8 Destroyer Launcher | 5 | 4,000 m | Guided missile | — | — |
 
 Missile racks, lasers, compact power, and thrust are the main salvage.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 armory container, 1 smaller cargo container. Where you may meet it: inner and outer deep-space formations, Kraken escorts, and ECHO or Poseidon's Wrath mayday waves.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 2 cargo containers. Where you may meet it: inner and outer deep-space formations, Kraken escorts, and ECHO or Poseidon's Wrath mayday waves.
 
 ## Stingbaby
 
@@ -324,7 +326,7 @@ Missile racks, lasers, compact power, and thrust are the main salvage.
 
 It relies on numbers and close coverage. Compact weapons, thrusters, and power are the limited salvage.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: several additional cargo containers. Where you may meet it: deep-space swarms, ECHO or Poseidon's Wrath mayday waves, and Kraken-launched fighter groups.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 3 cargo containers. Where you may meet it: deep-space swarms, ECHO or Poseidon's Wrath mayday waves, and Kraken-launched fighter groups.
 
 ## Hunter
 
@@ -346,7 +348,7 @@ It relies on numbers and close coverage. Compact weapons, thrusters, and power a
 
 Cannons, CIWS, thrust, and power are the useful salvage.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 large cargo hold. Where you may meet it: inner and outer deep-space formations and ECHO or Poseidon's Wrath mayday waves, often with Urchin or Stingray escorts.
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 1 cargo container. Where you may meet it: inner and outer deep-space formations and ECHO or Poseidon's Wrath mayday waves, often with Urchin or Stingray escorts.
 
 ## Mahi
 
@@ -360,10 +362,10 @@ Cannons, CIWS, thrust, and power are the useful salvage.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
+| 203mm Gun Turret | 2 | 3,500 m (AP ammo to 8,000 m) | AP shell | 8,000 | 6,666 |
 | T1 Gimbal Laser Armored | 3 | 2,500 m | Energy beam | 1,800 | 1,800 |
-| 203mm Gun Turret | 2 | 3,500 m | AP/HE shells | 8,000 | 6,666 |
 | Guardian AI Launcher | 2 | — | Autonomous drone | — | — |
 
 Drone hardware, artillery, power, and propulsion are the main salvage targets.
 
-**Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: no cargo containers are listed. Where you may meet it: inner-space carrier encounters and later heavy or boss waves with Chordata, Stingray, or Leviathan.
+**Player intel:** Shield system: yes—1 NPC-grade shield emitter and 1 controller. Container layout: 1 cargo container. Where you may meet it: inner-space carrier encounters and later heavy or boss waves with Chordata, Stingray, or Leviathan.

@@ -13,9 +13,13 @@ Poseidon's Wrath begins hostile, but players can repair that relationship by def
 | Hull | Tier | Role |
 |---|---:|---|
 | [Trident](PRTH-Fleet#trident) | B | Heavy command combatant |
+| [Aetos Dios](PRTH-Fleet#aetos-dios) | S | Capital combatant |
+| [Apollo](PRTH-Fleet#apollo) | A | Guardian-beam capital |
+| [Artemis](PRTH-Fleet#artemis) | C | Brawling gun-cruiser |
 | [Hoplon](PRTH-Fleet#hoplon) | D | Long-range torpedo ship |
 | [Thunderbolt](PRTH-Fleet#thunderbolt) | B | Bolter gunship |
 | [Speartip](PRTH-Fleet#speartip) | B | Brawling escort |
+| [Xiphos](PRTH-Fleet#xiphos) | B | Mixed-battery skirmisher |
 | [Eradicator](PRTH-Fleet#eradicator) | C | Close-grind gunship |
 | [Bird Of Prey](PRTH-Fleet#bird-of-prey) | C | Autocannon/MAC gunship |
 | [Minotaur](PRTH-Fleet#minotaur) | C | Heavy shield-breaker escort |

@@ -2,7 +2,7 @@
 
 # Targeting and Detection
 
-This page describes the pending combat update. Target ranges match the **20,000 m long-range beacon or antenna** configured on NPC prefabs. The 1 m markers do not determine detection range. These are target-acquisition settings; weapons retain their own ranges, and ships retain their combat standoff distances. See [Combat Behaviors](Combat-Behaviors) and [Autopilot Profiles](Autopilot-Profiles) for movement after acquisition.
+This page describes the targeting configuration in the current payload. Target ranges match the **20,000 m long-range beacon or antenna** configured on NPC prefabs. The 1 m markers do not determine detection range. These are target-acquisition settings; weapons retain their own ranges, and ships retain their combat standoff distances. See [Combat Behaviors](Combat-Behaviors) and [Autopilot Profiles](Autopilot-Profiles) for movement after acquisition.
 
 ## Normal target acquisition
 
@@ -34,9 +34,9 @@ All seven profiles have a 20,000 m maximum distance and require Powered and Outs
 
 | Profile | Role | Behavior references | Additional restrictions | Selection |
 | --- | --- | ---: | --- | --- |
-| `TA-Common-Default-A` | Primary | 151 | Player owner, Enemy relation, detection filter | Closest |
-| `TA-Common-Default-B` | Override | 177 | Player owner, Enemy relation | Closest |
-| `TA-Common-8000-A` | Primary | 26 | Player owner, Enemy relation, detection filter | Closest |
+| `TA-Common-Default-A` | Primary | 152 | Player owner, Enemy relation, detection filter; prioritizes player-controlled grids | Highest target value |
+| `TA-Common-Default-B` | Override | 180 | Player owner, Enemy relation | Closest |
+| `TA-Common-8000-A` | Primary | 28 | Player owner, Enemy relation, detection filter | Closest |
 | `TA-GKNT-NPC-Protection-A` | Primary | 13 | Player or NPC owner, Enemy relation, detection filter; excludes GKNT/ECHO | Closest |
 | `TA-GKNT-NPC-Protection-B` | Override | 13 | Excludes GKNT/ECHO; no Owner or Relation filter | Highest target value |
 | `TA-PRTH-ECHO-Mayday-Player-A` | Primary | 2 | Player owner, detection filter; no Relation filter | Closest |
@@ -52,4 +52,4 @@ Target rejection does not make a ship stop instantly. Hunter behaviors retain th
 
 ## Verification
 
-Profile values and the distance/filter rules above are checked against the payload and the available MES source. Static and extracted-source checks pass. Live acquisition, navigation, performance and saved-NPC migration remain to be verified for this pending update.
+Profile values and the distance/filter rules above are checked against the payload and the available MES source. The profile values, filters, and reference counts above are extracted from the current payload. Static verification does not substitute for live navigation testing.

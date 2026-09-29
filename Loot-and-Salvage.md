@@ -4,9 +4,9 @@
 
 Rewards come in three broad forms: assigned cargo in merchant or raider holds, dedicated event reward objects, and intact components left in wrecks. Contents can be randomized at spawn, so the wiki does not promise a fixed manifest where the data defines a container family rather than exact items.
 
-## Threat-scaled ship loot
+## Spawn-profile ship loot
 
-Ship cargo is selected by the danger of the encounter—Easy, Medium, or Hard—not just by the hull model. Higher-threat formations carry larger and more valuable component, material, supply, and credit rolls. The six factions use different flavors while sharing the same broad value bands:
+Ship cargo is assigned by the spawn group's configured Easy, Medium, Hard, reinforcement, or special-purpose loot profile—not just by the hull model. The current payload does not enable MES threat-score checks, so those profile names describe reward bands rather than a live player-strength gate. The six factions use different flavors while sharing the same broad value bands:
 
 | Faction | Typical cargo character |
 |---|---|
@@ -21,7 +21,7 @@ GIRR, VOID, and ECHO storage also has distinct roles. Ordinary holds receive car
 
 Contents are rolled when a fresh encounter spawns. They are probabilistic, so a difficulty band describes the pool rather than guaranteeing every listed category in every container.
 
-The fifteen hulls added in 3.8.0 are wired into this same threat-scaled system using their faction's flavor and storage roles; they do not introduce a new reward pool. The rare chase-technology jackpots remain confined to the natural elite ships and the Hard station-mayday completion pod described below — the new hulls do not carry them.
+The fifteen hulls added in 3.8.0 are wired into this same spawn-profile system using their faction's flavor and storage roles; they do not introduce a new reward pool. The rare chase-technology jackpots remain confined to the natural elite ships and the Hard station-mayday completion pod described below — the new hulls do not carry them.
 
 ## Elite and event rewards
 
@@ -54,6 +54,21 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 
 | Ship | Faction | Tech salvage | Prototech blocks |
 |---|---|---|---|
+| Aetos Dios | PRTH | 520 Tech4x; 3,618 Tech8x | LargePrototechJumpDrive x4 |
+| AI-Overlord | BASS | 1,350 Tech2x; 1,000 Tech4x; 2,852 Tech8x | — |
+| Sentinel Factory | BASS | 228 Tech2x; 2,660 Tech8x | — |
+| Sentinel-A | BASS | 750 Tech2x; 378 Tech4x; 2,520 Tech8x | — |
+| Apollo | PRTH | 600 Tech2x; 360 Tech4x; 2,440 Tech8x | — |
+| Patrol Gunboat D | GKNT | 450 Tech2x; 752 Tech4x; 1,420 Tech8x | — |
+| Sentinel-B | BASS | 1,340 Tech4x; 1,104 Tech8x | — |
+| Modified Tanker | GIRR | 228 Tech2x; 510 Tech4x; 1,036 Tech8x | — |
+| Captured Roacher | GIRR | 454 Tech2x; 560 Tech4x; 910 Tech8x | — |
+| Modified Scout | GIRR | 302 Tech2x; 790 Tech8x | — |
+| Artemis | PRTH | 114 Tech2x; 260 Tech4x; 716 Tech8x | — |
+| Lion Fish | VOID | 2,080 Tech2x; 1,460 Tech4x; 360 Tech8x | — |
+| Cargo Freighter B | ECHO | 528 Tech2x; 280 Tech4x; 226 Tech8x | — |
+| Cargo Freighter B-2 | ECHO | 528 Tech2x; 280 Tech4x; 226 Tech8x | — |
+| Luxury Yacht | ECHO | 44 Tech4x; 140 Tech8x | — |
 | ThunderKraken | VOID | 11,586 Tech8x | — |
 | MRC07 | GIRR | 4,457 Tech8x | — |
 | Captured Cruiser | GIRR | 141 Tech2x; 4,030 Tech8x | — |

@@ -2,11 +2,11 @@
 
 # Trading
 
-Two of the mod's factions are neutral by default and run trade stations you can do business with. This page covers where trading happens, how the stores work, and what keeps a station safe to approach. For starting stances see [Faction Relations](Faction-Relations); for how standing shifts see [Reputation](Reputation).
+Two factions operate commercial stations: ECHO is neutral by default, while Poseidon's Wrath begins hostile and requires reputation recovery before its sites are safe. This page covers where trading happens, how the stores work, and what keeps a station safe to approach. For starting stances see [Faction Relations](Faction-Relations); for how standing shifts see [Reputation](Reputation).
 
 ## Who trades
 
-The neutral factions field commercial sites:
+The commercial factions field these sites:
 
 - **ECHO** — Mandir and Port Royal stations. ECHO is neutral and tradeable by default.
 - **Poseidon's Wrath** — the Zenith Trade Hub and The Crown. Poseidon's Wrath starts hostile, so its commercial sites only become approachable once your standing with the faction improves through its redemption path.

@@ -2,7 +2,7 @@
 
 # Encounters
 
-The mod uses several encounter shapes. What appears depends on location, nearby player threat, reputation, player count in a few special cases, and the encounter budget available in the world.
+The mod uses 650 spawn groups across several encounter shapes. What appears depends on location, encounter context, reputation, player count in a few special cases, and the encounter budget available in the world. Stored threat-score bands remain in many definitions, but their checks are disabled in the current payload.
 
 ## Cargo ships
 

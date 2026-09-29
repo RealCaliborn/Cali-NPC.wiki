@@ -10,19 +10,19 @@ A spawn group can name one or more manipulation profiles with `ManipulationProfi
 
 | Profile | Attach count |
 |---|---|
-| `MES-Manipulation-PropulsionVOID` | 102 |
-| `MES-Manipulation-PropulsionPRTH` | 93 |
-| `MES-Manipulation-PropulsionGIRR` | 90 |
-| `MES-Manipulation-PropulsionECHO` | 76 |
-| `MES-Manipulation-PropulsionBASS` | 37 |
-| `MES-Manipulation-PropulsionGKNT` | 24 |
-| `MES-Manipulation-Visual` | 2 |
+| `MES-Manipulation-PropulsionVOID` | 133 |
+| `MES-Manipulation-PropulsionPRTH` | 145 |
+| `MES-Manipulation-PropulsionGIRR` | 134 |
+| `MES-Manipulation-PropulsionECHO` | 110 |
+| `MES-Manipulation-PropulsionBASS` | 93 |
+| `MES-Manipulation-PropulsionGKNT` | 27 |
+| `MES-Manipulation-Visual` | 1 |
 
-Every faction attaches its own propulsion profile to all of its spawn groups, including its triggered reinforcement, helper, and mayday groups. Golden Knight ships receive the same thrust, gyro, shield, and turret treatment as the rest of the fleet; their profile is identical in value to the Void Walker profile.
+Faction propulsion profiles are attached on 642 faction encounter references; the separate visual profile is attached once. The small remainder are reward/set-dressing definitions rather than normal flown encounters. Golden Knight ships receive the same thrust, gyro, shield, and turret treatment as the rest of the fleet; their profile is identical in value to the Void Walker profile.
 
 ## What the propulsion profiles do
 
-The five active propulsion profiles are nearly identical. Each one applies the following to a ship as it spawns:
+The six faction propulsion profiles are nearly identical. Each one applies the following to a ship as it spawns:
 
 ### Thrust and handling
 
@@ -58,9 +58,9 @@ Separately from the manipulation profiles above, some spawn groups set `ReplaceA
 
 | Suppressor | Effect (from the block definition) | Who carries it |
 |---|---|---|
-| **Jetpack Suppression Field** | Suppresses the operation of jetpacks in range | Void Walkers (most of the combat fleet — Leviathan, Kraken, Chordata, Lamprey and Lamprey B, Stingray, Urchin S and B, Hunter, Mahi) and **BASS** (both Sentinel-M and Sentinel-G) |
-| **Energy Suppression Field** | Depletes engineer-suit energy if you get close | A Void Walkers group |
-| **Nanobot Suppression Field** | Suppresses nanite/nanobot build-and-repair technologies in range — an anti-repair/anti-salvage measure | A Gerry's Regiment group |
+| **Jetpack Suppression Field** | Suppresses the operation of jetpacks in range | 147 VOID/BASS-owned groups (80 VOID, 67 BASS), covering the current encounter rosters; multi-faction mayday/escort groups can apply the group-level replacement to accompanying grids too |
+| **Energy Suppression Field** | Depletes engineer-suit energy if you get close | 1 Void Walkers group |
+| **Nanobot Suppression Field** | Suppresses nanite/nanobot build-and-repair technologies in range — an anti-repair/anti-salvage measure | 2 Gerry's Regiment groups |
 
 The jetpack field is the widespread one: get close to a Void Walkers or BASS ship and you cannot simply fly past its guns to board or flank. It is not unique to BASS — the Void Walkers fleet actually carries it more widely. Because the module is added by the spawn system in place of an armor block, it is present on the spawned NPC hull but is not part of the prefab you salvage.
 

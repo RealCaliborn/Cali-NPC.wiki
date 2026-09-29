@@ -13,10 +13,11 @@ VOID is hostile by default. Its encounters are combat problems rather than a tra
 | Hull | Tier | Role |
 |---|---:|---|
 | [Leviathan](VOID-Fleet#leviathan) | S | Capital boss |
-| [Kraken](VOID-Fleet#kraken) | A | Armed-warhead carrier brawler |
+| [Kraken](VOID-Fleet#kraken) | A | Armed-warhead carrier combatant |
 | [ThunderKraken](VOID-Fleet#thunderkraken) | A | Railgun/beam carrier boss |
-| [Chordata](VOID-Fleet#chordata) | A | Heavy long-range hunter |
-| [Horror](VOID-Fleet#horror) | C | Standoff beam hunter |
+| [Lion Fish](VOID-Fleet#lion-fish) | A | Railgun-heavy standoff combatant |
+| [Chordata](VOID-Fleet#chordata) | A | Heavy HorseFighter brawler |
+| [Horror](VOID-Fleet#horror) | B | Standoff beam hunter |
 | [Lamprey](VOID-Fleet#lamprey) | A | MAC standoff ship |
 | [Stingray](VOID-Fleet#stingray) | B | Heavy gunship |
 | [Lamprey B](VOID-Fleet#lamprey-b) | B | Torpedo/MAC standoff ship |
