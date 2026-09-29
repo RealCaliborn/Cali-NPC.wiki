@@ -10,23 +10,25 @@ GIRR is hostile by default. Its reputation arc is the straightforward pirate one
 
 ## Fleet roster
 
+Combat tiers follow the [Danger Scale](Danger-Scale). Entries are sorted from S through D, then alphabetically by hull within each tier.
+
 | Hull | Tier | Role |
-|---|---:|---|
+|---|:---:|---|
 | [MRC07](GIRR-Fleet#mrc07) | S | Capital boss |
 | [Captured Cruiser](GIRR-Fleet#captured-cruiser) | A | Heavy brawler |
 | [Modified Battleship](GIRR-Fleet#modified-battleship) | A | Capital warship; standalone formations and called reinforcement |
-| [Garbage Dump](GIRR-Fleet#garbage-dump) | C | Junk convoy heavy (nuclear ordnance) |
-| [Captured Roacher](GIRR-Fleet#captured-roacher) | C | Convoy command combatant |
-| [Modified Scout](GIRR-Fleet#modified-scout) | C | Convoy escort/scout |
-| [Modified Tanker](GIRR-Fleet#modified-tanker) | C | Armed convoy tanker |
-| [Modified Surveyor](GIRR-Fleet#modified-surveyor) | C | Energy shieldbreaker cruiser |
+| [Modified Cargo Hauler](GIRR-Fleet#modified-cargo-hauler) | B | Armed hauler with capital MAC |
+| [Modified Hauler](GIRR-Fleet#modified-hauler) | B | Close brawler |
+| [Modified Miner](GIRR-Fleet#modified-miner) | B | Cannon and railgun raider |
 | [Modified Transport](GIRR-Fleet#modified-transport) | B | Armored mixed-battery ship |
 | [Repurposed Passenger Transport](GIRR-Fleet#repurposed-passenger-transport) | B | Mixed heavy gunship |
-| [Modified Merchant](GIRR-Fleet#modified-merchant) | C | Laser/artillery gunship |
-| [Modified Cargo Hauler](GIRR-Fleet#modified-cargo-hauler) | B | Armed hauler with capital MAC |
-| [Modified Miner](GIRR-Fleet#modified-miner) | B | Cannon/railgun raider |
-| [Modified Hauler](GIRR-Fleet#modified-hauler) | B | Close brawler |
-| [Class B Probe](GIRR-Fleet#class-b-probe) | D | Heavy bait platform |
+| [Captured Roacher](GIRR-Fleet#captured-roacher) | C | Convoy command combatant |
 | [Class A Probe](GIRR-Fleet#class-a-probe) | C | Bait unit |
+| [Garbage Dump](GIRR-Fleet#garbage-dump) | C | Junk-convoy heavy with nuclear ordnance |
+| [Modified Merchant](GIRR-Fleet#modified-merchant) | C | Laser and artillery gunship |
+| [Modified Scout](GIRR-Fleet#modified-scout) | C | Convoy scout and escort |
+| [Modified Surveyor](GIRR-Fleet#modified-surveyor) | C | Energy-shieldbreaker cruiser |
+| [Modified Tanker](GIRR-Fleet#modified-tanker) | C | Armed convoy tanker |
+| [Class B Probe](GIRR-Fleet#class-b-probe) | D | Heavy bait platform |
 
 See the [GIRR Fleet](GIRR-Fleet) for complete loadouts and encounter notes.

@@ -10,23 +10,25 @@ VOID is hostile by default. Its encounters are combat problems rather than a tra
 
 ## Fleet roster
 
+Combat tiers follow the [Danger Scale](Danger-Scale). Entries are sorted from S through D, then alphabetically by hull within each tier.
+
 | Hull | Tier | Role |
-|---|---:|---|
+|---|:---:|---|
 | [Leviathan](VOID-Fleet#leviathan) | S | Capital boss |
-| [Kraken](VOID-Fleet#kraken) | A | Armed-warhead carrier combatant |
-| [ThunderKraken](VOID-Fleet#thunderkraken) | A | Railgun/beam carrier boss |
-| [Lion Fish](VOID-Fleet#lion-fish) | A | Railgun-heavy standoff combatant |
-| [Chordata](VOID-Fleet#chordata) | A | Heavy HorseFighter brawler |
-| [Horror](VOID-Fleet#horror) | B | Standoff beam hunter |
+| [Chordata](VOID-Fleet#chordata) | A | Heavy attack-run brawler |
+| [Kraken](VOID-Fleet#kraken) | A | Warhead carrier combatant |
 | [Lamprey](VOID-Fleet#lamprey) | A | MAC standoff ship |
+| [Lion Fish](VOID-Fleet#lion-fish) | A | Railgun-heavy standoff combatant |
+| [ThunderKraken](VOID-Fleet#thunderkraken) | A | Railgun-and-beam carrier boss |
+| [Horror](VOID-Fleet#horror) | B | Standoff beam hunter |
+| [Lamprey B](VOID-Fleet#lamprey-b) | B | Torpedo and MAC standoff ship |
 | [Stingray](VOID-Fleet#stingray) | B | Heavy gunship |
-| [Lamprey B](VOID-Fleet#lamprey-b) | B | Torpedo/MAC standoff ship |
-| [StingBro](VOID-Fleet#stingbro) | D | Beam-saturation rack |
-| [Urchin S](VOID-Fleet#urchin-s) | C | Railgun/ion skirmisher |
+| [Urchin S](VOID-Fleet#urchin-s) | C | Railgun and ion skirmisher |
 | [Wraith](VOID-Fleet#wraith) | C | Close-range escort screen |
-| [Urchin B](VOID-Fleet#urchin-b) | D | Light laser/missile attacker |
-| [Stingbaby](VOID-Fleet#stingbaby) | D | Swarm fighter |
 | [Hunter](VOID-Fleet#hunter) | D | Close-range gun platform |
 | [Mahi](VOID-Fleet#mahi) | D | Drone carrier |
+| [Stingbaby](VOID-Fleet#stingbaby) | D | Swarm fighter |
+| [StingBro](VOID-Fleet#stingbro) | D | Beam-saturation rack |
+| [Urchin B](VOID-Fleet#urchin-b) | D | Light laser and missile attacker |
 
 See the [VOID Fleet](VOID-Fleet) for complete loadouts and encounter notes.

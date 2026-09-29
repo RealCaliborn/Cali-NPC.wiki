@@ -14,14 +14,16 @@ At the top of the reputation ladder (**+1500**), grateful Golden Knights can sen
 
 ## Fleet roster
 
+Combat tiers follow the [Danger Scale](Danger-Scale). Entries are sorted from S through D, then alphabetically by hull within each tier.
+
 | Hull | Tier | Role |
-|---|---:|---|
-| [Saber Heavy Fighter](GKNT-Fleet#saber-heavy-fighter) | D | Close fighter / responder |
-| [Swallow Light Fighter](GKNT-Fleet#swallow-light-fighter) | D | Light fighter / helper |
-| [Patrol Gunboat A](GKNT-Fleet#patrol-gunboat-a) | C | Kinetic helper/scramble patrol |
-| [Patrol Gunboat B](GKNT-Fleet#patrol-gunboat-b) | C | Energy helper/scramble patrol |
-| [Patrol Gunboat C](GKNT-Fleet#patrol-gunboat-c) | C | Torpedo/coilgun helper/scramble patrol |
+|---|:---:|---|
 | [Patrol Gunboat D](GKNT-Fleet#patrol-gunboat-d) | B | Independent deep-space patrol |
-| [The Sword of Justice](GKNT-Fleet#the-sword-of-justice) | B (rare boss) | Capital flagship |
+| [The Sword of Justice](GKNT-Fleet#the-sword-of-justice) | B | Rare capital flagship and boss encounter |
+| [Patrol Gunboat A](GKNT-Fleet#patrol-gunboat-a) | C | Kinetic protection patrol |
+| [Patrol Gunboat B](GKNT-Fleet#patrol-gunboat-b) | C | Energy protection patrol |
+| [Patrol Gunboat C](GKNT-Fleet#patrol-gunboat-c) | C | Torpedo and coilgun protection patrol |
+| [Saber Heavy Fighter](GKNT-Fleet#saber-heavy-fighter) | D | Close-range fighter and responder |
+| [Swallow Light Fighter](GKNT-Fleet#swallow-light-fighter) | D | Light fighter and helper |
 
 See the [GKNT Fleet](GKNT-Fleet) for complete loadouts and encounter notes.
