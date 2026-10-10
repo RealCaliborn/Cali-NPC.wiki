@@ -118,37 +118,43 @@ Armor distribution is unverified.
 
 ## Port Royal
 
-*A market with point defenses—and a long memory for people who test them.*
+*A market with point defenses, and a long memory for people who test them.*
 
-**Specs:** Standard version: Large-grid station, ~900 blocks, Shield system: yes—1 NPC-grade shield emitter and 1 controller; trade version: Large-grid station, ~900 blocks, no shield system.
+**Specs:** Large-grid station, ~2,300 blocks. Shield system: yes, a full NPC-grade emitter, enhancer, modulator, and controller. The standard and the separately configured trade-station version share the same rebuilt hull and loadout.
 
-**Role / tier:** armed station, **D tier**, **Nominal: 7,800 · Sustained: 7,800 DPS**. The ordinary station and separately configured trade-station version use the same combat figure. Both remain stationary; hostile damage can summon fighter support.
+**Role / tier:** armed station, **C tier**, **Nominal: 135,550 · Sustained: 97,150 DPS**. Passive: it does not maneuver or pursue, but a dense point-defense screen punishes anything that closes, and hostile damage can summon fighter support.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| PDX Laser T2 | 2 | 2,500 m | Energy beam | 4,800 | 4,800 |
-| Interior Turret | 6 | 800 m | Rifle ammunition | 1,800 | 1,800 |
-| T1 PDX Laser | 2 | 2,500 m | Energy beam | 1,200 | 1,200 |
+| PDX Laser T2 | 24 | 2,500 m | Energy beam | 57,600 | 57,600 |
+| MA Blister Turret | 6 | 1,250 m | 30 mm shells | 57,600 | 19,200 |
+| Nova Strike Turret (3-barrel) | 1 | 4,500 m, will not engage inside 500 m | Plasma projectile | 13,750 | 13,750 |
+| T1 PDX Laser | 11 | 2,500 m | Energy beam | 6,600 | 6,600 |
+| Discoball Laser AMS *(point defense)* | 16 | 1,500 m | Energy beam | — | — |
 
-Store initialization is used for trade encounters.
+The 16 Discoball Laser AMS mounts are point defense (they intercept missiles, not ships) and are excluded from the total. Store blocks are initialized for trade encounters.
 
-**Player intel:** The standard version has Shield system: yes—1 NPC-grade shield emitter and 1 controller; the trade version has no shield system. Container layout: 7 cargo containers. Where you may meet it: inner and outer space installations, trade encounters, and VOID mayday sites.
+**Player intel:** An NPC-grade shield system is fitted on every version. Container layout: about 10 cargo containers. Where you may meet it: inner and outer space installations, trade encounters, and VOID mayday sites.
 
 ## Mandir
 
-*A quiet commercial anchor whose real defense is reputation and rapid response.*
+*A quiet commercial anchor whose real defense used to be reputation and rapid response, and is now also a wall of point-defense lasers.*
 
-**Specs:** Standard version: Large-grid station, ~750 blocks, Shield system: yes—1 NPC-grade shield emitter and 1 controller; trade version: Large-grid ship, ~800 blocks, no shield system.
+**Specs:** Large-grid station, ~2,300 blocks. Shield system: yes, a full NPC-grade emitter, enhancer, modulator, and controller. The standard and the separately configured trade-station version share the same rebuilt hull and loadout.
 
-**Role / tier:** unarmed station, **D tier**, **0 DPS**. The ordinary and separately configured trade-station versions share the visible Mandir design. It does not maneuver or shoot; hostile action can bring defenders.
+**Role / tier:** armed station, **C tier**, **Nominal: 135,550 · Sustained: 97,150 DPS**. Formerly an unarmed anchor, the rebuilt Mandir now mounts the same point-defense screen as Port Royal. It still does not maneuver or pursue; hostile action can bring defenders.
 
-| Weapon | Count | Maximum range | Ammunition | DPS contribution |
-|---|---:|---|---|---:|
-| None | 0 | — | — | 0 |
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| PDX Laser T2 | 24 | 2,500 m | Energy beam | 57,600 | 57,600 |
+| MA Blister Turret | 6 | 1,250 m | 30 mm shells | 57,600 | 19,200 |
+| Nova Strike Turret (3-barrel) | 1 | 4,500 m, will not engage inside 500 m | Plasma projectile | 13,750 | 13,750 |
+| T1 PDX Laser | 11 | 2,500 m | Energy beam | 6,600 | 6,600 |
+| Discoball Laser AMS *(point defense)* | 16 | 1,500 m | Energy beam | — | — |
 
-Store blocks are initialized for trade use.
+The 16 Discoball Laser AMS mounts are point defense (they intercept missiles, not ships) and are excluded from the total. Store blocks are initialized for trade use.
 
-**Player intel:** The standard version has Shield system: yes—1 NPC-grade shield emitter and 1 controller; the trade version has no shield system. Container layout: 3 cargo containers. Where you may meet it: inner and outer space installations, trade encounters, and VOID mayday sites.
+**Player intel:** An NPC-grade shield system is fitted on every version. Container layout: about 10 cargo containers. Where you may meet it: inner and outer space installations, trade encounters, and VOID mayday sites.
 
 ## Mayday Container
 

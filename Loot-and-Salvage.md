@@ -127,11 +127,11 @@ Many ships use tiered block variants containing **Tech components**; grinding th
 | Cargo Hauler | PRTH | 44 Tech8x | — |
 | Sentinel-G | BASS | — | — |
 | Cargo Freighter | ECHO | — | — |
-| Mandir | ECHO | — | — |
-| Port Royal | ECHO | — | — |
+| Mandir | ECHO | 226 Tech2x; 2,090 Tech4x; 315 Tech8x | — |
+| Port Royal | ECHO | 226 Tech2x; 2,090 Tech4x; 315 Tech8x | — |
 | Small Cargo Ship | ECHO | — | — |
-| Mandir (Trade Station) | ECHO | — | — |
-| Port Royal (Trade Station) | ECHO | — | — |
+| Mandir (Trade Station) | ECHO | 226 Tech2x; 2,090 Tech4x; 315 Tech8x | — |
+| Port Royal (Trade Station) | ECHO | 226 Tech2x; 2,090 Tech4x; 315 Tech8x | — |
 
 **About Prototech:** these vanilla blocks—found on Xiphos, Garbage Dump, Kraken, Trident, Bulk Freighter, Speartip, Speartip-FG, and Minotaur—do not grind back into their own component. Most build components instead convert to a **Prototech Scrap** ingot, and the blocks have a reduced disassembly yield. The counts identify ships with Prototech-tier hardware worth stripping, not precise salvage totals.
 

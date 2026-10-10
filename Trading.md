@@ -20,7 +20,7 @@ Several stations exist in two forms that can share the same visible hull:
 - An **ordinary** encounter version.
 - A dedicated **trade-station variant** (marked internally with a `-TS` tag) whose store blocks are initialized for player commerce.
 
-The two are configured separately even where they look the same, so a station you can trade at is a specific trade variant, not simply any copy of that hull. Among the stations, Port Royal, the Zenith Trade Hub, and The Crown are armed; Mandir is unarmed but can still call defenders. All of them are static and persist differently from passing cargo traffic.
+The two are configured separately even where they look the same, so a station you can trade at is a specific trade variant, not simply any copy of that hull. Among the stations, Port Royal, Mandir, the Zenith Trade Hub, and The Crown are armed; all of them can also call defenders. All of them are static and persist differently from passing cargo traffic.
 
 ## How the stores work
 

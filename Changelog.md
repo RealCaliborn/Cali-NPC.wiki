@@ -4,6 +4,35 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.8.3 (2026-10-10)
+
+**ECHO's stations grew teeth.**
+
+All four ECHO stations (Mandir, Port Royal, and their trade-station variants) were rebuilt on a larger, heavily rearmed hull.
+
+- Mandir was previously unarmed; it now carries the same point-defense screen as Port Royal: a bank of PDX lasers, Blister autocannons, a Nova plasma turret, and a ring of Discoball anti-missile lasers.
+- Every version now runs a full shield system, including the trade variants that previously had none.
+- They still do not maneuver or chase you, but closing on one is no longer free, and hostile action can still call in defenders.
+- The rebuilt hulls are dense salvage, carrying far more Tiered-Tech reactors, batteries, and jump drives than before. Both stations move up to C tier on the Danger Scale.
+
+No other balance, AI, or spawn changes.
+
+## 3.8.2 (2026-10-02)
+
+**Optional, server-controlled Combat Phase support.**
+
+- Every encounter is now classified for Modular Encounters Systems' Combat Phase system. When a server operator enables it, attackers spawn only during Combat windows and passive content (stations and distress sites) only during Peace windows, so servers get alternating pressure and recovery periods instead of constant threat. Reinforcement and mayday waves are exempt so scripted call-ins always complete.
+- This does nothing on its own. It activates only if your server operator turns on the Combat Phase system in the Modular Encounters Systems config. With it off (the default), the mod behaves exactly like 3.8.1: no spawn, AI, or balance change.
+- Operators get a ready-made pair of server config tiers, a relaxed and a standard spawn-rate tier, distributed separately.
+
+## 3.8.1 (2026-10-02)
+
+**Encounter spawn de-duplication.**
+
+- Fixed mobile fleet and combat encounters spawning far more often than intended. 168 spawngroups had been registered with two spawn systems at once (both Space Cargo Ship and Random Encounter), letting the same groups appear through two pipelines, which was the cause of the relentless back-to-back spawns reported while hunting cargo ships.
+- Each affected group now uses a single system (Space Cargo Ship), matching the mod's convention: mobile fleets spawn as cargo ships, while static stations and installations stay as random encounters. Affected encounters are now transient, travelling through and despawning instead of lingering.
+- Stations and other fixed encounters are unchanged. No combat balance changes: AI, weapons, shields, threat tiers, reinforcements, and boss calls are identical.
+
 ## 3.8.0 (2026-09-28)
 
 **Harry's Fleet Expansion plus a full combat-behavior overhaul.**

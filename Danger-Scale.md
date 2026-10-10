@@ -75,6 +75,8 @@ C tier can shred small grids and work ships and can mission-kill an unprepared l
 | [Bulk Freighter](PRTH-Fleet#bulk-freighter) | PRTH | Nominal: 148,414 · Sustained: 134,947 | Escalation: cargo variants call Thunderbolt, Speartip, or Hoplon support; Ordnance: 6× M58 Archer, 1× M42 Archer |
 | [Captured Roacher](GIRR-Fleet#captured-roacher) | GIRR | Nominal: 141,320 · Sustained: 126,816 | Convoy command combatant; does not carry the cruiser reinforcement-call trigger; Point defense: 2× Discoball (not counted) |
 | [Minotaur](PRTH-Fleet#minotaur) | PRTH | Nominal: 136,920 · Sustained: 79,216 | Point defense: 4× Discoball (not counted); Reinforcement: maintained Trident heavy shield-breaker |
+| [Port Royal](ECHO-Fleet#port-royal) | ECHO | Nominal: 135,550 · Sustained: 97,150 | Passive station, does not pursue; Point defense: 16× Discoball (not counted); Escalation: station variants call 1 Saber and 1 Swallow |
+| [Mandir](ECHO-Fleet#mandir) | ECHO | Nominal: 135,550 · Sustained: 97,150 | Passive station, does not pursue; Point defense: 16× Discoball (not counted); Escalation: station variants call 1 Saber and 1 Swallow |
 | [Modified Surveyor](GIRR-Fleet#modified-surveyor) | GIRR | Nominal: 127,320 · Sustained: 69,616 | — |
 | [Artemis](PRTH-Fleet#artemis) | PRTH | Nominal: 125,100 · Sustained: 43,672 | Brawling gun-cruiser; BD203 howitzer blast damage not counted |
 | [Sentinel-C](BASS-Fleet#sentinel-c) | BASS | Nominal: 115,950 · Sustained: 63,900 | — |
@@ -114,8 +116,6 @@ D tier is manageable for a prepared combat craft but remains dangerous to charac
 | [Cargo Freighter B-2](ECHO-Fleet#cargo-freighter-b-2) | ECHO | Nominal: 9,600 known + TBD · Sustained: 9,600 known + TBD | Light merchant; two vanilla assault-cannon turrets remain unpriced; calls Golden Knight support; also a mobile attacker in Poseidon's Wrath Hard maydays; EMP: Shiva Missile Pod; Ordnance: 1× Shiva |
 | [Stingbaby](VOID-Fleet#stingbaby) | VOID | Nominal: 8,600 · Sustained: 8,600 | — |
 | [Swallow Light Fighter](GKNT-Fleet#swallow-light-fighter) | GKNT | Nominal: 8,200 · Sustained: 5,740 | Escalation: protected-patrol variants scramble 1–2 Swallows or 1 Saber, then relay for 2 Scarabs or 2 Thunderbolts |
-| [Port Royal](ECHO-Fleet#port-royal) | ECHO | Nominal: 7,800 · Sustained: 7,800 | Escalation: station variants call 1 Saber and 1 Swallow |
 | [Luxury Yacht](ECHO-Fleet#luxury-yacht) | ECHO | Nominal: 6,000 · Sustained: 6,000 | Civilian transport; calls Golden Knight support |
 | [Saber Heavy Fighter](GKNT-Fleet#saber-heavy-fighter) | GKNT | Nominal: 3,900 · Sustained: 3,900 | Escalation: protected-patrol variants scramble 1–2 Swallows or 1 Saber, then relay for 2 Scarabs or 2 Thunderbolts |
 | [Sentinel-M](BASS-Fleet#sentinel-m) | BASS | Nominal: 3,600 · Sustained: 3,600 | Escalation: calls Sentinel-G waves, then 1 GKNT Swallow; Point defense: 8× PDT (not counted); Ordnance: 7× M-1 |
-| [Mandir](ECHO-Fleet#mandir) | ECHO | Nominal: 0 · Sustained: 0 | Escalation: station variants call 1 Saber and 1 Swallow |

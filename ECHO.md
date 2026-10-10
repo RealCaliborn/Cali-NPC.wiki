@@ -15,12 +15,12 @@ Combat tiers follow the [Danger Scale](Danger-Scale). Entries are sorted from S 
 | Hull | Tier | Role |
 |---|:---:|---|
 | [Cargo Freighter B](ECHO-Fleet#cargo-freighter-b) | C | Armed merchant and mayday assault ship |
+| [Mandir](ECHO-Fleet#mandir) | C | Armed passive station and trade-station variant |
+| [Port Royal](ECHO-Fleet#port-royal) | C | Armed passive station and trade-station variant |
 | [Scarab](ECHO-Fleet#scarab) | C | Defensive escort |
 | [Cargo Freighter](ECHO-Fleet#cargo-freighter) | D | Armed merchant |
 | [Cargo Freighter B-2](ECHO-Fleet#cargo-freighter-b-2) | D | Light merchant and mayday assault ship |
 | [Luxury Yacht](ECHO-Fleet#luxury-yacht) | D | Civilian transport |
-| [Mandir](ECHO-Fleet#mandir) | D | Unarmed station and trade-station variant |
-| [Port Royal](ECHO-Fleet#port-royal) | D | Armed station and trade-station variant |
 | [Small Cargo Ship](ECHO-Fleet#small-cargo-ship) | D | Light merchant |
 | [Mayday Container](ECHO-Fleet#mayday-container) | — | Distress-event objective |
 | [Salvage and Incentive Loot Pod](ECHO-Fleet#salvage-and-incentive-loot-pod) | — | Event reward |

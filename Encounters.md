@@ -16,7 +16,7 @@ The 3.8.0 Harry expansion widened this set considerably. Fifteen new hulls were 
 
 ## Station encounters and trade stations
 
-ECHO fields Mandir and Port Royal; Poseidon's Wrath fields Zenith Trade Hub and The Crown. Dedicated trade-station variants initialize stores for player commerce. Stations are static and persist differently from passing cargo. Port Royal, Zenith, and The Crown are armed; Mandir is unarmed but can still call defenders. ECHO begins neutral, while Poseidon's Wrath begins hostile; reputation can change whether their commercial sites are safe to approach. As of 3.6.0 these passive trade stations were made less common, to leave more room for the scripted [station maydays](#mayday-distress-events) below.
+ECHO fields Mandir and Port Royal; Poseidon's Wrath fields Zenith Trade Hub and The Crown. Dedicated trade-station variants initialize stores for player commerce. Stations are static and persist differently from passing cargo. Port Royal, Mandir, Zenith, and The Crown are armed; all can also call defenders. ECHO begins neutral, while Poseidon's Wrath begins hostile; reputation can change whether their commercial sites are safe to approach. As of 3.6.0 these passive trade stations were made less common, to leave more room for the scripted [station maydays](#mayday-distress-events) below.
 
 ## Mayday distress events
 
