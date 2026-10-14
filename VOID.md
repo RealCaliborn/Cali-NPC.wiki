@@ -15,7 +15,7 @@ Combat tiers follow the [Danger Scale](Danger-Scale). Entries are sorted from S 
 | Hull | Tier | Role |
 |---|:---:|---|
 | [Leviathan](VOID-Fleet#leviathan) | S | Capital boss |
-| [Chordata](VOID-Fleet#chordata) | A | Heavy attack-run brawler |
+| [Chordata](VOID-Fleet#chordata) | A | Heavy MAC attack-run brawler |
 | [Kraken](VOID-Fleet#kraken) | A | Warhead carrier combatant |
 | [Lamprey](VOID-Fleet#lamprey) | A | MAC standoff ship |
 | [Lion Fish](VOID-Fleet#lion-fish) | A | Railgun-heavy standoff combatant |

@@ -4,6 +4,22 @@
 
 Player-facing version history for Cali-NPC V3. This mirrors the Workshop changenote — for the full technical history (internal file names, validator details, design-review notes) see the mod's repository `CHANGELOG.md`.
 
+## 3.8.4 (2026-10-14)
+
+**A new Poseidon's Wrath heavy gunship, and the Chordata trades its missiles for a MAC battery.**
+
+- **NPC thrust boost now works.** NPC ships were set up to get much stronger thrust, but it never took effect and they flew on normal thrust. They now swap most of their thrusters for special NPC thrusters when they spawn, giving 24x to 32x thrust at almost no power cost, so they accelerate, brake, and dodge much harder. Armored, flat atmospheric, Prototech, and modded drives cannot be swapped and keep normal thrust. Swapped ion thrusters grind partly into scrap metal instead of thruster components, and swapped tiered thrusters give no Tech components (see [Spawn Manipulations](Spawn-Manipulations) and [Loot and Salvage](Loot-and-Salvage)), and they switch off on a captured ship.
+- **More Tech in NPC cargo.** Every faction's Easy, Medium, and Hard cargo can now roll Exotic Tech (Tech8x), more in each higher band. Together with salvage, the Tech you can earn from each faction's ships is about 20% higher than before the thruster change (see [Loot and Salvage](Loot-and-Salvage)).
+- New capital ship: the Poseidon's Wrath [Typhon](PRTH-Fleet#typhon), a heavy gunship with twelve 500mm turrets, 26 Gladius lasers, three Guardian beams, and two forward-fixed Series 8 MACs. It holds standoff range and turns its nose on you to fire the MACs, and it also carries Shiva and Archer missile pods and a 70-laser point-defense screen. It appears alone or with one escort, like the other Poseidon's Wrath capitals. S tier on the [Danger Scale](Danger-Scale): the highest burst damage in the fleet, but lower sustained output than the other S-tier ships. No jump drive; normal Poseidon's Wrath cargo, no elite loot.
+- The Chordata was the main source of reported sim lag. Its missile and torpedo launchers have been removed.
+- It now carries a nose battery of 26 Mark II MACs, plus its two Mark IX MACs, a Shiva launcher, and four Archer missile pods. Its Spicy Meatball and Crouching Tiger turrets are gone, so it has no point defense, and its flanks and rear are its weak side.
+- Every MAC starts loaded and still restocks in combat. It still closes to about 900 m on attack runs, and the MACs fire when its nose is on you. It moves up to A tier on the [Danger Scale](Danger-Scale).
+- Interior turrets on the Thunder Kraken, Captured Cruiser, and Chordata could only see 0.1 m and never fired. They now cover 400 m like the rest of the fleet.
+- The Golden Knight Saber Heavy Fighter's four plasma cannons are now priced on the [Danger Scale](Danger-Scale) (it stays D tier).
+- Prefab radio cleanup: every ship and station now has exactly one powered radio transmitter. BASS DroneCarrier-B and Sentinel-C, the ECHO stations' redundant beacons, and the ECHO Cargo Drone's missing antenna were fixed.
+
+No other AI or spawn changes.
+
 ## 3.8.3 (2026-10-10)
 
 **ECHO's stations grew teeth.**

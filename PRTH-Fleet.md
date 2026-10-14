@@ -2,7 +2,7 @@
 
 # Poseidon's Wrath Fleet and Stations
 
-Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are continuous-fire gunnery only; guided ordnance and drone hazards are listed separately because their payload/cycle mechanics are not comparable to gun DPS. Their doctrine mixes long-range torpedoes and railguns with escorts that close. The 3.8.0 Harry expansion added three capital-class hulls — the **Aetos Dios**, **Apollo**, and **Artemis** — which appear alone or paired with a single Poseidon's Wrath escort. The two separately configured Zenith station versions are both covered below. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
+Poseidon's Wrath grids replenish weapons during encounters. Numeric totals are continuous-fire gunnery only; guided ordnance and drone hazards are listed separately because their payload/cycle mechanics are not comparable to gun DPS. Their doctrine mixes long-range torpedoes and railguns with escorts that close. The 3.8.0 Harry expansion added three capital-class hulls — the **Aetos Dios**, **Apollo**, and **Artemis** — which appear alone or paired with a single Poseidon's Wrath escort. The 3.8.4 **Typhon** heavy gunship joined them under the same encounter pattern. The two separately configured Zenith station versions are both covered below. Container layouts listed under player intel describe installed storage, not a guaranteed loot manifest.
 
 ## Trident
 
@@ -63,6 +63,30 @@ High-value salvage includes torpedo systems, MACs, drone hardware, power, and co
 The 500 mm turrets, MACs, and Spicy Meatball battery are the salvage prize, followed by power and thrust.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 4 cargo containers. Where you may meet it: as a Poseidon's Wrath capital encounter — alone, or paired with a single Bird Of Prey, Eradicator, Hoplon, Nymph, Speartip, Speartip-FG, Thunderbolt, or Xiphos.
+
+## Typhon
+
+*Father of storms — a blunt armored gunship that buries its target under turret fire and punctuates it with a spinal MAC.*
+
+**Specs:** Large-grid ship, ~5,271 blocks; shield fitted at spawn (no built-in shields).
+
+**Role / tier:** heavy gunship, **S tier**, **Nominal: 3,383,960 · Sustained: 441,206 DPS**. It flies a standoff profile that keeps its Gladius and Guardian batteries in reach while twelve 500 mm turrets fire, and it turns its bow onto the target to bring two forward-fixed Series 8 MACs to bear. Its alpha strike is the highest in the fleet, but most of that is 500 mm burst fire, so its long-fight output sits below the other S-tier hulls. Its seventy Discoball Laser AMS mounts are point defense (missiles only) and are excluded from the total. It carries no jump drive.
+
+**Ordnance:** 6× Shiva Missile Pod — ~825,000 per missile, ~120 s cycles; each launch also triggers a genuine EMP field. 6× M42 Archer Missile Pod — ~3,200 (Explosive) or ~10,400 (Kinetic) per missile, up to ~192,000/~624,000 per 10-shot salvo across all six, ~20 s reload.
+
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 500mm Gun Turret | 12 | 5,000 m main gun; 1,200 m gatlings | AP shells | 1,992,000 | 106,284 |
+| Series 8 MAC | 2 | 5,000 m NPC firing limit (round travels to sync distance) | Fixed MAC slug (1-round magazine, 60 s reload) | 800,000 | 13,114 |
+| Gladius Heavy Laser | 26 | Laser 2,500 m; ion 750 m | Dual energy beams | 375,960 | 249,808 |
+| Guardian T4 Beam | 3 | 2,500 m | Continuous energy beam | 216,000 | 72,000 |
+| Discoball Laser AMS *(point defense)* | 70 | 1,500 m | Energy beam | — | — |
+| Shiva Missile Pod | 6 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
+| M42 Archer Missile Pod | 6 | 10,000 m | Guided explosive missiles | — | — |
+
+The 500 mm turrets and the two Series 8 MACs are the salvage prize, followed by its fourteen 8x reactors and 170 warfare batteries.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 1 cargo container. Where you may meet it: as a Poseidon's Wrath capital encounter — alone, or paired with a single Bird Of Prey, Eradicator, Hoplon, Nymph, Speartip, Speartip-FG, Thunderbolt, or Xiphos. Stay off its bow: the MACs only fire straight ahead, within about 6° of its nose and 5,000 m. Each MAC slug also bursts into 75 fragments of 16,500 on impact, which the DPS figure does not count. Its six Epstein main drives burn hydrogen from a single tank that the spawner keeps topping up, so it never runs dry on its own — but destroy that tank and it is left with only its spawner-boosted ion thrusters, dropping from about 180 to about 60 m/s² forward. Those Epstein drives are modded blocks the spawner cannot boost; its ion thrusters can.
 
 ## Apollo
 

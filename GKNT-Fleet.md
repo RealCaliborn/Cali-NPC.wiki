@@ -10,16 +10,16 @@ Golden Knight fighters replenish their weapons during active encounters. They ar
 
 **Specs:** Small-grid ship, ~600 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy responder, **D tier**, **3,900 known DPS + TBD**. It brawls at fighter distance, escorting merchants or arriving with a Swallow after a support call. Standard attack passes close to about **900 m** and break off beyond **1,000 m**; protection responses may engage at **500–600 m** and disengage beyond **2,000 m**.
+**Role / tier:** heavy responder, **D tier**, **Nominal: 3,980 · Sustained: 3,940 DPS**. It brawls at fighter distance, escorting merchants or arriving with a Swallow after a support call. Standard attack passes close to about **900 m** and break off beyond **1,000 m**; protection responses may engage at **500–600 m** and disengage beyond **2,000 m**.
 
-| Weapon | Count | Maximum range | Ammunition | DPS contribution |
-|---|---:|---|---|---:|
-| Fixed 10MJ Plasma Cannon | 4 | Unresolved | Plasma ammunition | TBD |
-| Gatling Gun / Turret | 2 | 800 m | 25×184 mm NATO | 1,000 |
-| 30mm Rotary Cannon | 1 | 2,200 m | Gatling ammunition | 2,500 |
-| Rocket Launcher | 2 | 1,000 m | 200 mm missiles | 400 |
+| Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
+|---|---:|---|---|---:|---:|
+| 30mm Rotary Cannon | 1 | 2,200 m | Gatling ammunition | 2,500 | 2,500 |
+| Gatling Gun / Turret | 2 | 800 m | 25×184 mm NATO | 1,000 | 1,000 |
+| Rocket Launcher | 2 | 1,000 m | 200 mm missiles | 400 | 400 |
+| Fixed 10MJ Plasma Cannon | 4 | 2,500 m | Plasma bolt (1-round cell, ~5 s reload) | 80 | 40 |
 
-This small-grid fighter relies on speed and attack geometry rather than capital armor. Useful salvage is concentrated in compact weapons, thrusters, power, and control systems. The 4× Fixed 10MJ Plasma Cannon mounts conflict with a same-named WeaponDefinition in the same dependency mod. That definition has RateOfFire=1/ShotsInBurst=1 and appears non-functional or placeholder, so no reliable DPS is derived yet; treat fighter passes as dangerous until verified in play.
+This small-grid fighter relies on speed and attack geometry rather than capital armor. Useful salvage is concentrated in compact weapons, thrusters, power, and control systems. The 4× Fixed 10MJ Plasma Cannons fire a slow, heavy plasma bolt with a small blast and extra damage against shields, then reload their single-round cell for about 5 seconds.
 
 **Player intel:** An NPC-grade shield system is fitted to this ship when it spawns. Container layout: 2 cargo containers. Where you may meet it: space patrols, mayday jumps, reputation-based helper encounters, and merchant protection responses.
 

@@ -80,7 +80,7 @@ Despite the energy-weapon look, **none of these are hitscan.** They fire a trave
 | XB1 - Pulse Battery *(not currently used)* | Ships | 2,500 m | 1,500† | baseline | Energy-bolt projectile; 3,000-damage bolt + 500 splash (2 m); two-shot magazine then a 3 s reload |
 | XB3 - Pulse Battery *(not currently used)* | Ships | 4,000 m | 2,609† | baseline | Energy-bolt projectile; 10,000-damage bolt (5 m spread); three-shot magazine then a 10 s reload |
 | Nova Strike Turret (3-barrel) | Ships | 4,500 m, will not engage inside 500 m | 13,750 | 9x | Plasma projectile |
-| Fixed 10MJ Plasma Cannon | Ships | Unresolved | TBD | 3x | Plasma ammunition; its fire-rate/burst configuration produces no stable DPS value |
+| Fixed 10MJ Plasma Cannon | Ships | 2,500 m | 20 (~10 sustained) | 3x | 100-damage plasma bolt with a 2.6 m blast; one-round cell reloads ~5 s after each shot |
 
 † These weapons cycle between a firing burst and a reload/recharge window; the figure shown is the sustained (real average) rate. Burst-only (nominal) DPS: EX-Blaster 2,000, XB1 Pulse Battery 6,000, XB3 Pulse Battery 20,000.
 

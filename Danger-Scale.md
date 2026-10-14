@@ -11,6 +11,7 @@ These ships can erase exposed large-grid sections almost immediately and saturat
 
 | Ship | Faction | Total DPS | Hazards |
 |---|---|---:|---|
+| [Typhon](PRTH-Fleet#typhon) | PRTH | Nominal: 3,383,960 · Sustained: 441,206 | Capital encounter, alone or with one PRTH escort; Fixed spinal guns: 2× Series 8 MAC (bow arc only); Point defense: 70× Discoball (not counted); EMP: Shiva Missile Pod; Ordnance: 6× Shiva, 6× M42 Archer |
 | [Leviathan](VOID-Fleet#leviathan) | VOID | Nominal: 2,825,894 · Sustained: 998,768 | Escalation: two Stingray/Chordata wings launch up to 4 each, then 1 Mahi and 2 Lamprey B after armor breach; Shield-bypass: Paladin Cannon, Casaba round; EMP: Shiva Missile Pod, Casaba round; Ordnance: 46× M-1, 8× M42 Archer, 20× Shiva, 1× Guardian AI |
 | [Aetos Dios](PRTH-Fleet#aetos-dios) | PRTH | Nominal: 2,719,992 · Sustained: 1,094,846 | Capital encounter, alone or with one PRTH escort; Point defense: 8× Discoball (not counted); EMP: Shiva Missile Pod; Ordnance: 8× Shiva |
 | [MRC07](GIRR-Fleet#mrc07) | GIRR | Nominal: 1,683,884 · Sustained: 698,542 | Escalation: calls up to 3 GIRR transports, miners, or merchants; Shield-bypass: Casaba round; EMP: Shiva Missile Pod, Casaba round; Ordnance: 10× M-1, 2× Shiva, 1× Guardian AI |
@@ -29,7 +30,7 @@ A tier can crack serious large-grid armor and overwhelm casual shield/point-defe
 | [Lion Fish](VOID-Fleet#lion-fish) | VOID | Nominal: 1,121,724 · Sustained: 623,400 | Railgun heavy; deep-space encounter, alone or leading a small VOID screen |
 | [Captured Cruiser](GIRR-Fleet#captured-cruiser) | GIRR | Nominal: 918,572 · Sustained: 394,696 | Shield-bypass: Paladin Cannon; Ordnance: 2× M42 Archer, 16× M-1 |
 | [Apollo](PRTH-Fleet#apollo) | PRTH | Nominal: 679,200 · Sustained: 237,600 | Guardian-beam capital; Point defense: 4× Discoball (not counted) |
-| [Chordata](VOID-Fleet#chordata) | VOID | Nominal: 647,010 · Sustained: 534,878 | HorseFighter brawler; EMP: Shiva Missile Pod; Ordnance: 18× M-8, 16× M-1, 1× Shiva |
+| [Chordata](VOID-Fleet#chordata) | VOID | Nominal: 1,226,700 · Sustained: 56,004 | HorseFighter brawler; forward-fixed 26× Mark II MAC battery; EMP: Shiva Missile Pod; Ordnance: 4× M58 Archer, 1× Shiva |
 | [Sentinel Factory](BASS-Fleet#sentinel-factory) | BASS | Nominal: 643,640 · Sustained: 386,944 | Deploys sentinel support; Point defense: 12× Discoball, 8× PDT (not counted); Ordnance: 12× Derecho |
 | [Sentinel-A](BASS-Fleet#sentinel-a) | BASS | Nominal: 524,760 · Sustained: 363,780 | Heavy gun sentinel; Point defense: 8× Discoball (not counted) |
 | [Lamprey](VOID-Fleet#lamprey) | VOID | Nominal: 514,750 · Sustained: 32,772 | EMP: Shiva Missile Pod; Ordnance: 10× M-8, 12× M-1, 2× Shiva |
@@ -117,5 +118,5 @@ D tier is manageable for a prepared combat craft but remains dangerous to charac
 | [Stingbaby](VOID-Fleet#stingbaby) | VOID | Nominal: 8,600 · Sustained: 8,600 | — |
 | [Swallow Light Fighter](GKNT-Fleet#swallow-light-fighter) | GKNT | Nominal: 8,200 · Sustained: 5,740 | Escalation: protected-patrol variants scramble 1–2 Swallows or 1 Saber, then relay for 2 Scarabs or 2 Thunderbolts |
 | [Luxury Yacht](ECHO-Fleet#luxury-yacht) | ECHO | Nominal: 6,000 · Sustained: 6,000 | Civilian transport; calls Golden Knight support |
-| [Saber Heavy Fighter](GKNT-Fleet#saber-heavy-fighter) | GKNT | Nominal: 3,900 · Sustained: 3,900 | Escalation: protected-patrol variants scramble 1–2 Swallows or 1 Saber, then relay for 2 Scarabs or 2 Thunderbolts |
+| [Saber Heavy Fighter](GKNT-Fleet#saber-heavy-fighter) | GKNT | Nominal: 3,980 · Sustained: 3,940 | Escalation: protected-patrol variants scramble 1–2 Swallows or 1 Saber, then relay for 2 Scarabs or 2 Thunderbolts |
 | [Sentinel-M](BASS-Fleet#sentinel-m) | BASS | Nominal: 3,600 · Sustained: 3,600 | Escalation: calls Sentinel-G waves, then 1 GKNT Swallow; Point defense: 8× PDT (not counted); Ordnance: 7× M-1 |

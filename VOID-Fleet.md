@@ -121,27 +121,27 @@ The railgun turrets are the overwhelming salvage priority, followed by power and
 
 ## Chordata
 
-*A long-bodied hunter that keeps the prey framed for torpedoes and MAC fire.*
+*A long-bodied hunter that turns its whole nose into a MAC battery and runs it straight at the prey.*
 
-**Specs:** Large-grid ship, ~2,100 blocks; shield fitted at spawn (no built-in shields).
+**Specs:** Large-grid ship, ~2,080 blocks; shield fitted at spawn (no built-in shields).
 
-**Role / tier:** heavy hunter, **A tier**, **Nominal: 647,010 · Sustained: 534,878 DPS**. Standard, mayday, and boss-support variants close to about **900 m** and break off beyond **1,000 m**.
+**Role / tier:** heavy hunter, **A tier**, **Nominal: 1,226,700 · Sustained: 56,004 DPS**. Standard, mayday, and boss-support variants close to about **900 m** and break off beyond **1,000 m**. Its main battery is fixed and faces forward, so it hits hardest on its attack runs, when its nose is pointed at you.
 
-**Ordnance:** 18× M-8 provide up to ~1,008,000 per coordinated two-missile burst, ~15 s cycles; 16× M-1 provide up to ~16,000,000 per coordinated launch, ~30 s cycles; 1× Shiva adds ~825,000 on a ~120 s cycle.
+**Ordnance:** 4× M58 Archer Missile Pod fire guided explosive salvos (10-shot bursts from a 150-round magazine); 1× Shiva adds ~825,000 on a ~120 s cycle.
 
 | Weapon | Count | Maximum range | Ammunition | Nominal DPS | Sustained DPS |
 |---|---:|---|---|---:|---:|
-| The Spicy Meatball Turret | 18 | 1,250 m | 30mm, 3 concurrent barrels | 518,400 | 518,400 |
+| Mark II MAC | 26 | Map-wide (sync-distance cap) | MAC ammunition, single-round reload | 1,111,500 | 52,936 |
 | Mark IX MAC | 2 | Map-wide (sync-distance cap) | MAC ammunition | 114,000 | 1,868 |
-| Crouching Tiger AC 150mm | 10 | 2,500 m | 150mm burst shells | 13,410 | 13,410 |
 | Interior Turret | 4 | 800 m | Rifle ammunition | 1,200 | 1,200 |
-| M-8 Destroyer Launcher | 18 | 4,000 m | Guided missile | — | — |
-| M-1 Torpedo | 16 | 10,000 m | Guided torpedo | — | — |
+| M58 Archer Missile Pod | 4 | 10,000 m | Guided explosive missile | — | — |
 | Shiva Missile Pod | 1 | 12,500 m | Guided nuclear torpedo (~120 s cycle) | — | — |
 
-Torpedoes, MACs, guided systems, power, and propulsion are prime salvage.
+The Mark II MACs reload after every shot, so the battery hits in heavy volleys roughly every 21 seconds rather than as a continuous stream. Sustained DPS reflects that; Nominal is the per-shot rate.
 
-**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. Container layout: 4 cargo containers. Where you may meet it: inner-space boss support, deep-space formations, and ECHO or Poseidon's Wrath mayday waves.
+MACs, guided systems, power, and propulsion are prime salvage.
+
+**Player intel:** An NPC-grade shield system is fitted to this ship when it spawns; ships arriving as mid-fight reinforcements can occasionally arrive without one. It carries no point defense and no turreted guns beyond four interior turrets, so its blind spots are its flanks and rear. Container layout: 4 cargo containers. Where you may meet it: inner-space boss support, deep-space formations, and ECHO or Poseidon's Wrath mayday waves.
 
 ## Lamprey
 

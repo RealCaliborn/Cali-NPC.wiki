@@ -18,7 +18,7 @@ A spawn group can name one or more manipulation profiles with `ManipulationProfi
 | `MES-Manipulation-PropulsionGKNT` | 27 |
 | `MES-Manipulation-Visual` | 1 |
 
-Faction propulsion profiles are attached on 642 faction encounter references; the separate visual profile is attached once. The small remainder are reward/set-dressing definitions rather than normal flown encounters. Golden Knight ships receive the same thrust, gyro, shield, and turret treatment as the rest of the fleet; their profile is identical in value to the Void Walker profile.
+Faction propulsion profiles are attached on 651 faction encounter references; the separate visual profile is attached once. The small remainder are reward/set-dressing definitions rather than normal flown encounters. Golden Knight ships receive the same thrust, gyro, shield, and turret treatment as the rest of the fleet; their profile is identical in value to the Void Walker profile.
 
 ## What the propulsion profiles do
 
@@ -26,8 +26,10 @@ The six faction propulsion profiles are nearly identical. Each one applies the f
 
 ### Thrust and handling
 
-- **Special thruster configuration** is switched on, then ion, atmospheric, and hydrogen thrust are each restricted to the ship's special NPC thrusters.
-- Each thrust type is given a **force multiplier of 32** (Poseidon's Wrath uses **24**) while its **power draw is cut to 1 percent** (`PowerMultiply 0.01`). The result is ships that accelerate hard without starving the rest of the grid of power.
+- **Thruster swap.** As the ship spawns, its standard thrusters are swapped for the spawner's special NPC thrusters: the stock ion, sci-fi ion, warfare ion, atmospheric, and hydrogen thrusters, and their 2x/4x/8x tiered versions. Position, facing, and paint are kept. Armored (AQD) thrusters, flat atmospheric thrusters, Prototech thrusters, and modded drives such as Epstein drives have no NPC version and stay as built. Across the current fleet about 84 percent of thruster blocks are swapped.
+- **Special thruster configuration** is switched on for those NPC thrusters, and they are restricted to NPC ownership.
+- Each swapped thruster is given a **force multiplier of 32** (Poseidon's Wrath uses **24**) while its **power draw is cut to 1 percent** (`PowerMultiply 0.01`). The result is ships that accelerate hard without starving the rest of the grid of power. Thrusters that stay as built keep their normal force, so a few hulls whose main drives are armored or modded accelerate hard sideways but only at normal strength along those drives.
+- **Salvage:** swapped ion-type thrusters (ion, sci-fi ion, and warfare) return scrap metal in place of their thruster components, plus their normal plates, construction components, and tubes; swapped tiered thrusters no longer return Tech components. Swapped hydrogen and atmospheric thrusters return ordinary components. The [Loot and Salvage](Loot-and-Salvage) Tech table already excludes them.
 - **Gyroscope multiplier of 16**, so ships turn far faster than their built gyros alone would allow.
 
 This tuning is why NPC ships out-accelerate and out-turn a player grid of similar size: their mobility is boosted at spawn rather than being a property of the hull you salvage.
@@ -66,7 +68,7 @@ The jetpack field is the widespread one: get close to a Void Walkers or BASS shi
 
 ## Why it matters to players
 
-- A freshly disabled hull you board will not have the spawn-time thrust and gyro multipliers once it is yours; those are NPC-only tuning.
+- A freshly disabled hull you board will not have the spawn-time thrust and gyro multipliers once it is yours; those are NPC-only tuning. Its swapped NPC thrusters also switch themselves off once a player owns the grid, so a captured ship moves only on any thrusters that were never swapped until you replace the rest.
 - The injected shield is not a lootable block layout you can rely on finding intact.
 - Because turrets are set not to target neutrals, staying neutral with a faction genuinely stops its turrets from engaging you, which ties directly into [Reputation](Reputation).
 

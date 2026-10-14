@@ -22,4 +22,4 @@ Kraken, ThunderKraken, Leviathan, Trident, and MRC07 can each call a finite amou
 
 Since 3.8.0 the bosses are **aggressive from the opening** — the old boss "enrage" state (which held MRC07, Kraken, and Leviathan back until provoked) was removed entirely. In its place, some hulls now use a low-hull escalation that switches them into a more aggressive attack posture once badly damaged.
 
-Naturally spawned MRC07, Captured Cruiser, Trident, and Chordata encounters carry a designated elite reward container with a chance at rare chase technology. Copies of those hulls called as reinforcements use the controlled reinforcement cargo pool instead and do not carry the elite jackpot. See [Loot and Salvage](Loot-and-Salvage#elite-and-event-rewards).
+Naturally spawned MRC07, Captured Cruiser, Trident, Leviathan, Kraken, ThunderKraken, and The Sword of Justice encounters carry a designated elite reward container with a chance at rare chase technology. Copies of those hulls called as reinforcements use the controlled reinforcement cargo pool instead and do not carry the elite jackpot. See [Loot and Salvage](Loot-and-Salvage#elite-and-event-rewards).

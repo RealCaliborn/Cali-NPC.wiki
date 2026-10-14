@@ -49,7 +49,7 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 | Leviathan † | Large | 19,140 | 88×52×130 | 6.19 | **49,506,251** |
 | Lion Fish | Large | 14,928 | 88×62×125 | 6.11 | **37,035,797** |
 | Horror | Large | 5,280 | 92×90×90 | 5.97 | **15,470,442** |
-| Chordata † | Large | 5,136 | 32×28×110 | 6.13 | **13,912,595** |
+| Chordata † | Large | 5,112 | 32×30×108 | 6.19 | **13,748,721** |
 | Lamprey B | Large | 7,260 | 28×22×92 | 5.13 | **12,137,209** |
 | Lamprey † | Large | 6,288 | 28×22×110 | 5.57 | **11,762,822** |
 | Stingray † | Large | 4,359 | 52×30×88 | 6.35 | **10,955,902** |
@@ -109,6 +109,7 @@ NPC shield HP here reaches the **tens of millions**, which is the same scale a p
 
 | Ship | Grid | Total power (MW) | Bounding box (m) | sizeScaler | Est. shield HP |
 |---|---|--:|---|--:|--:|
+| Typhon | Large | 33,120 | 68×68×102 | 5.85 | **97,018,115** |
 | Aetos Dios | Large | 25,464 | 205×52×152 | 7.51 | **59,342,272** |
 | Apollo | Large | 17,040 | 88×88×70 | 5.85 | **45,839,263** |
 | Trident † | Large | 19,224 | 112×40×310 | 8.07 | **38,004,799** |

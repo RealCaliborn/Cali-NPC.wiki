@@ -15,6 +15,7 @@ Combat tiers follow the [Danger Scale](Danger-Scale). Entries are sorted from S 
 | Hull | Tier | Role |
 |---|:---:|---|
 | [Aetos Dios](PRTH-Fleet#aetos-dios) | S | Capital combatant |
+| [Typhon](PRTH-Fleet#typhon) | S | Heavy gunship |
 | [Apollo](PRTH-Fleet#apollo) | A | Guardian-beam capital |
 | [Speartip](PRTH-Fleet#speartip) | B | Brawling escort |
 | [Thunderbolt](PRTH-Fleet#thunderbolt) | B | Bolter gunship |
